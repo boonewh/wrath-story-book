@@ -230,6 +230,7 @@ Found by Korroc's lifesense in **the third cell on the left** of the Ivory Sanct
 ## Allies on the March to Drezen (Book 2)
 
 ### Queen Galfrey
+**⚠ SESSION 32 (Ch 32): SHE HAS YANIEL.** At the camp a mile from the Fane, she **took Yaniel from Nageru's arms herself and sat down on the ground with her**, and sent him back. She means to tell Yaniel the rest when Yaniel is strong enough. Yaniel's first question was whether Galfrey was still on the throne.
 **⚠ SESSION 31 (Ch 31): SHE CAME TO DREZEN** with **General Robard Kessin**, an unnamed **Riftwarden advisor**, the wizard brothers **Merrec and Davor Tolland**, and a few dozen paladins. Brought **the copper plates** (a test ritual from the **Lexicon of Paradox**) and **sent the four to close the Midnight Fane rift**, end the crystal pipeline, and keep **Nocticula** out of the war — *"or make our own"* agreement. Gave them **Talismans of True Faith**. **She is going as far as the Fane** — *"I will guarantee my own safety"* — and is camped a mile from it in **plain unmarked soldier's armor**, her paladins wearing Templar marks. She looked at Arueshalae for one moment as if at something she'd been told did not exist. See `memory/midnight-fane-and-the-abyss-mission.md`.
 **Status:** Living. Remained at Kenabres to refortify and manage the southern border.
 
@@ -573,6 +574,12 @@ It took an hour and a half. **Nobody else on that rock knew the room existed** �
 ---
 
 ### Arueshalae
+**⚠⚠ Ch 32: SHE STAYED.**
+- **Held the lab doorway with Nageru**, shooting past his shoulder, steady and calm; **no wounds.** Stepped in once to shoot the cambion and stood under Caleth's second force sphere when the vat burst.
+- **⚠ She asked for the cambion alive:** ***"Stop. Don't kill him. He makes the potions. We can ask."*** **Caleth said no** (*"He can cast spells… He cannot be allowed even to talk"*); Thane killed him. **She did not protest** — lowered her bow, looked at Caleth, went back to the door.
+- **Offered to take Yaniel back to the Queen:** *"I am not going to go through that portal to the Abyss. That would be the end of me… I can take her back."* Yaniel flinched at her once. **Nageru took the errand instead.** ***"I would have done it. I didn't mind. Is he always like that?"*** — Thane: *"Aye. He gets impatient with the arguing."*
+- ⚠ **SHE DID NOT LEAVE** (Will: overrides the notes' last line). **She is still with the four at the close of Ch 32**, and still comes **only as far as this side of the rift.**
+
 **⚠⚠ Ch 30: SHE KNEW WHAT THE CRYSTALS WERE, AND SHE IS IN DREZEN NOW.**
 - **She named the elixir and what it does.** On hearing Vang had poured a potion into a man: ***"They gave him a potion? And he is still alive?"*** — the first thing like fear Korroc had seen on her. ***"The Nahyndrian elixir… It is what they gave the demons in the cells, when I was in the cells. It is not survivable. Not usually. Most of the ones they gave it to in the beginning died, and the ones who did not were not the same afterward. For a mortal it is worse. For a mortal it is a way of dying."*** ⚠ *She was in those cells. The line passes without anyone stopping on it.*
 - On the crystals: *"That is what they are using to make the demons stronger."* How to destroy them: ***"Crush them."*** Asked what else she knew: a shrug with something uncomfortable in it — *"Just that."* And, when the chest crystal spoke to Thane: ***"Some crystals still contain the souls of demon lords."***
@@ -746,7 +753,8 @@ It took an hour and a half. **Nobody else on that rock knew the room existed** �
 ---
 
 ### Minagho
-**Status:** Living. In the Worldwound — **holds the broken city of Raliscradin.**
+**⚠⚠⚠ Ch 32: MINAGHO IS DEAD — NOT BANISHED.** A **lilitu** (AP); she came into the Midnight Fane's alchemy lab mid-fight. **Caleth knew her face from the wardstone vision (Ch 8) and named her aloud first.** She caught Thane (tail, claw, claw; stopped his roll dead) and **Thane killed her with a knife in the back.** **By the rift, demons do not go home — they die** (see `memory/demons-banished-a-hundred-years.md`). Her body lies on the lab floor with her tail across Thane's boots.
+**Status:** ✔ **DEAD (Ch 32), killed by Thane in the Midnight Fane.** *(Formerly: living, holding the broken city of Raliscradin.)*
 
 **Role:** A demon of rank, not a foot-soldier. Wrote the letter recovered beneath the Tower of Estrod (Ch 5), gloating over Kenabres's coming death and recalling her "**Red Morning Massacre.**" Serves Lord Baphomet; coordinates the Kenabres operation and elevated Faxon to command the local Templars.
 
@@ -984,9 +992,18 @@ Found by **Nageru** in a side room off the map room, minutes after the body cool
 ---
 
 ### Yaniel
+**✔✔ SESSION 32 (Ch 32): YANIEL IS ALIVE, AND WITH THE QUEEN.**
+- **The woman in Iomedae's armor was a LAMIA wearing her face** — the plate and longsword were **illusion**; the weapon was **a scythe**. Korroc's detect found no demon because she was none. She bluffed back, offered the four Baphomet (*"I can personally take you to Baphomet"*), sneered that Iomedae gave her nothing but scorn and that the goddess's visit was *"probably a dream"*, said *"Vang never followed Baphomet, he dealt with aliens"* and ***"We have made more than four heroes. Dozens."*** **Thane killed her** from invisibility. ⚠ Whether she is Minagho's *"serpentine scum"* is Caleth's unsettled guess.
+- **The real Yaniel was in the bedroom behind the alchemy lab**, standing in the rune-carved armoire **"like a coat" — a dried husk, cursed** (Korroc: *"Not living and not dead… It's got her by the soul and it's sat there drinking"*), and bleeding from a scrape. **Thane knew her face.** **Korroc broke the curse** and healed her with mythic power; she filled out and woke.
+- **She had been in the Abyss.** *"So I'm not in the Abyss. Any more."* How long she does not say. *"Is Queen Galfrey still on the throne?"*
+- **Thane read her soul: "nothing in her but good."**
+- **⚠⚠ SHE GAVE RADIANCE TO CALETH.** It became her longsword in her hands, lit from inside. *"It responded to you… It doesn't respond to many… This weapon is no longer mine. It is yours."*
+- She **flinched at Arueshalae**, once, and not again after Caleth's *"touched by Desna… under my protection."*
+- **Nageru carried her, in a blanket, to the Queen's camp a mile out**; **the Queen took her from his arms herself and sat down on the ground with her.** She has been told almost nothing (Drezen, the Banner, her armor on Irabeth) — **the Queen will tell her when she is strong enough.**
+- ⚠ **OPEN:** how she came from the Abyss to a cupboard in the Fane; the curse's maker; what she knows of the Fane, the mistress, the rift. ⚠ **TIMELINE FLAG (Will, 2026-11-28):** the AP has her go into the Worldwound in **4692**, about **22 years** ago (the campaign is ~4714). **Ch 3, Ch 29 and Ch 31 carry older numbers** (*"lost for half a century"*, *"half a century ago"*, *"a century of Worldwound wind"*). Ch 32 states no number. **✔ Fixed 2026-12-03 (Will):** the numbers were cut from all three; do not reintroduce one.
 **⚠⚠ SESSION 31 (Ch 31): A WOMAN WITH HER FACE, IN IOMEDAE'S ARMOR, IS INSIDE THE MIDNIGHT FANE.** Caleth: *"Yaniel."* Chapter ends there. ⚠ **Who she is is OPEN.** Yaniel's own armor is with Irabeth (Interlude 3), so this is another suit. Nageru knew the face from a cathedral window in Kenabres and a carved figure among Drezen's Fourth Crusade heroes.
 **⚠ Ch 29: HER ARMOR WAS FOUND** on Vang's invisible trophy shelves in the Ivory Sanctum: **+3 mithral full plate** (Will). **Radiance pulsed once in Caleth's hands when he lifted it**, as it did at the gates of Drezen, and that is how he knew it. It is in the bag of holding. What becomes of it is not established.
-**Status:** Dead, decades past.
+**Status:** ✔ **ALIVE (Ch 32)** — rescued from the Midnight Fane; at the Queen's camp. *(Was believed dead, fallen at the gates of Drezen.)*
 
 **Role:** Paladin of Iomedae who carried Radiance during the Fourth Mendevian Crusade. Fell at the gates of Drezen.
 
@@ -1455,11 +1472,12 @@ The Queen's two wizards, **brothers**, identical robes and beards; Korroc can't 
 ### At the Midnight Fane *(Ch 31)*
 - **The incubus steward** — dark-haired, fine clothes, a courtier's bow, speaks Common: *"The mistress of the Midnight Fane has been expecting you."* Leading them to an audience.
 - **The mistress of the Midnight Fane** — ⚠ **unnamed; do not name her.**
-- **A hill giant** with a pickaxe — follows behind them.
-- **Eight incubi** packing crystals in the A3 workroom.
-- **A cambion** — red-skinned, horned — making elixirs at an alchemy table (A5).
-- **A gibrileth** — floating, tumorous, winged, legless, many-armed and many-eyed, huge toothed mouth — guarding A5. Named by Caleth.
-- **The woman with Yaniel's face** — see *Yaniel*.
+- **A hill giant** with a pickaxe — follows behind them. **✔ DEAD (Ch 32)** — Nageru, five smiting blows. *(The S32 notes say "club"; Ch 32 keeps Ch 31's pick and lands it haft-first.)*
+- **Eight incubi** packing crystals in the A3 workroom. **Ch 32:** they came at the lab door; **Nageru (and Arueshalae's arrows) killed several — DEAD, not banished, by the rift**; one impaled itself on Radiance and Nageru finished it. **⚠ Some got away** deeper into the Fane (the prose says "two or three"; the count is not established) — presumably to the mistress.
+- **A cambion** — red-skinned, horned — making elixirs at an alchemy table (A5). **✔ DEAD (Ch 32).** Flew and went invisible (Caleth saw him); cold bombs, a cold cone (turned to fire by Caleth's aura); burst the vat with a magic missile. Dropped by Caleth's missiles, hammered unconscious by Korroc, and **killed by Thane** after Caleth overruled Arueshalae's plea to question him. ⚠ Whether he is Minagho's *"insane scientist"* is Caleth's unsettled guess.
+- **A gibrileth** — floating, tumorous, winged, legless, many-armed and many-eyed, huge toothed mouth — guarding A5. Named by Caleth. **✔ DEAD (Ch 32)** — rips off tumors and throws them as acid bombs; a gristle whip; **Nageru beat it down.**
+- **The woman with Yaniel's face** — **✔ a LAMIA, DEAD (Ch 32), killed by Thane.** See *Yaniel*.
+- **Minagho** — **✔ DEAD (Ch 32)**, killed by Thane. See *Minagho*.
 
 ### Nocticula *(named Ch 31; never met)*
 **Demon lord, ruler of the Midnight Isles** in the Abyss, *"the Queen of Shadows"* in the journal. **Has not given permission** for the crystal mining on her realm and **has not agreed** to join Baphomet's cult in the war. The Templars (Minagho, Hepzamirah) are trying again. The Queen wants her kept out — or an agreement.

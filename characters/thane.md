@@ -129,7 +129,17 @@ His faith is **divine but not warmly so.** He doesn't pray for forgiveness; he p
 - Charge: **Levitation.**
 - Used in Chapter 3 to ascend the rat-hole, Chapter 10 on the chapel stairs, and **Chapter 21 to float up a hill-sized rock formation** to reach Fiendsplitter, then back down.
 
-## Current State (End of Session 30)
+## Current State (End of Session 32)
+
+### ⚠⚠ SESSION 32 — HE KILLED MINAGHO (Ch 32, Caleth POV)
+- **Cast Alseta's blessing** at the start of the fight (the notes said Caleth; Will corrected it — Thane always casts it).
+- **Went invisible and opened the lamia's throat** — the thing wearing Yaniel's face. Dead.
+- **⚠⚠ KILLED MINAGHO** — the lilitu who ran Nurah, gave Staunton his chance at the Sword of Valor and wrote the Estrod letter. She caught him first (tail, claw, claw; a claw dropped across his roll like a gate), then the vat's burning sludge put him on one knee; **he got behind her and put his knife in her back.** **Dead, not banished** (by the rift). He wiped the knife and said nothing.
+- **Knifed the unconscious cambion** at Caleth's word, *"with no more ceremony than a man uses on a fish."*
+- ***"Oh, come on… A portable hole. A second one. I *just* bought one."*** *"Somebody else is carrying this one… I'll fall in."* ⚠ **Who carries the second hole is not established.**
+- **⚠ Found Yaniel.** Opened the bedroom; a husk **standing in the armoire "like a coat"**; **knew her face at once** (*"I know faces, cousin"*); saw she was bleeding; **carried her to the bed, folded her hands, cast a healing that took and changed nothing**, and called ***"Korroc"*** in a tone Caleth had never heard from him.
+- **Read her soul:** *"She's who she says she is… Cleaner than I've ever seen. There's nothing in her but good."* Caleth saw him remember the copy that also looked clean.
+- To Arueshalae, about Nageru: ***"Aye. He gets impatient with the arguing."***
 
 ### ⚠ SESSION 31 — THE HOLE, AND THE DOOR (Ch 31, Nageru POV)
 - **Visits Dagna with Korroc every evening.** At the departure she gripped the back of his neck; he watched her walk back to her wall.
@@ -333,6 +343,7 @@ His faith is **divine but not warmly so.** He doesn't pray for forgiveness; he p
 - **Next:** Drezen is held. In front of him: a Vhane at an anvil he does not trust, **four Nahyndrian elixirs nobody can find**, an argument with Caleth that never got finished, and a whisper that stopped for no reason he will accept.
 
 ## Established Moments
+- **Chapter 32 (Caleth POV):** *No Longer Mine.* Cast Alseta's blessing, vanished, and opened the lamia's throat. **Killed Minagho with a knife in the back.** Finished the cambion. Grumbled over a second portable hole. **Found Yaniel standing in a cupboard, knew her face, and carried her to the bed.**
 - **Chapter 29 (Caleth POV):** *The Center of the Fire.* Opened an arcane lock with his fingers. **Lost his magic at a lead room's threshold and went in anyway**, and broke its runes with charcoal. Cut a thanadaemon before it had finished forming. *"Deception on top of deception."* **Sent first down the stair, and the voice knew it.** Invisible among templars; killed one coming out of the cloud. **Loosed the arrow from the platinum box at Vang and missed**, then walked the length of the hall to get it back. Heard Caleth say who Vang had killed.
 - **Chapter 28 (POV):** *Strangers' Faces / The Worm's House.* Read the master's path in the ivory floor and took the south door. Picked Vang's study, a chest of empty purple vials, and **the secret compartment in the sarcophagus** (*"Exactly."*). **Saw the three-moon mark with its middle moon full and read it as a second son's mark.** Watched Caleth's face over three books and asked nothing. Tumbled through templars to a robed caster. *"That was a mistake."* **Confused by a coloxus: did not know one face in the room, stabbed his own leg and watched his cousin bleed, knifed Nageru, and put the punch dagger into Korroc to the cross-guard** — and came back knowing he had been there for all of it. ***"Korroc."*** *"You didn't drop it." / "Because you're on it."* Heard weight under Caleth's *"I understand."* **Inked the joins of Vang's trap-runes shut.** Looked at every face before the forge door. Killed the black-robed woman. ***"That's twice."*** / *"Yes. Twice."* Stood at the top of the stair down until his hands were his.
 - **Chapter 27 (Korroc POV):** *False Stone.* Told Irabeth to give the demon a room and leave her be. **Sat a day on the forge floor and woke his punch dagger.** Cast the night's rest and spent it rubbing the back of his neck at a dark with nothing in it. Hauled his cousin up off the dust with his beard shaking. Took a joke at the half-elf's expense about being carried. Killed two retrievers and two derakni and found a door in a blank wall. *"Which one?"*

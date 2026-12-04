@@ -1090,7 +1090,7 @@ She heard them come in.
 
 She turned.
 
-Nageru had seen her face. He had seen it on the wall of the cathedral in Kenabres, in a painted window, a long time ago now, on the morning of Armasse before the world broke. He had seen it again in Drezen, cut in stone among the heroes of the Fourth Crusade, worn by a century of Worldwound wind and still plain enough to know. He had walked past it most mornings for months. The same brow. The same set of the mouth, and the line along the jaw, and the steady eyes.
+Nageru had seen her face. He had seen it on the wall of the cathedral in Kenabres, in a painted window, a long time ago now, on the morning of Armasse before the world broke. He had seen it again in Drezen, cut in stone among the heroes of the Fourth Crusade, worn by the Worldwound's wind and still plain enough to know. He had walked past it most mornings for months. The same brow. The same set of the mouth, and the line along the jaw, and the steady eyes.
 
 It was the face of a woman who had been dead for decades.
 

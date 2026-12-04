@@ -222,7 +222,7 @@ Nageru did not see him go. There was a dwarf beside him with two knives in his h
 
 Then Caleth did a third thing.
 
-He did not speak for it. He stood still and drew something up out of himself — Nageru felt it, that deep gold place the wardstone had put in all of them — and the air around him *bent.* Not visibly. Nageru could see nothing. But the courtyard within thirty feet of the half-elf had changed in some way he could not name, as though the light in it were being refracted through water. Nageru had felt it once before, on the plain, when a ray of killing cold had gone into that space and come out of it as fire. *What comes in does not arrive as what it was.*
+He did not speak for it. He stood still and drew something up out of himself — some working of his own wizard's craft, that Nageru had no name for — and the air around him *bent.* Not visibly. Nageru could see nothing. But the courtyard within thirty feet of the half-elf had changed in some way he could not name, as though the light in it were being refracted through water. Nageru had felt it once before, on the plain, when a ray of killing cold had gone into that space and come out of it as fire. *What comes in does not arrive as what it was.*
 
 Above them, a drake breathed down into the courtyard. The cloud fell. It came into the bent air and it was not acid any more. It was flame — a soft rolling ball of it that broke harmlessly over Caleth's head and was gone.
 

@@ -98,7 +98,15 @@ His blood manifests in:
 - Charge: **Divine Smite empowerment for one fight** — for a duration, his unarmed strikes count as good-aligned, magic, and overcome demonic resistances.
 - Used in Chapter 3 against the dretches, and again in Chapter 7 to unmake more of them.
 
-## Current State (End of Session 30)
+## Current State (End of Session 32)
+
+### ⚠⚠ SESSION 32 — HE CARRIED HER OUT (Ch 32, Caleth POV)
+- Ducked the hill giant's grab; a prayer over the group; **five smiting blows and the giant fell.**
+- **⚠ Held the doorway against the incubi with Arueshalae beside him**, shifting to cover her with his own shoulder; took sword after sword and did not move his feet. **Pulled the incubus off Radiance and slammed it dead.**
+- **⚠ His ki step would not work inside the Fane** — *"Something pulls at it"* near the rift. Outside it worked.
+- **Leapt onto the gibrileth and beat it down**, every blow bursting a tumor of acid; it died.
+- **⚠⚠ CARRIED YANIEL TO THE QUEEN'S CAMP** — he cut off Arueshalae's offer (*"I can carry her and move fast"*) and went. Back in **under ten minutes**: *"The rest was explaining. That took longer than the running."* ***"She took her from my arms herself. And sat down on the ground with her. And told me to come back to you."*** The Queen will tell Yaniel the rest when she is strong enough.
+- **Arueshalae: "I would have done it. I didn't mind. Is he always like that?"**
 
 ### ⚠⚠ SESSION 31 — THE FACE I WEAR (Ch 31, POV)
 - **⚠⚠ THE DOPPELGANGER WORE HIS FACE** to walk **Arueshalae and Aravashnial** out of the gate — beads and all, every detail right. **He fought himself**: one miss against its unnatural speed, then two blows **pulled** (Caleth said *alive*), the second stunning it. **He carried it through the lower town and the gate on his shoulder** — *"There's two of them." / Thane: "The other one's luggage."* In the anti-magic cell he watched his face run off it. **His order to the guards: "Do not talk to him… Whatever face he shows you… Especially then."**
@@ -299,6 +307,7 @@ Lyra's instructions, in her order: **find the fane. If it was destroyed, learn i
 - **Staunton Vhane is dead** (Ch 16), killed by Caleth after Nageru's holy fists and Thane's daggers broke him.
 
 ## Established Moments
+- **Chapter 32 (Caleth POV):** *No Longer Mine.* Dropped the hill giant in five blows. **Held the door with Arueshalae** and covered her with his shoulder. Tore an incubus off Caleth's glaive. Found his step would not come near the rift. **Carried Yaniel to the Queen** before the argument could go round again.
 - **Chapter 29 (Caleth POV):** *The Center of the Fire.* Banished a thanadaemon and a shadow demon. Dropped templars. **Left two demons to roll across the hall for Caleth, and put Jerribeth back in the Abyss with six smiting blows: *"You will not get away again!"*** Dodged Vang's chains. Banished three kalavakus, the last with Arueshalae under it.
 - **Chapter 28 (Thane POV):** *Strangers' Faces.* *"I think almost everything in here is magic."* **Took a fireball in a flask** with one eyebrow up. Six templars down. **Took Thane's knife under the ribs and pulled both punches back.** *"Brother. I know."* Smote a hezrou five times. ***"Yes. Twice."***
 - **Chapter 27 (Korroc POV):** *False Stone.* *"She has been touched by Desna herself."* **Drew his amulet out from under his tunic** and guided two dwarves through a day's sitting on a forge floor. Walked beside smoke horses. Walked down a hundred-foot wall. Settled into a deeper stance and put a retriever down; banished a derakni in two blows.

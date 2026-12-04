@@ -1045,7 +1045,7 @@ He withdrew his fingers reverently.
 
 "It's the sword, isn't it. From the Fourth Crusade."
 
-"Aye." Korroc's voice was thick. "Yaniel was a paladin of Iomedae. She fell at the gates of Drezen. Her sword was thought lost for half a century until a salvage team brought it home to the Kenabres museum twenty years ago." He swallowed. "The museum was hit two months back. The thieves were never caught."
+"Aye." Korroc's voice was thick. "Yaniel was a paladin of Iomedae. She fell at the gates of Drezen. Her sword was thought lost until a salvage team brought it home to the Kenabres museum." He swallowed. "The museum was hit two months back. The thieves were never caught."
 
 "They were never caught," Thane said grimly, "because they were Templars, and the museum guards were Templars, and the report I was hired to write was about how the thieves were Templars. This is the missing piece, cousin. This is the missing piece."
 

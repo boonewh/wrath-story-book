@@ -32,7 +32,16 @@ metadata:
 - **Balcony over a packing room (A3):** several stone tables of empty **iron chests, lead-lined and padded**, complex machines of unknown purpose, **eight incubi** packing. Thane: *"They're packing the crystals."*
 - **A5, the alchemy lab:** huge, forty-foot ceiling lost in **purple haze**; a five-foot glass bowl of **bubbling purple sludge** over a fire on a central slab, eight tubes to smaller devices; **a cambion** (red-skinned, horned) making elixirs; **a gibrileth** guarding; and **⚠ a woman in Iomedae's armor with YANIEL'S FACE.** **Caleth: "Yaniel."** **END OF SESSION / CHAPTER — CLIFFHANGER.**
 
+## Session 32 (Ch 32) — the alchemy lab and the bedroom
+- **The woman with Yaniel's face was a LAMIA** (illusory plate and sword over a scythe). Her pitch: Baphomet, *"Iomedae is weak"*, the goddess's visit *"probably a dream"*, ***"Vang never followed Baphomet, he dealt with aliens"***, ***"We have made more than four heroes. Dozens."*** **Thane killed her.**
+- **⚠⚠ MINAGHO came in and is DEAD** (Thane, knife in the back). **By the rift, demons DIE and leave bodies** — no hundred-year banishment here; dismissal fails; Nageru's ki step will not come. Dead in the lab: hill giant, lamia, cambion (killed by Thane after Caleth overruled Arueshalae's *"we can ask"*), gibrileth, several incubi. **Some incubi fled deeper in** — the mistress knows.
+- **THE REAL YANIEL** was a cursed husk standing in the A6 bedroom armoire; **Korroc broke the curse**; **she gave Radiance to Caleth** (now at full power: +5 holy avenger, glaive). **Nageru carried her to the Queen's camp** (back in under ten minutes); the Queen has her and will tell her the rest later.
+- **Arueshalae STAYED** with the four (Will overrides the notes' last line). Still only to this side of the rift.
+- **A second portable hole** (Thane: *"I just bought one"*).
+- **Where they are:** the alchemy lab (A5), the four and Arueshalae, healed (*"Aye. Everyone set?"*), the rest of the Fane — the mistress, the rift — still ahead.
+- ✔ **TIMELINE FIXED (Will, 2026-12-03) — the numbers were cut from Ch 3, 29 and 31; never state one.** The record: the AP puts Yaniel into the Worldwound in **4692** — about **22 years** ago; the campaign is ~4714. **Ch 3, Ch 29, Ch 31** carry older figures ("half a century," "a century of Worldwound wind"). Ch 32 states no number (*the Fourth Crusade broke when Caleth was a small child*). A minimum-touch fix to those chapters needs Will's yes.
+
 ## ⚠ OPEN — do not resolve without the table
-**Who the woman is**, and how she has Yaniel's face (Yaniel died decades ago at Drezen; **her own armor is with Irabeth**, so this is another suit) · **who the mistress is** and how she knew they were coming · **who goes through the rift**, and how they come back · **Nocticula** · **the golem** · whether Aravashnial stays with the Queen's camp.
+~~Who the woman is~~ *(✔ a lamia, Ch 32)* · **how Yaniel got from the Abyss into the Fane, and who cursed her** · **who the mistress is** and how she knew they were coming · **who goes through the rift**, and how they come back · **Nocticula** · **the golem** · whether Aravashnial stays with the Queen's camp.
 
 Related: [[nahyndrian-elixir-and-crystals]], [[arueshalae-and-the-bell-of-mercy]], [[aravashnial-taken]].

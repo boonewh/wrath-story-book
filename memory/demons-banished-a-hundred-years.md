@@ -1,9 +1,11 @@
 ---
 name: demons-banished-a-hundred-years
-description: Table rule - demons are not killed on the Material Plane. When "killed" they are banished to their home plane and cannot return for a hundred years. Write "banished", never "dead", for any demon.
+description: Table rule - demons are not killed on the Material Plane. When "killed" they are banished to their home plane and cannot return for a hundred years. Write "banished", never "dead", for any demon. EXCEPTION (S32) - near an Abyssal rift they truly die (Minagho, Ch 32).
 metadata:
   type: project
 ---
+
+> **⚠⚠ EXCEPTION — NEAR AN ABYSSAL RIFT, DEMONS DIE (Will, Session 32).** *"Because the nearness of the portal, none of the demons vanish or are banished this time. They actually die."* In the Midnight Fane the incubi, the gibrileth, the cambion and **Minagho** died and left bodies. Caleth's dismissal failed there for the same reason (*"There is a portal here. We're too close to the Abyss"*). **Write *dead* for demons killed by the rift; write *banished* everywhere else.** Caleth's read in Ch 32: *"Then we can kill them here."*
 
 **Rule (Will, 2026-11-08, Session 29):** *"Typical demon death... they don't die on the material plane, they are banished back to their home plane and can't return for 100 years."*
 

@@ -27,7 +27,9 @@ Items of importance to the campaign — magical, plot-relevant, or symbolic. Upd
 
 ## Radiance — The Sword of Yaniel
 
-**Origin:** The longsword carried by the paladin Yaniel during the Fourth Mendevian Crusade. She fell at the gates of Drezen carrying it. The sword was thought lost for half a century until a salvage team recovered it and placed it in the Kenabres museum.
+> **⚠⚠ Ch 32 — YANIEL GAVE IT TO CALETH, AND IT IS FINISHED.** In the Midnight Fane the living Yaniel held it; it became **her longsword again, its old shape**, lit from inside. *"This weapon is no longer mine. It is yours."* Back in Caleth's hands it is the glaive **at its full, final power — table: a +5 holy avenger in glaive form** (Will, 2026-11-28). ⚠ **No power is named in prose**; it shows as weight and a steady light in the blade that does not go down. It went **warm** near her before she woke. The "+1 or +2 holy" guess below is superseded.
+
+**Origin:** The longsword carried by the paladin Yaniel during the Fourth Mendevian Crusade. She fell at the gates of Drezen carrying it. The sword was thought lost until a salvage team recovered it and placed it in the Kenabres museum. *(Timeline fixed 2026-12-03: the AP has Yaniel go into the Worldwound in **4692**, about **22 years** before the campaign's ~4714. The old "half a century" / "twenty years ago" figures were cut from Ch 3, Ch 29 and Ch 31. Do not reintroduce a number.)*
 
 **Description:** Razor-sharp longsword of superior craftsmanship. Blade pale and clean as if newly forged. Crossguard a sweep of silver-and-gold Iomedaen sunwork. Pommel a small carved sun. Carries a **strong magical glow** visible to anyone who can see magic.
 
@@ -838,3 +840,20 @@ The Queen's paladins and the five who entered the Fane wear **Templar of the Ivo
 
 ### Bag of holding
 Still Caleth's. **The Blackwing books are in it.**
+
+## Session 32 (Ch 32)
+
+### Radiance — at full power
+See the Radiance entry at the top of this file.
+
+### A second portable hole
+Found in a chest in the Midnight Fane's alchemy lab. ***"I* just *bought one."*** Thane will not carry two (*"I'll fall in"*). ⚠ **Who carries it is not established.**
+
+### The alchemy lab's haul
+**A great deal of treasure** (Will) from the cambion's chests; **kept vague in prose** — Caleth named what he could and it went in the bag. **The purple vials were left where they stood.** The bowl of sludge is destroyed (burst by the cambion's magic missile).
+
+### The lamia's armor and sword
+**Illusion.** Iomedaen plate and a longsword over **a scythe**. Nothing to recover.
+
+### Fiendsplitter
+Still in Thane's (first) portable hole through the fight. Korroc's hand went to where it should have been.

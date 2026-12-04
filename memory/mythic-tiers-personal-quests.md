@@ -9,7 +9,7 @@ metadata:
 
 ## ⚠⚠⚠ STATUS AFTER SESSION 29: LEVEL 12. ALL FOUR MYTHIC 5.
 
-**✔ Session 31: NO ADVANCEMENT** (Will). Still **Level 12, all four Mythic 5.**
+**✔ Session 32: NO ADVANCEMENT** (Will). **✔ Session 31: NO ADVANCEMENT** (Will). Still **Level 12, all four Mythic 5.**
 
 **✔ Session 30: NO ADVANCEMENT.** Still **Level 12, all four Mythic 5.** *(Asked and answered at the table — Will.)*
 

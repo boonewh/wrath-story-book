@@ -346,7 +346,7 @@ Korroc's head came up. Thane's snapped up as well.
 
 "Yes."
 
-Caleth stood holding it. The woman who had carried Radiance before him, half a century ago, through the Fourth Crusade to the gates of the citadel his friends had taken back. She had fallen at those gates with the sword in her hand. The sword had been lost and found and stolen and found again, and come at last to him. He had not once, in a year of carrying it, thought to wonder where the rest of her had gone.
+Caleth stood holding it. The woman who had carried Radiance before him through the Fourth Crusade to the gates of the citadel his friends had taken back. She had fallen at those gates with the sword in her hand. The sword had been lost and found and stolen and found again, and come at last to him. He had not once, in a year of carrying it, thought to wonder where the rest of her had gone.
 
 Here. On a shelf, under a spell, in a lead box, in the house of a thing made of worms, kept like a butterfly on a pin.
 
@@ -568,7 +568,7 @@ Caleth felt it through the bond. Not the pain — Korroc took that — but the *
 
 He got on with it.
 
-He shut his eyes for one half-breath and found the other thing, the thing he had learned to do since the wardstone: to reach into the fire inside him and set it in the air around him. Every bit of cold that came at him from now until the end of the fight would come in as *fire*. He felt the air shimmer round him with it. Then his hand found the rod again, and he gathered the spell he wanted and leaned on it, hard, with all his will behind it, to make it bite.
+He shut his eyes for one half-breath and found the other thing, the trick he had worked out at the academy and sharpened every day since: to reach into the fire inside him and set it in the air around him. Every bit of cold that came at him from now until the end of the fight would come in as *fire*. He felt the air shimmer round him with it. Then his hand found the rod again, and he gathered the spell he wanted and leaned on it, hard, with all his will behind it, to make it bite.
 
 And let it go.
 

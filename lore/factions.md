@@ -375,6 +375,12 @@ The major organizations, tribes, and powers relevant to the campaign so far.
 112. **✔ THE IMPOSTOR IS CAUGHT** — a doppelganger mercenary, after Arueshalae's bounty (still on; *"her employers would pay it"*). In the anti-magic cell. **How it beat every check: OPEN.**
 113. **⚠ A WOMAN WITH YANIEL'S FACE, IN IOMEDAE'S ARMOR, AT THE MIDNIGHT FANE.** Open.
 114. **⚠ THE MISTRESS OF THE MIDNIGHT FANE** (unnamed) **expected them.** How she knew: open.
+115. **✔ Ch 32: THE WOMAN WITH YANIEL'S FACE WAS A LAMIA** (illusory armor; a scythe); **Thane killed her.** **THE REAL YANIEL IS ALIVE** — a cursed husk in the bedroom armoire, freed by Korroc, carried to the Queen by Nageru. Closes item 113.
+116. **⚠⚠⚠ MINAGHO IS DEAD (Ch 32)** — killed by Thane in the alchemy lab. **Not banished.** The Templars' longest-running hand on the crusade (Nurah, Staunton's chance at the Sword, the Estrod letter, the elixir recipe) is gone. ⚠ What becomes of **Raliscradin**, her *"serpentine scum and her insane scientist"*, and the recipe: open. Caleth suspects (unsettled) the lamia and the cambion were the scum and the scientist.
+117. **⚠⚠ BY THE RIFT, DEMONS DIE.** In the Midnight Fane no demon went home: the incubi, the gibrileth, the cambion and Minagho all **died and left bodies.** Caleth's dismissal failed there too (*"There is a portal here. We're too close to the Abyss"*), and Nageru's ki step would not work. See `memory/demons-banished-a-hundred-years.md`.
+118. **⚠ "We have made more than four heroes. Dozens."** — the lamia, Ch 32. Paired with Vang's *"four living examples"* and the perfected elixir. Whether it is true: open.
+119. **⚠ "Vang never followed Baphomet. He dealt with aliens."** — the lamia. Fits the Dark Tapestry crab-things (Ch 30).
+120. **⚠ Some incubi fled deeper into the Fane** — the mistress now knows what the four did in the lab.
 
 **New from Session 20:**
 22. **⚠ JERRIBETH.** A name engraved on the back of a Baphomet symbol taken off a dead clanliege, and a description — *"a beautiful elf woman"* — from a frightened barbarian. She recruited **Marhevok Grunhuld-Wintersun**, gave him a scrying token he thought was an honor, promised him command in her armies, and left him raiding the crusade's supply road for a year without ever sending for him. **Caleth threw the token in a pool rather than carry an open window on his back.** ⚠ *The party believes she is an elf. Keep them believing it — see `characters/npcs.md`.* **This is the clearest new enemy lead out of Book 2's aftermath.**
