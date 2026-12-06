@@ -34,6 +34,13 @@
 
 ### Aravashnial
 
+> # ⚠⚠⚠ SESSION 33 (Ch 33): HE IS IN THE ABYSS.
+> - Came to the Fane with the Queen. Looked at the rift with **a scholar's hunger** Korroc had not seen since Kenabres: *"I wish I had more time to study it… There is so much it could teach us."* Walks well again.
+> - **Briefed Caleth on the ritual**, a hand on his shoulder: stay in step with the other caster; ***"a frightened man hurries — do not match him. Pull him back."*** If it closes too fast: *"It will be catastrophic. I don't know how."*
+> - During the ritual he **held Ostrane's sleeve and shouted into his face**; Ostrane did not listen.
+> - **⚠⚠ The closing pulled him through.** **Thane and the surviving paladin lifted a machine plate off him** in the Abyss-side cave. **Alive, breathing, moving; still holding his staff.** His injuries are not established.
+> - **⚠ Korroc has STILL not laid the life link on him** — see `memory/aravashnial-taken.md`.
+
 > # ⚠⚠ INTERLUDE 3 (Ch 30.5) — READ BEFORE ANYTHING BELOW
 >
 > - **RANK: FIELD AGENT** — *"Field Agent. Assigned to Kenabres, currently serving as Riftwarden advisor to the command of Drezen."* **Public.** ⚠ **The "Riftwarden elder" rank everywhere below is RETIRED** (Will, 2026-11-21).
@@ -230,6 +237,7 @@ Found by Korroc's lifesense in **the third cell on the left** of the Ivory Sanct
 ## Allies on the March to Drezen (Book 2)
 
 ### Queen Galfrey
+**⚠ SESSION 33 (Ch 33):** **Sent Yaniel to Drezen's infirmary with one of the Tolland brothers** (*"I did not like to keep her out here, in the middle of the Wound"*). Came into the Fane with an escort of paladins and Aravashnial; offered the four a rest (*"Once we close that… you'll have to find your own way out"*); ***"I hope to see you again."*** She was on the Material side of the rift when it closed badly — lightning among her paladins. **Her condition after the closing is not established.**
 **⚠ SESSION 32 (Ch 32): SHE HAS YANIEL.** At the camp a mile from the Fane, she **took Yaniel from Nageru's arms herself and sat down on the ground with her**, and sent him back. She means to tell Yaniel the rest when Yaniel is strong enough. Yaniel's first question was whether Galfrey was still on the throne.
 **⚠ SESSION 31 (Ch 31): SHE CAME TO DREZEN** with **General Robard Kessin**, an unnamed **Riftwarden advisor**, the wizard brothers **Merrec and Davor Tolland**, and a few dozen paladins. Brought **the copper plates** (a test ritual from the **Lexicon of Paradox**) and **sent the four to close the Midnight Fane rift**, end the crystal pipeline, and keep **Nocticula** out of the war — *"or make our own"* agreement. Gave them **Talismans of True Faith**. **She is going as far as the Fane** — *"I will guarantee my own safety"* — and is camped a mile from it in **plain unmarked soldier's armor**, her paladins wearing Templar marks. She looked at Arueshalae for one moment as if at something she'd been told did not exist. See `memory/midnight-fane-and-the-abyss-mission.md`.
 **Status:** Living. Remained at Kenabres to refortify and manage the southern border.
@@ -574,6 +582,12 @@ It took an hour and a half. **Nobody else on that rock knew the room existed** �
 ---
 
 ### Arueshalae
+**⚠⚠ Ch 33: SHE IS ON THE MATERIAL SIDE — THE RIFT CLOSED BETWEEN HER AND THE FOUR.**
+- **Came through the rift after all** to scout with them — ***"Shut up, before I change my mind"*** — and knew the place (*"Better than you"*). Hauled Caleth out of the lake's fumes. ***"Mortals ought not to breathe that, I gather."*** The lake ***"isn't the Abyss… It's what they come out of."*** Named the passage up: ***"To Vazglar… One of the Midnight Isles… Welcome to the Abyss."***
+- **For the ritual she stayed on the Material side** (Will): *"I'm sorry. I can't. I just — I can't."* Korroc: *"You could stand behind me the whole time, lass."* — ***"Shut up, Korroc. You're not making this any easier"*** — her first real smile. Thane: *"I like her more every day."*
+- Fiendsplitter's voices still reach her (*"I can hear it from here"*).
+- ⚠ **Where she is after the closing, and in whose care, is not established.** The bounty is still on her.
+
 **⚠⚠ Ch 32: SHE STAYED.**
 - **Held the lab doorway with Nageru**, shooting past his shoulder, steady and calm; **no wounds.** Stepped in once to shoot the cambion and stood under Caleth's second force sphere when the vat burst.
 - **⚠ She asked for the cambion alive:** ***"Stop. Don't kill him. He makes the potions. We can ask."*** **Caleth said no** (*"He can cast spells… He cannot be allowed even to talk"*); Thane killed him. **She did not protest** — lowered her bow, looked at Caleth, went back to the door.
@@ -992,6 +1006,7 @@ Found by **Nageru** in a side room off the map room, minutes after the body cool
 ---
 
 ### Yaniel
+**⚠ SESSION 33 (Ch 33): IN DREZEN.** **One of the Tolland brothers took her to Drezen's infirmary** on the Queen's order.
 **✔✔ SESSION 32 (Ch 32): YANIEL IS ALIVE, AND WITH THE QUEEN.**
 - **The woman in Iomedae's armor was a LAMIA wearing her face** — the plate and longsword were **illusion**; the weapon was **a scythe**. Korroc's detect found no demon because she was none. She bluffed back, offered the four Baphomet (*"I can personally take you to Baphomet"*), sneered that Iomedae gave her nothing but scorn and that the goddess's visit was *"probably a dream"*, said *"Vang never followed Baphomet, he dealt with aliens"* and ***"We have made more than four heroes. Dozens."*** **Thane killed her** from invisibility. ⚠ Whether she is Minagho's *"serpentine scum"* is Caleth's unsettled guess.
 - **The real Yaniel was in the bedroom behind the alchemy lab**, standing in the rune-carved armoire **"like a coat" — a dried husk, cursed** (Korroc: *"Not living and not dead… It's got her by the soul and it's sat there drinking"*), and bleeding from a scrape. **Thane knew her face.** **Korroc broke the curse** and healed her with mythic power; she filled out and woke.
@@ -1463,11 +1478,12 @@ Gray, featureless, long-fingered with too many joints; **a mercenary, not a demo
 ### General Robard Kessin *(name invented for the prose, Will's leave)*
 The Queen's general. Lean, weathered, close-cropped gray hair. Red-eyed after a night of planning.
 
-### The Queen's Riftwarden advisor *(unnamed)*
-Narrow, ink on his fingers, careful voice. Explained that **someone must hold a plate on the Abyss side and the rift closes behind them.** The Council's gray-haired man in Drezen looked at him once and then carefully didn't. Connection to the Council: not established.
+### Master Ostrane — the Queen's Riftwarden *(name invented for the prose, Will's leave, Session 33)*
+**⚠ Ch 33: he read the Material-side copper plate.** Middle years, plain dark coat, hands not quite steady; read the plate over and over on a crate. **The nalfeshnee's other half came for him through the paladins; he panicked and hurried the working**; Caleth dragged him back, and he slowed, a little, at the end. Aravashnial shouted in his face. **His fate after the closing is not established** (last seen with his plate as the rift shrank).
+*(Session 31, as "the Queen's Riftwarden advisor":)* Narrow, ink on his fingers, careful voice. Explained that **someone must hold a plate on the Abyss side and the rift closes behind them.** The Council's gray-haired man in Drezen looked at him once and then carefully didn't. Connection to the Council: not established.
 
 ### Merrec and Davor Tolland *(names invented, Will's leave)*
-The Queen's two wizards, **brothers**, identical robes and beards; Korroc can't tell them apart (the table's "Darrell and my other brother Darrell"). **Merrec** went with Arueshalae and Caleth on the scouting fold and is with the party's company; **Davor** goes with the Queen. One fold each.
+The Queen's two wizards, **brothers**, identical robes and beards; Korroc can't tell them apart (the table's "Darrell and my other brother Darrell"). **Merrec** went with Arueshalae and Caleth on the scouting fold and is with the party's company; **Davor** goes with the Queen. One fold each. **Ch 33: one of them took Yaniel to Drezen** (Korroc could not tell which).
 
 ### At the Midnight Fane *(Ch 31)*
 - **The incubus steward** — dark-haired, fine clothes, a courtier's bow, speaks Common: *"The mistress of the Midnight Fane has been expecting you."* Leading them to an audience.
@@ -1478,6 +1494,15 @@ The Queen's two wizards, **brothers**, identical robes and beards; Korroc can't 
 - **A gibrileth** — floating, tumorous, winged, legless, many-armed and many-eyed, huge toothed mouth — guarding A5. Named by Caleth. **✔ DEAD (Ch 32)** — rips off tumors and throws them as acid bombs; a gristle whip; **Nageru beat it down.**
 - **The woman with Yaniel's face** — **✔ a LAMIA, DEAD (Ch 32), killed by Thane.** See *Yaniel*.
 - **Minagho** — **✔ DEAD (Ch 32)**, killed by Thane. See *Minagho*.
+
+### At the Midnight Fane *(Ch 33)*
+- **Three more hill giants** in the silenced machine-room: **two DEAD** (Thane, invisible; Thane again from behind) and **the one that came for the door killed by Caleth's Radiance** over Korroc's head. **A fourth came out of the rift, saw Nageru, and went back through** to the left.
+- **Three bebiliths** in the Abyss-side dome — **all DEAD** (Korroc; Thane with Caleth; Nageru alone).
+- **A nalfeshnee** — boar-headed, tiny feathered wings — **split itself across the rift** (one half on each caster), merged and stepped through a tear to reach Caleth; its colors **burst and dazed Korroc**. **DEAD — Thane.**
+- **Two vrocks** — came past Nageru from the back passage; one made **mirror images**. **DEAD** — Thane (one), Korroc with Fiendsplitter (the true one).
+- **Something in the dark of the back passage** held off by Nageru — ⚠ **unnamed, unseen, fate not established.**
+- **The Queen's paladins:** **one survived on the Abyss side** (young, arm hanging, helped free Aravashnial); **one dead**; **a third cut apart by the closing — part of him came through.** Korroc said rites. Others' fates on the Material side are not established. *(All unnamed.)*
+- **⚠ Demons died here too** — nothing went home. See `memory/demons-banished-a-hundred-years.md`.
 
 ### Nocticula *(named Ch 31; never met)*
 **Demon lord, ruler of the Midnight Isles** in the Abyss, *"the Queen of Shadows"* in the journal. **Has not given permission** for the crystal mining on her realm and **has not agreed** to join Baphomet's cult in the war. The Templars (Minagho, Hepzamirah) are trying again. The Queen wants her kept out — or an agreement.

@@ -5,6 +5,8 @@ metadata:
   type: project
 ---
 
+> **⚠ SESSION 33 (Ch 33): FIENDSPLITTER IS ON THE ABYSS-SIDE CAVE FLOOR.** Taken back out of Thane's portable hole (quieter for it, sulky, still wanting Arueshalae). In the ritual fight it screamed to charge the nalfeshnee — *"Because I say so"* — and **Korroc's argument with it is what let the demon's colors daze him.** It killed the true vrock (*"FINALLY"*). **He dropped it to hold Caleth with his shield**; it lies in the dust complaining (*"we are not a TONG"*); *"I'll come for you. I've my hands full."*
+>
 > **✔ SESSION 31 (Ch 31): FIENDSPLITTER IS BACK WITH KORROC.** Irabeth handed it over gladly (*"Thank Iomedae"*) after a month of it demanding the succubus's whereabouts and calling her a coward. Korroc: *"Should've had it. In the Sanctum… I'll not leave it on a wall again."* **At the cold camp outside the Midnight Fane it would not stop about Arueshalae, so it went into Thane's portable hole** — and it is still in there as the five go into the Fane (Korroc's hand went to where it should be).
 
 

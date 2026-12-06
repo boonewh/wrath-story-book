@@ -98,7 +98,18 @@ His blood manifests in:
 - Charge: **Divine Smite empowerment for one fight** — for a duration, his unarmed strikes count as good-aligned, magic, and overcome demonic resistances.
 - Used in Chapter 3 against the dretches, and again in Chapter 7 to unmake more of them.
 
-## Current State (End of Session 32)
+## Current State (End of Session 33)
+
+### ⚠⚠ SESSION 33 — HE HELD THE DOOR (Ch 33, Korroc POV) — ⚠ ANDREW WAS ABSENT
+- ⚠ **Andrew missed Session 33** (a company Christmas party). **Nageru's part in Ch 33 was written in for continuity with Will's approval**, without changing any table outcome. Treat it as canon.
+- Back from the Queen's camp with Yaniel's blood dry on his side. Helped carry the alchemical supplies into Thane's hole.
+- **Went into the silent machine-room after Thane.** **The fourth giant** stepped out of the rift, **looked at him standing alone and still among the dead, backed off and went back through.** He did not follow.
+- **Killed the third bebilith alone** in the dome (it dropped on where he had been). Cut on the forearm. *"It was very fast."*
+- Looked up the Vazglar passage *"the way he looked at a doorway he expected to have to stand in."*
+- **Arueshalae's "I can't":** he looked at her, smiled, and nodded.
+- **⚠ HELD THE BACK PASSAGE DURING THE RITUAL** — nobody told him to. **Something in the dark** came at him (unnamed, unseen by the others) and he held it with everything; **he let the two vrocks fly over him** rather than turn and let more through. Came out with a gash across the chest, a bite on the shoulder, a burn down a forearm, more. ⚠ **What was in the dark, and whether it is dead, is not established.**
+- **Held Caleth still while Korroc set the bones** — hand on the chest, hand under the head. ***"Breathe, my friend. Only breathe. Let him work."***
+- **He is on the Abyss side** with the others.
 
 ### ⚠⚠ SESSION 32 — HE CARRIED HER OUT (Ch 32, Caleth POV)
 - Ducked the hill giant's grab; a prayer over the group; **five smiting blows and the giant fell.**
@@ -307,6 +318,7 @@ Lyra's instructions, in her order: **find the fane. If it was destroyed, learn i
 - **Staunton Vhane is dead** (Ch 16), killed by Caleth after Nageru's holy fists and Thane's daggers broke him.
 
 ## Established Moments
+- **Chapter 33 (Korroc POV):** *The Line of Dwarves.* (Player absent; written in.) Stood alone among dead giants and a fourth turned round and went home. Killed a bebilith by himself. **Held the back passage through the whole ritual** and let two birds past to keep the rest out. Held Caleth while Korroc set his arms: *"Breathe, my friend."*
 - **Chapter 32 (Caleth POV):** *No Longer Mine.* Dropped the hill giant in five blows. **Held the door with Arueshalae** and covered her with his shoulder. Tore an incubus off Caleth's glaive. Found his step would not come near the rift. **Carried Yaniel to the Queen** before the argument could go round again.
 - **Chapter 29 (Caleth POV):** *The Center of the Fire.* Banished a thanadaemon and a shadow demon. Dropped templars. **Left two demons to roll across the hall for Caleth, and put Jerribeth back in the Abyss with six smiting blows: *"You will not get away again!"*** Dodged Vang's chains. Banished three kalavakus, the last with Arueshalae under it.
 - **Chapter 28 (Thane POV):** *Strangers' Faces.* *"I think almost everything in here is magic."* **Took a fireball in a flask** with one eyebrow up. Six templars down. **Took Thane's knife under the ribs and pulled both punches back.** *"Brother. I know."* Smote a hezrou five times. ***"Yes. Twice."***

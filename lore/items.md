@@ -847,7 +847,7 @@ Still Caleth's. **The Blackwing books are in it.**
 See the Radiance entry at the top of this file.
 
 ### A second portable hole
-Found in a chest in the Midnight Fane's alchemy lab. ***"I* just *bought one."*** Thane will not carry two (*"I'll fall in"*). ⚠ **Who carries it is not established.**
+Found in a chest in the Midnight Fane's alchemy lab. ***"I* just *bought one."*** Thane will not carry two (*"I'll fall in"*). **✔ Ch 33: he carries both anyway** (*"one of his portable holes"* — Will kept the line). ⚠ **Owed: a moment where Thane grumbles about carrying both** (Will).
 
 ### The alchemy lab's haul
 **A great deal of treasure** (Will) from the cambion's chests; **kept vague in prose** — Caleth named what he could and it went in the bag. **The purple vials were left where they stood.** The bowl of sludge is destroyed (burst by the cambion's magic missile).
@@ -857,3 +857,35 @@ Found in a chest in the Midnight Fane's alchemy lab. ***"I* just *bought one."**
 
 ### Fiendsplitter
 Still in Thane's (first) portable hole through the fight. Korroc's hand went to where it should have been.
+
+## Session 33 (Ch 33)
+
+### Caleth's ring — a shield of force
+Pulled by Thane from **the power panel of the crystal-lift contraption** (two floating glass discs on glowing rods) beside the machine-room; pulling it shut the lift down. Caleth: *"It makes a shield… of force, unseen. It hangs in the air before the wearer and turns blows."* **Caleth wears it.** Korroc: *"Got one."*
+
+### Thane's blink ring
+**One of Thane's two rings is new since the Fane** (Will: found there in Session 32). It **blinks him in and out of the world** — the nalfeshnee's bite closed on nothing. No game name in prose. ⚠ **Thane's invisibility in the ritual fight was his own spell, not the ring** (Will).
+
+### The hill giant's breastplate and pick
+From the giants' barracks (the fur-heap room). **Magic, both** (Caleth); good steel somebody else made. **In Thane's portable hole.** Powers not established.
+
+### The alchemical supplies
+A shelved hall off the packing-room balcony: herbs, reagents, bottles, glass, copper dishes. **Months of healing potions' worth for the crusade** (Caleth). **In Thane's portable hole.** ⚠ The hole is on the **Abyss side** with the party.
+
+### Radiance — the dispelling light
+Held upright, its light **draws in and goes out in a ring** that ends magic: **it broke the machine-room's silence**, and a second time **stopped the self-mending machine for good.** One of the new powers Caleth felt as *"more"* in Ch 32 (Will). **No power named in prose.**
+
+### The copper plates — spent
+Read in step across the rift by **Caleth** (Abyss side) and **Master Ostrane** (Material side). **The rift closed.** ⚠ **What became of either plate is not established** — Caleth's hands were in the rock when it came back.
+
+### Fiendsplitter — on the cave floor
+Taken back out of Thane's hole before the ritual (quieter, sulky). **Korroc dropped it to hold Caleth with his shield**; it lies on the Abyss-side cave floor complaining (*"we are not a TONG"*). He will pick it up.
+
+### Korroc's shield
+**Held Caleth out of the closing rift** — slung across his belly, an edge in each of Korroc's hands. ⚠ **Whether it took damage is not established.**
+
+### Scroll of restoration — spent
+Caleth's own, read on his knees after the lake's fumes.
+
+### Splints
+Two iron rods from the wrecked machine, bound to Caleth's arms with strips of Korroc's arming coat.

@@ -1,15 +1,15 @@
 ---
 name: mythic-tiers-personal-quests
-description: As of Session 29 - LEVEL 12, ALL FOUR MYTHIC 5. Caleth reached 5 in Session 29 (Vang destroyed). Granted per character by personal quest; track per character and never assume they stay matched.
+description: As of Session 33 - LEVEL 13, ALL FOUR MYTHIC 5. Level 13 in Session 33 (tiers unchanged); Caleth reached Mythic 5 in Session 29 (Vang destroyed). Granted per character by personal quest; track per character and never assume they stay matched.
 metadata:
   type: project
 ---
 
 **Rule (from Session 21): the party shares a level, but mythic tier is per character.**
 
-## ⚠⚠⚠ STATUS AFTER SESSION 29: LEVEL 12. ALL FOUR MYTHIC 5.
+## ⚠⚠⚠ STATUS AFTER SESSION 33: LEVEL 13. ALL FOUR MYTHIC 5.
 
-**✔ Session 32: NO ADVANCEMENT** (Will). **✔ Session 31: NO ADVANCEMENT** (Will). Still **Level 12, all four Mythic 5.**
+**⚠ Session 33: LEVEL 13** (Will, after the canon pass — the notes did not record it). **Mythic tiers unchanged: all four still 5.** *(Lesson: the notes can miss a level-up; ask every time.)* **✔ Session 32: NO ADVANCEMENT** (Will). **✔ Session 31: NO ADVANCEMENT** (Will). Through S32: **Level 12, all four Mythic 5.**
 
 **✔ Session 30: NO ADVANCEMENT.** Still **Level 12, all four Mythic 5.** *(Asked and answered at the table — Will.)*
 

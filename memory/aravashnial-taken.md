@@ -5,6 +5,15 @@ metadata:
   type: project
 ---
 
+> # ⚠⚠⚠ SESSION 33 (Ch 33) — HE IS IN THE ABYSS, AND THE LINK IS STILL NOT LAID
+>
+> - He came to the Midnight Fane with the Queen and **briefed Caleth on the ritual**, a hand on his shoulder (*"a frightened man hurries — do not match him"*). During it he held Master Ostrane's sleeve and shouted at him.
+> - **⚠⚠ The rift's closing pulled him through to the Abyss side.** Thane and the surviving paladin **lifted a machine plate off him**: alive, breathing, moving, **still holding his staff**. His injuries are not established.
+> - **⚠⚠ KORROC'S LIFE LINK: STILL NOT LAID.** In the hour's rest his sight came back clean on the elf again — *"That was the trouble."* His promise: ***"When I see him again. First thing. Whichever side of the door that is."*** At the close the elf is a dozen paces off, **"a silence"** among the threads; *"Well. This was the side."* — *"When I've hands for it"* — *"He did not know if that was true either."*
+> - **Will (Session 33 questions): Korroc lays it as soon as he can in the Abyss, probably next session.** Write it on the page and make it cost him; do not lay it off-screen.
+> - **The nalfeshnee's colors put the impostor's clean faces in front of Korroc** (the fane fire, the command room, the infirmary) beside the Kenabres cellar. Interior, his alone.
+
+
 > # ✔✔ SESSION 31 (Ch 31) — THE IMPOSTOR IS CAUGHT
 >
 > - **It was a DOPPELGANGER** (Aravashnial's identification; gray and featureless in its own shape). **A mercenary, not a demon** — *"I'm not a demon, I'm a mercenary."* It works for the **highest bidder.**

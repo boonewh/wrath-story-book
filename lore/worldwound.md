@@ -412,3 +412,18 @@ Room descriptions at the table were read from the published adventure; the chapt
 - **A6 — the bedroom (Ch 32):** *"clean and spacious"*; **a fine writing desk, an antique armoire with rune-carved doors, and a large bed strewn with pillows and silks; several ripped-out shelves stacked against the closed armoire.** The lab's haze stops at the threshold (prose). **Yaniel was in the armoire.**
 - **⚠ Near the rift (Ch 32):** dismissals fail, Nageru's ki step will not come, and **demons die rather than go home.**
 - **The mistress** (unnamed) was **expecting them** and has granted **an audience.**
+
+### The Midnight Fane — Session 33 (Ch 33)
+- **The giants' barracks** (off the entry room, where the hill giant came from): long and wide; **six round platforms heaped with filthy, pus-crusted furs**; a reek worse than a tannery. A magic giant's breastplate and pick against the wall.
+- **The supply hall** (a locked door off the packing-room balcony): alcoves of shelves, **alchemical supplies**; a small neat desk and chair in one corner. Emptied into Thane's hole.
+- **The snake's room** (off the alchemy lab): **ceiling about fifty feet**; **a three-tiered dais of soft, bright furs and cushions** looking across at **an iron-barred cage with one locked gate**, empty. **A trapped false door** (Korroc read the mortar; Thane scraped the runes) opens on **a slick passage sloping steeply down.** Not taken. ⚠ **Where it goes stays out of canon.**
+- **The packing room floor:** empty vials, empty boxes, open chests. Big doors at the far end, **silenced** beyond.
+- **The machine-room:** **ceiling sixty feet or more**; **a house-sized grinding machine** (gears, belts, rollers, plates; parts of it *grown*, almost organic) that **ground crystal to purple dust under a silence laid on it**; and the whole east end **the rift — a floor-to-ceiling curtain of crimson-and-black fire and lightning, whispering.** Three hill giants worked it. **The machine mended itself by magic** until Radiance stopped it. **⚠ When the silence broke, the whisper got into everyone.**
+- **The crystal lift** (a small room off the machine-room's north wall): two cartwheel-broad **glass discs floating in a lattice of glowing rods**, a rune-table between; **powered by a ring in a wall panel** — pulled; the discs sank.
+
+### The Abyss side of the rift — the Midnight Isles (Ch 33)
+- **⚠ Stepping through** is not like a fold: *"walking through a waterfall made of the inside of his own head."* **The stone is wrong** to Korroc — *"stone the way a corpse is a man"*; his stance still found something far down.
+- **The arrival cave:** natural, high; walls grown with **huge pale false crystals** that glow a sick purple and **throw lightning** now and then. **The ritual was done here.** ✔ **After the closing: plain dark rock, the crystals all exploded to dust, the whisper gone.** The machine-plate and rubble from the Fane side lie in it.
+- **The dome:** a vast crystal-hung cavern; **a twenty-foot mound of crystal** in the middle; **eight web-filled alcoves** at different heights — **three bebiliths** (dead).
+- **The lake cave:** the floor drops into **a lake of boiling purple** where crystals form and sink back; it curves away left out of sight. **Its fumes are not Abyssal** and harm mortals (they drew strength out of Caleth). Crossed with held breath along the near edge.
+- **Beyond:** a branch; **a side cave with a bubbling acid pool**; tunnels that dead-end; and **one passage right and up, with moving air — to the surface, to Vazglar**, one of the Midnight Isles (Arueshalae). **Nageru held the back passage** off the arrival cave during the ritual; the vrocks came that way. ⚠ **What else is down there is not established.**
