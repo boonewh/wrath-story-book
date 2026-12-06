@@ -51,9 +51,23 @@
 
 ---
 
-## Files NOT touched
+### Follow-up (same day, at Will's request): Theater of War
 
-- **Theater of War: the Citadel Drezen pin, sidebar briefing and Commander's Note.** Considered and left alone. Yaniel reaching Drezen's infirmary is told only at second hand, and the chapter shows nothing of Drezen. *(When Irabeth meets the woman whose armor she wears, the Commander's Note is still the natural place.)* No Midnight Fane or Abyss pin; both are off this regional map.
+The first pass left these alone. Will pointed out that they still described Session 31, so they are now updated:
+
+- **Citadel Drezen map pin (hover tooltip):**
+  - Before: the impostor in the cell; the Queen came and went west.
+  - Now: the impostor still in the cell; the knights went west with the Queen to the **Midnight Fane**; the first one back was one of her wizards, alone, bringing **Yaniel** to the infirmary.
+- **Sidebar briefing, "Citadel Drezen":**
+  - Before: the impostor caught; the Queen arrived and left.
+  - Now: the knights are 240 miles west at the Midnight Fane, where the Queen meant to close a door into the Abyss, and went in wearing the enemy's marks. A Tolland folded into the courtyard with Yaniel, alive and in the infirmary. **Drezen has had no word of the knights.**
+- **Commander's Note (Irabeth):** rewritten. A wizard she can't tell from his brother brings in a woman in a blanket and tells her the name. *"I am wearing her armor."* She hasn't decided what to say to Yaniel when she wakes, and hasn't taken the armor off. The wizard only knows the knights were inside the Fane and going deeper. *"So I wait, and I keep their fortress, and I keep her."*
+- **Kept to what Drezen can know.** The Tolland left the Queen's camp while the party was still clearing the Fane, so the closing of the rift, the stranding and Caleth's hands are not mentioned here.
+- **The map image and the other six pins:** unchanged. There is no Fane or Abyss pin; both are off this regional map.
+
+---
+
+## Files NOT touched
 - **The Vanguard cards.** Only the header line changed; there are no per-card tiers.
 - **`{/* FROM THE WAR CHRONICLE */}`** auto-loads the latest dispatch. It already shows *The Line of Dwarves*, December 5, 2026.
 - **Hero, Worldwound divider, Kenabres section, Visions galleries:** static.
