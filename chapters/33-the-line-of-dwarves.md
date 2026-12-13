@@ -1145,7 +1145,9 @@ And Caleth's hands were in it.
 
 Korroc saw it. He saw the boy's arms go straight out in front of him, to the wrists, to past the wrists, *into the rock*. Not against it. Into it. As if the stone had closed round them while they were still held out where the rift had been, still holding whatever they had been holding. And through the thread — through the thread, Korroc felt it.
 
-He felt it like nothing he had ever felt. Like both his own arms put on the anvil and the hammer come down.
+Half of it came down the thread to him, the way half of every wound had come to him all day. And it was not the half he braced for. The stone did not have *his* arms; nothing closed on them, and his bones held. But the skin of both his forearms split under the steel as if somebody had laid them open with a flensing knife, wrist to elbow, and the meat under the skin tore, and he felt the cords in his wrists go one after another like bowstrings cut, and blood ran hot down inside his gauntlets into his palms.
+
+He heard himself roar. His fingers went slack on the rim of the shield, and he caught it again by nothing but deciding to, and held.
 
 Caleth screamed.
 
@@ -1167,7 +1169,17 @@ He had not known, until it stopped, how much of it had been in him all day. It w
 
 And through the thread, there was Caleth, and Caleth was in so much pain that it filled the thread from end to end like water in a pipe.
 
-Korroc rolled him off, gently, and got up on his knees, and looked.
+Korroc rolled him off, gently, and his own arms nearly folded under him as he did it.
+
+He looked down at them. The plates were whole. Under them the arming coat was black and wet to the elbow, and when he closed his hands the fingers came in slow and wrong, like a glove with the strings cut.
+
+Not broken, though. He could feel that much. Whatever the stone had done to the boy, the thread had carried him only the tearing, not the crushing. The bones of his own arms were sound.
+
+That would do. It would have to.
+
+He dragged his gauntlets off, and blood came out of them onto the stone. He put one bare red hand flat on his own chest and called up the gold, and it came, and he felt it run down his arms like warm water, closing what was open and knitting what was torn, and the strings of his hands drew tight again. He flexed them. They worked. That was all he needed of them tonight.
+
+Then he got up on his knees, and looked.
 
 He had seen bad hands. Every smith has; every smith has seen what a drop-hammer leaves of a hand that was in the wrong place. This was worse. Both arms, from the fingers to above the wrist, crushed. Not cut. Not burned. *Pressed*, the way you press a thing in a vise until it is the wrong shape. The bones were wrong under the skin. He could see that they were wrong. There were more of them than there ought to be, in places, and in places none at all.
 
@@ -1199,7 +1211,7 @@ Korroc took Caleth's right wrist in his two hands.
 
 He did not hurry. You do not hurry a thing like this. He found the first bone with his thumbs, the way a smith finds a flaw by running his thumb along the edge, and he felt where it was and where it should be, and he moved it. Caleth made a sound then, through his teeth. Nageru's hand on his chest did not move. Korroc found the next. And the next. His big scarred hands, that had held a hammer since they could close round one, going slowly down the boy's forearm in the dark, feeling for the shape of a thing that had been broken and putting it back.
 
-When he had one arm as near right as he could make it, he laid the gold into it. Not much. Enough to hold. And splinted it — there were pieces of the machine lying everywhere now, iron rods and plates from the far side, and he took a rod and broke it over his knee and bound it on with strips of his own arming coat.
+When he had one arm as near right as he could make it, he laid the gold into it, and this time he did not spare it. He felt it go in and do everything it knew how to do: close the split skin, knit the torn meat and the cords beneath, stop the slow bleeding deep inside. The swelling went down under his hands. The bones it did not touch. They lay where he had put them, set and still broken, and they would knit in their own time and no sooner. Then he splinted it — there were pieces of the machine lying everywhere now, iron rods and plates from the far side, and he took a rod and broke it over his knee and bound it on with strips of his own arming coat.
 
 From somewhere on the floor behind him, a few paces off in the dark where it had landed, the axe was talking.
 
