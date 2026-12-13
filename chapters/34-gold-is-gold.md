@@ -8,7 +8,11 @@ He could feel his magic and could not reach it.
 
 That was the strange thing, lying on the floor of the cave with his back against a fallen plate of iron and his two arms laid across his lap like pieces of somebody else's luggage. The magic was there. It had not gone anywhere. It sat behind his breastbone where it had always sat, coiled and patient, the way a drawing sits in the hand of a man who has done it a thousand times: every line of it known, every stroke ready. A light. A fold. A wall of force. Fire turned to cold and cold turned to fire. He could see each one perfectly in his mind.
 
-And there was nothing to draw them with.
+And for most of them there was nothing to draw them with.
+
+Not all. He had gone through it in the dark, while Korroc worked, one working at a time, the way a man pats down his pockets after a fall. The fire needed hands. The cold needed hands. The ward, the wall, the long careful shapings he had spent half his life learning to make with his fingers, all of them needed hands, and he had none. But the folds did not. The short hop across a room, the longer step through a door that was not there, the dome of force that he could throw up round himself and whoever stood close: those he had long ago pared down to a word and a will, because a man who needs his hands to escape will one day find his hands held. He could still say a word.
+
+It was not nothing. It was a great deal less than he was used to being.
 
 Caleth looked down at his hands. He had been trying not to, and had been failing for some time, and he made himself do it properly now, the way you make yourself look at a ruined canvas before you decide whether it can be saved.
 
@@ -148,27 +152,37 @@ Nageru came to him last.
 
 He had been at the mouth of the back passage, the one he had held through the ritual against whatever had been in the dark of it, and he came now across the cave with his robes torn and the marks of claws and teeth still showing on his bronze skin through the rents, though Korroc's gold had closed the worst of them. He had Radiance in his hands.
 
-He held it a moment, looking at it. The glaive was quiet. It had shone like the sun in the machine-room and burned the silence off the walls, and now in the dark of the Abyss it was only a long blade on a haft, with Yaniel's hand still somehow in the balance of it.
-
-"I will carry it for you, brother," Nageru said. "Until you can."
-
-"Thank you," said Caleth. He found he meant it more than he could say.
+He held it a moment, looking at it. The glaive was quiet. It had shone like the sun in the machine-room and burned the silence off the walls, and now in the dark of the Abyss it was only a long blade on a haft, with Yaniel's hand still somehow in the balance of it. The glaive did not change shape in Nageru's hand. Like it knew. Caleth filed that as well. 
 
 Nageru knelt and found the baldric and, with great care, slung the glaive across Caleth's back, ducking his head under it and drawing the strap down across his chest so that the haft lay snug along the spine and the blade rode above his left shoulder. The bag at his belt was still there; Caleth had checked it with his elbow, twice, the way you check a pocket for a key. Everything he owned and half of what the party owned in a space no bigger than a loaf. He could not open it. That was all right. Thane could.
 
 Nageru took him under the arm then, not by the hands, never near the hands, and lifted him to his feet.
 
-The cave tilted once and came back. Caleth stood. He was surprised by how much of the rest of him still worked. His legs were fine. His back was fine. He could breathe. He was a whole man from the elbows up and from the elbows down he was a pair of splinted parcels, and he was, he understood with a cold clarity that he did not much like, about as much use to anybody as a portrait of himself.
+The cave tilted once and came back. Caleth stood. He was surprised by how much of the rest of him still worked. His legs were fine. His back was fine. He could breathe. He was a whole man from the elbows up and from the elbows down he was a pair of splinted parcels, and he was, he understood with a cold clarity that he did not much like, a wizard with three words left to him and a glaive he could not hold.
 
 "Well," said Thane. He had come out of his invisibility somewhere in the last hour and was standing with his thumbs in his belt, looking around at all of them. "Here we are."
 
-"We still have a mission," said Caleth.
+"We need not stay here," said Caleth.
 
 They all looked at him.
 
-"Nocticula," he said. "The Queen's charge. Break the courtship, or make our own agreement. That has not changed because the door shut behind us. We are on her side of it now. We were always going to be." He lifted his chin toward the one passage that went up. "And there is only one way out of here."
+"There is a scroll in my bag." He tipped his head down at his own belt, since he could not point. "A working that crosses between the worlds. I cannot read it like this." He lifted his splinted arms an inch. "But Aravashnial can. And Korroc could cast the thing himself, if he spent what the wardstone gave him to do it."
 
-Nobody argued with that. There was nothing to argue with.
+Korroc grunted. "Aye. I could."
+
+"It is not a precise road," Caleth went on. "It does not put you at a door. It puts you somewhere near the door — five miles off, or five hundred, and you do not choose which. After that I would have to fold us the rest of the way, and I cannot fold anyone anywhere until I have hands." He looked round at them. "But it is a way home. I want everyone to know it is there."
+
+Nobody said anything for a moment. Paladin Marr was staring at him as if he had produced a door out of the cave wall, which, Caleth supposed, he had.
+
+"And we still have a mission," said Caleth.
+
+"Nocticula," he said. "The Queen's charge. Break the courtship, or make our own agreement. That has not changed because the door shut behind us. We are on her side of it now. We were always going to be." He lifted his chin toward the one passage that went up. "And there is only one way out of here that goes where she is."
+
+Thane looked at Korroc. Korroc looked at Nageru. Nageru looked at Caleth and inclined his head, very slightly, the way he did when a thing had been decided before anyone said it.
+
+"Aye," said Korroc. "Up, then."
+
+The scroll stayed in the bag.
 
 They gathered up what there was to gather. It was not much; the giant's breastplate and pick and the hall's worth of alchemy were already in Thane's holes, and everything else was in the bag at Caleth's belt, and what was left on the floor of the cave was only the wreck of the machine and the dust and the dead men's shapes. They went back through the caves the way they had come before the ritual, past the dead ends, past the pool of acid with its slow yellow skin, past the turning where the air from the purple lake had made them sick, to the one passage Arueshalae had pointed out to them on the far side of the rift when there had still been a far side. *Up there*, she had said. *That way is out.*
 
@@ -216,7 +230,7 @@ Behind them was the cave.
 
 And the door was shut.
 
-Caleth stood in the dripping heat and understood it, finally, properly, the way he had not let himself understand it in the dark below. There was no road back. Since the crusade had begun there had always been a road back. Kenabres, then the march, then Drezen; however far they had gone into the Wound, however deep, there had always been the knowledge that you could turn around, if you lived, and walk home. That was over. There was no turning around. There was no way home that he knew of, and the man who had been meant to know of one was standing behind him in torn robes, with a staff in his hand and no more idea than anybody.
+Caleth stood in the dripping heat and understood it, finally, properly, the way he had not let himself understand it in the dark below. There was no road back. Since the crusade had begun there had always been a road back. Kenabres, then the march, then Drezen; however far they had gone into the Wound, however deep, there had always been the knowledge that you could turn around, if you lived, and walk home. That was over. There was a scroll in his bag that would throw them at their own world like a stone at a barn, and they would land somewhere within a few hundred miles of where they meant to, and that was not a road. That was a last resort. They had looked at it in the cave and put it away. Whatever came next, they had chosen it.
 
 All these months they had fought things that had come into their world uninvited. That had crossed a line that was not theirs to cross.
 
@@ -238,7 +252,7 @@ Nageru stood very still at the edge of the trees and watched the jungle with his
 
 "It knows we are here," said Nageru quietly. "It is — attending."
 
-And Caleth reached for his magic, out of nothing but habit, the way you put your hand out for a rail on a stair. Not to cast. He could not cast. Only to feel it, to touch the coil of it behind his breastbone and make sure it was still his.
+And Caleth reached for his magic, out of nothing but habit, the way you put your hand out for a rail on a stair. Not to cast; there was nothing here to cast at. Only to feel it, to touch the coil of it behind his breastbone and make sure it was still his.
 
 It was still his. But it was not lying where he had left it. Some of it lay closer than he had ever felt it, closer than it had any right to be, as if this place were holding certain things out to him on an open palm. And some of it was further off, much further, on the far side of a resistance that he had never met before, like trying to draw through cloth. He turned it over in his mind with something like horror and something like fascination. The world did not answer him the way the world answered him. Every line he had ever learned was the same, and the paper was different.
 
@@ -292,7 +306,7 @@ Caleth watched it go into the green. Fiendsplitter was not made for cutting vine
 
 "It likes this," he said, surprised. He swung again. "It's — it's *humming*." He listened. "It says the plants here are wicked enough to count." Another swing; a whole curtain of hanging green came down. "It says this is not as good as a demon but it is better than the floor." He looked at the blade with something close to affection. "Well, I'll take it. It's the first thing it's said since we came through that wasn't at me."
 
-Caleth walked in the middle, empty-handed, with his arms held a little out from his body so nothing would catch them, and was useless.
+Caleth walked in the middle, empty-handed, with his arms held a little out from his body so nothing would catch them, and was very nearly useless.
 
 He had not been useless in a very long time. He found he did not know how to do it gracefully. His hands kept trying to help. He would see a vine coming and his right arm would start to lift, by itself, to push it aside, and the bones would wake and tell him about it, and he would put it down again. Nageru, walking at his shoulder, began without a word to take the vines before they reached him. After the third time Caleth stopped noticing that he was doing it, and then noticed that he had stopped noticing, and did not know how he felt about that.
 
@@ -322,7 +336,7 @@ It came out of the green the way a thing comes up out of deep water. Purple-skin
 
 "Kalavakus," said Aravashnial, before anyone else could.
 
-Caleth knew it too. He had seen its cousins in the Sanctum. Thane stepped back, smooth as a dancer, to Korroc's side. Nageru did not move at all; he was waiting, watching the thing breathe. And Caleth, who could not lift a hand, did the only thing he had left.
+Caleth knew it too. He had seen its cousins in the Sanctum. Thane stepped back, smooth as a dancer, to Korroc's side. Nageru did not move at all; he was waiting, watching the thing breathe. And Caleth, who could not lift a hand, and had nothing left to him but the folds and a voice, used the voice first.
 
 He stepped forward and spoke to it.
 
@@ -358,11 +372,13 @@ The demon on Korroc attacked again and found nothing but shield, and under the s
 
 So it folded.
 
-It came out of the air beside Caleth. Right beside him. He felt the heat off its hide and smelled it, sour and hot, and saw one great clawed hand come up, and had a single bright cold thought — *I cannot even lift my arms* —
+It came out of the air beside Caleth. Right beside him. He felt the heat off its hide and smelled it, sour and hot, and saw one great clawed hand come up, and had the word ready. It was on his tongue. He had been holding it there since the first demon charged him, the fold that would put him twenty feet up the trail behind Thane's back, or the dome that would shut him away under a hard bright shell of force; he had only to say it —
 
 Aravashnial flicked his fingers.
 
-It was nothing. A gesture like a man brushing crumbs off a table. And the demon was back where it had started, at the edge of Korroc's shield, blinking, its claw still raised over the place where Caleth had been.
+It was nothing. A gesture like a man brushing crumbs off a table. And the demon was back where it had started, at the edge of Korroc's shield, blinking, its claw still raised over empty air.
+
+Caleth shut his mouth on the word, unsaid. His uncle had been faster. He found he did not mind.
 
 Caleth had seen him do it once before, in the Ahari Gorge, with a vrock. *What do you think a Riftwarden does?* He had not forgotten it. He found he had forgotten how it felt to be on the right side of it.
 
@@ -786,13 +802,13 @@ Behind her, in the street, the incubus decided, belatedly, that it was worth it 
 
 Nageru hit him.
 
-Caleth had never seen the monk pull a blow before. He saw it now. It was a hard, short, perfectly judged punch, straight to the face, with all the killing taken out of it, and the incubus's nose broke with a crack like a dropped plate and he reeled backward with blood down his chin. The second one landed under the ear, lighter still. The incubus's eyes rolled up and his knees went soft and he stood there, swaying, as stupid as a stunned ox.
+It was a hard, short, perfectly judged punch, straight to the face, with all the killing taken out of it, and the incubus's nose broke with a crack like a dropped plate and he reeled backward with blood down his chin. The second one landed under the ear, lighter still. The incubus's eyes rolled up and his knees went soft and he stood there, swaying, as stupid as a stunned ox.
 
 Thane went through his coat like a man going through his own pockets. Three seconds. Four. Out came the purse.
 
 Through all of it, Caleth looked at the crowd.
 
-It was all he had. He could not fight. He could not cast. But he could stand, and he could look, and he did. He looked at every face that turned their way. A tiefling with a cart. Two dwarves on a doorstep. A thing with a beak. One by one, he met their eyes and held them, coolly, with the whole of the composure his years in Kenabres had taught him, the look that said: *this is no concern of yours, and you know it.* One by one, they found it was no concern of theirs, and looked away.
+It was the most useful thing he had. He could not fight, and a fold or a dome in the middle of a crowded street would only tell the whole city that something worth watching was happening. But he could stand, and he could look, and he did. He looked at every face that turned their way. A tiefling with a cart. Two dwarves on a doorstep. A thing with a beak. One by one, he met their eyes and held them, coolly, with the whole of the composure his years in Kenabres had taught him, the look that said: *this is no concern of yours, and you know it.* One by one, they found it was no concern of theirs, and looked away.
 
 And then his eyes came back to the succubus in green.
 
@@ -933,6 +949,14 @@ Caleth paused. It was a very small pause, the length of a breath. He could not s
 She grinned. A broad, delighted grin that showed a gold tooth. "I knew it. I knew it! I can spot a newcomer a mile off." She seemed very pleased with herself. "Several rooms, or one suite big enough for all of you?"
 
 "A suite would be perfect."
+
+She named a price.
+
+Caleth kept his face still. It was a very good face for keeping still, and it needed all of it. It was nearly twice what the best house in Kenabres would have asked, for the best rooms, on a feast night. He looked at the clean common room, the soap-smell, the little hand-shaped flowers in the window boxes, and could see nothing in any of it to explain the figure, and supposed that in a city where a scroll cost a house, a bed cost a horse.
+
+Behind him he heard Thane breathe out through his nose, long and slow.
+
+"That will do," said Caleth.
 
 "Come on, then. I've got just the thing." She unhooked a key from the ring and handed it over, and then, remembering, turned a big ledger round on the counter and pushed it toward them with a pen laid in the crease.
 

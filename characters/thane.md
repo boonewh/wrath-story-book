@@ -129,7 +129,18 @@ His faith is **divine but not warmly so.** He doesn't pray for forgiveness; he p
 - Charge: **Levitation.**
 - Used in Chapter 3 to ascend the rat-hole, Chapter 10 on the chapel stairs, and **Chapter 21 to float up a hill-sized rock formation** to reach Fiendsplitter, then back down.
 
-## Current State (End of Session 33)
+## Current State (End of Session 34)
+
+### ⚠⚠ SESSION 34 — EVERYBODY'S POCKETS (Ch 34, Caleth POV)
+- **Pointed Aravashnial at Caleth's hands** in the cave (a jerk of the chin). *"Here we are."*
+- **⚠ THE TRACKS SHIFT on Vazglar (GM's per-character beat):** his companions' prints look distorted and move at the edge of his eye — *"Tracks seem to shift here. Or something."* Tracking here will be harder than it should be. **The cut trail grows back behind them.**
+- **Led the party** after Aravashnial's *"We're in their home"* (*"Not helpful"*) and the news that Nocticula is on Alushinyrra (*"Of course it would. Why?"*): ***"There's ruins… We start there."*** Cursed in Dwarven at the moon: *"Not exactly what I expected."*
+- **Heard the kalavakus first** (*"Grunting… Like a pig. A big one"*); **killed the one on Korroc** — rolled behind it, a knife to the hilt, then three more after Aravashnial's flick. Wiped his mother's blade on a leaf. *"You didn't even swing."*
+- **Shrine of Nocticula:** threw **a blanket from his portable hole** over the hidden statue; **cut his palm with his father's knife and bled on the crossbow statue.** **Shoved Paladin Marr through the portal** and went last.
+- **Alushinyrra:** **guided Marr's sword back into its sheath** (*"Nobody else has one out. Don't be the one who does"*). **Read the tavern with Alseta's gift** (Will: his inquisitor's sense of a creature's nature; no game terms): evil and chaos plenty — **and plain ordinary folk, and one man "I'd have let into my mother's house."** *"Didn't expect that."* *"What in all the hells are you so excited about?"* (to Aravashnial).
+- **Saw the pickpocket instantly**; ***"Give back the purse or I'll kill you in the street"***; went through the stunned incubus's coat; **slammed the purse into Marr's breastplate: *"Put that under something. For the gods' sake."*** Muttered about Aravashnial's robes (*"like a lighthouse"*).
+- **Chose the shop and held its doorway.** **Counted out Caleth's 2,300 gold marks** — ✔ **THE GRUMBLE IS PAID:** *"I'm carrying two holes… I'm everybody's pockets and now I'm your hands… If I fall in one of these holes, cousin, you'll have nobody to blame but yourselves."* Korroc: *"Aye. We'll put up a stone."* **Still carries both holes.**
+- **Cast the night-without-sleep working** in the suite. **Went out walking with Aravashnial** (*"I'll go with him"*) — ⚠ **so he did NOT hear Marr's report.**
 
 ### ⚠⚠ SESSION 33 — HE KILLED THE BOAR (Ch 33, Korroc POV)
 - **Killed the first giant invisible and in silence** (Caleth's dust); hamstrung the third from behind before it reached the door; dodged Caleth's wand-fireball invisible.
@@ -140,7 +151,7 @@ His faith is **divine but not warmly so.** He doesn't pray for forgiveness; he p
 - **⚠⚠ KILLED THE NALFESHNEE** — planted himself in front of it, between it and Caleth, *"the bravest stupid thing"* Korroc had seen him do; blinked its bite, took its claw; rolled to its wall side; knives until it fell. **Then cast invisibility** (his own spell) and killed a vrock from behind, and **popped two images** of the last. *"I like her more every day"* (Arueshalae).
 - **Dug out the survivors** still invisible, outlined in settled purple dust: **two paladins** (one moving, one not) — ***"And part of a third"*** — and, with the living paladin, **lifted a machine plate off Aravashnial.**
 - ***"Well. Welcome to the Abyss."***
-- **⚠ Carries BOTH portable holes** — *"one of his portable holes"* at the barracks. After Ch 32's *"I'll fall in,"* **Will wants him to grumble about carrying both** in a later chapter.
+- **⚠ Carries BOTH portable holes** — *"one of his portable holes"* at the barracks. After Ch 32's *"I'll fall in,"* **Will wants him to grumble about carrying both** in a later chapter. **✔ Paid in Ch 34** (counting Caleth's gold).
 - **Advancement: Level 13** (still Mythic 5).
 
 ### ⚠⚠ SESSION 32 — HE KILLED MINAGHO (Ch 32, Caleth POV)
@@ -355,6 +366,7 @@ His faith is **divine but not warmly so.** He doesn't pray for forgiveness; he p
 - **Next:** Drezen is held. In front of him: a Vhane at an anvil he does not trust, **four Nahyndrian elixirs nobody can find**, an argument with Caleth that never got finished, and a whisper that stopped for no reason he will accept.
 
 ## Established Moments
+- **Chapter 34 (Caleth POV):** *Gold Is Gold.* Watched his own cousin's footprint move. Led them to the ruins. Knifed a kalavakus four times. Bled on a demon's statue and shoved a boy through a portal. Sheathed a frightened paladin's sword for him. Found an honest man in a demon's tavern. Took back a purse in the street. **Counted out a fortune and finally complained about the holes.** Went out walking with the elf.
 - **Chapter 33 (Korroc POV):** *The Line of Dwarves.* Killed a giant nobody heard fall. Took the false door's runes off with a little blade. Got insulted by a machine. **Stood square in front of a nalfeshnee** and killed it. Vanished and killed a vrock. Dug a paladin, half a paladin and Aravashnial out of the rubble in a coat of purple dust. *"Welcome to the Abyss."*
 - **Chapter 32 (Caleth POV):** *No Longer Mine.* Cast Alseta's blessing, vanished, and opened the lamia's throat. **Killed Minagho with a knife in the back.** Finished the cambion. Grumbled over a second portable hole. **Found Yaniel standing in a cupboard, knew her face, and carried her to the bed.**
 - **Chapter 29 (Caleth POV):** *The Center of the Fire.* Opened an arcane lock with his fingers. **Lost his magic at a lead room's threshold and went in anyway**, and broke its runes with charcoal. Cut a thanadaemon before it had finished forming. *"Deception on top of deception."* **Sent first down the stair, and the voice knew it.** Invisible among templars; killed one coming out of the cloud. **Loosed the arrow from the platinum box at Vang and missed**, then walked the length of the hall to get it back. Heard Caleth say who Vang had killed.

@@ -1,9 +1,16 @@
 ---
 name: riftwarden-council-in-drezen
-description: Interlude 3 - the Riftwarden Council sent three representatives to Drezen to take "compromised" Field Agent Aravashnial away for interrogation; Irabeth refused. They now oversee the Riftwarden safehouses there, one may stay as advisor, and they do NOT know who Caleth is.
+description: Interlude 3 - the Riftwarden Council sent three representatives to Drezen to take "compromised" Field Agent Aravashnial away for interrogation; Irabeth refused. ⚠⚠ Ch 34 - the three ruled her orders invalid and planned to take him once the four were through the rift; Aron set two paladins on him. They do NOT know who Caleth is.
 metadata:
   type: project
 ---
+
+> # ⚠⚠ SESSION 34 (Ch 34) — THEY OVERRULED THE COMMANDER
+> - **By Paladin Marr's report** (Aron's man; secondhand): **the three decided Irabeth's orders were invalid** — they need not obey her about one of their own — **and planned to take Aravashnial once the four were through the rift.** **Aron learned of it and sent two of his paladins west with the Queen's company** with orders never to leave the elf. Both were pulled through with him; one died.
+> - ⚠ **How it was to be done, by whose hands, and whether the three were at the Fane are NOT established** (Will: *"decided by the three"*). Do not put Ostrane in it.
+> - **Aravashnial's public argument with Ostrane** before the ritual (who should read it) will look bad *"when we go back."*
+> - **Who knows:** Caleth, Korroc, Nageru. **Not Thane, not Aravashnial** (out walking). Caleth: ***"I would hate to have to go on crusade against the Riftwardens."*** Korroc: *"Aye."*
+> - They still do not know who Caleth is — and now it matters more.
 
 **New canon from Interlude 3 (Ch 30.5).**
 

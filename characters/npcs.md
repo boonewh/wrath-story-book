@@ -34,6 +34,16 @@
 
 ### Aravashnial
 
+> # ⚠⚠⚠ SESSION 34 (Ch 34): KORROC'S LINK IS ON HIM — AND THE COUNCIL MEANT TO TAKE HIM.
+> - **Bruised and battered**; stood with help at first, then sturdy. **Cursed Master Ostrane at length in high Elven** for hurrying the working (*"I told him not to hurry it"*), then said *"Interesting"* at the cave — and, seeing Caleth's arms, **an older, worse Elven curse.** Knelt by Caleth and **asked before touching: *"May I?"*** (he will not lay unasked hands on anyone).
+> - **✔✔ KORROC'S LIFE LINK IS ON HIM**, strengthened to half. ***"Is that wise?"*** — *"Don't argue."* He watched Korroc walk away *"as if he were reading a page in a hand he did not recognize."* ⚠ **What he knows of why it took so long is not established.**
+> - **On Vazglar:** fascinated, bright-eyed. *"We are in their home. It is going to be foreign."* **Named Vazglar; said Nocticula keeps her court on Alushinyrra** and he does not know how to get there.
+> - **Named the kalavakus first.** **⚠ Riftwarden power: when a kalavakus folded beside Caleth, he flicked his fingers and it was back where it started** (cf. the Ahari Gorge vrock, Ch 11).
+> - **At the shrine** he felt the statues' magic with Caleth and said nothing; agreed it might open to Nocticula; **said Nocticula's prayer in old Abyssal**, flawlessly, to wake the fourth statue — *"You would be surprised what you learn when you are researching demons… That one was in a monograph. Badly bound."* ⚠ **A perfectly believable answer** (Will) — Caleth filed a small unease anyway.
+> - **Alushinyrra delights him** — *"What has been written about this city is very scant. And it appears to be not altogether correct."* Began a working against the succubus in green; Korroc stepped in first and **he let it go.** *"It may be that we should maintain a lower profile."* **Felt Caleth's healed bones, with leave: "Good."** *"Night and day are not so very different here… That is as dark as it will get."*
+> - **Went out walking the city with Thane** at the session's close — ⚠ **so he did NOT hear Marr's report.**
+> - **⚠⚠ MARR'S REPORT (Aron's man):** **the Council's three in Drezen ruled Irabeth's orders invalid and planned to take him once the four were through the rift**; Aron set two paladins on him to prevent it. **He argued with Ostrane before the ritual** about who was better qualified to read it — *"people heard it."* Marr thinks he was pulled through by standing too close to the ritual. ***"None of this is going to look good for him. When we go back."*** See `memory/riftwarden-council-in-drezen.md`.
+
 > # ⚠⚠⚠ SESSION 33 (Ch 33): HE IS IN THE ABYSS.
 > - Came to the Fane with the Queen. Looked at the rift with **a scholar's hunger** Korroc had not seen since Kenabres: *"I wish I had more time to study it… There is so much it could teach us."* Walks well again.
 > - **Briefed Caleth on the ritual**, a hand on his shoulder: stay in step with the other caster; ***"a frightened man hurries — do not match him. Pull him back."*** If it closes too fast: *"It will be catastrophic. I don't know how."*
@@ -255,6 +265,7 @@ Found by Korroc's lifesense in **the third cell on the left** of the Ivory Sanct
 ---
 
 ### Aron Kir
+**⚠ Ch 34 (by Marr's report): he SENT TWO OF HIS OWN PALADINS WEST WITH THE QUEEN'S COMPANY** — Marr and the man who died in the Abyss-side cave — **with orders to stay with Aravashnial and never let him out of their sight**, because he had learned that **the Council's three had ruled Irabeth's orders invalid and meant to take the elf once the four were through the rift.** ⚠ **Aron himself did not go to the Fane** (Ch 31 lists the company). *(The GM supplied this after the fact; Chs 31 and 33 call all the paladins the Queen's — read "the Queen's company" as including Aron's two.)*
 **⚠⚠ Ch 30: HE RODE FOUR HOURS BESIDE THE IMPOSTER AND BROUGHT IT HOME.** There was an attack on the citadel; Aron went back from the bell fortress that morning, **and "Aravashnial" rode with him** — four hours side by side, *"He talked about the bell."* He was in the command room when the party came in, mid-report on the drakes, and was walked out of his own sentence. He went up to the empty study with them and took it the way Aron takes things, slowly and all the way down: *"He was —"* then *"I rode next to him for four hours,"* then **a word Korroc had not known he had in him.** He went straight to Irabeth, **put the citadel on alert and had everyone start looking** — and took Caleth's warning with him: *"It wore his face well enough to fool me. It has been in the command room. It has heard every word we have said since the spring. Tell them to be careful what they're looking for."* ⚠ **Nothing was found.** Do not write him as blaming himself out loud; he has not.
 **Ch 25:** On the tower top in the dawn attack; an incubus was on him (Thane finished it) and **a drake grabbed him and started to lift off** — Caleth caught him and folded them both clear. **Minor hurt.**
 **Status:** Living. In Citadel Drezen. **⚠ NAMED *WARDEN OF DREZEN* BY IRABETH after the citadel fell (Interlude 2).** New canon from the GM — the title comes from the adventure path, where Irabeth appoints him. Use it going forward; "the warden" is now a valid way to refer to him in prose.
@@ -1460,6 +1471,7 @@ A fly demon: a tall man's shape in **an elegant, beautifully cut red coat** with
 ## New in Interlude 3 (Ch 30.5)
 
 ### The Riftwarden Council's representatives *(three, unnamed)*
+**⚠⚠ Ch 34 (Marr's report, secondhand): THE THREE DECIDED THAT IRABETH'S ORDERS WERE INVALID** — that they need not obey the Commander about one of their own — **and planned to take Aravashnial once the four had gone through the rift.** Aron learned of it and set two paladins on the elf. ⚠ **How, where and by whose hands it was to be done is not established** (Will: *"decided by the three"*); whether they were at the Fane is not established. **Caleth, Korroc and Nageru know; Thane and Aravashnial do not yet.**
 A **tall, gray-haired human man** in dark blue, narrow face, trimmed beard, used to being obeyed (the speaker); **an elven woman** whose face gives nothing away; **a younger human woman**, about thirty, with a leather folio. No insignia. They sat in on Aravashnial's debriefing and demanded he be removed to *"Council supervision"* for interrogation; **Irabeth refused.** They now oversee the Riftwarden safehouses in Drezen; **one may stay as advisor.** One of them (a man) tried to take Aravashnial's records and stormed out: *"That man is absolutely insufferable."* ⚠ **They do not know who Caleth is.** See `memory/riftwarden-council-in-drezen.md`.
 
 ### The neh-thalggu *(named Interlude 3)*
@@ -1504,5 +1516,28 @@ The Queen's two wizards, **brothers**, identical robes and beards; Korroc can't 
 - **The Queen's paladins:** **one survived on the Abyss side** (young, arm hanging, helped free Aravashnial); **one dead**; **a third cut apart by the closing — part of him came through.** Korroc said rites. Others' fates on the Material side are not established. *(All unnamed.)*
 - **⚠ Demons died here too** — nothing went home. See `memory/demons-banished-a-hundred-years.md`.
 
+## New in Session 34
+
+### Paladin Marr *(surname from the table; no first name given)*
+**The paladin who survived the closing.** Young; dust in his hair; **one of Aron's men, not the Queen's** (see *Aron Kir*). Arm hanging after the closing — **Korroc healed it, asked his name, and put him on the life link at half.** Watched the dead paladin and the remains of the third **vanish** from the cave when the ritual's pressure faded. Stared at the jungle; **had his sword out in Alushinyrra's plaza until Thane sheathed it for him**; hesitated at the portal and **Thane shoved him through**. **His purse was picked by an incubus**; Thane got it back: *"Put that under something."* At the inn, alone with Caleth, Korroc and Nageru, **he told them what Aron knew** — the Council's three, the plan to take Aravashnial, the argument with Ostrane — and that *"none of this is going to look good for him. When we go back."* *(Says "when.")*
+
+### The dead paladins *(Ch 33 → Ch 34)*
+**Both vanished** — the whole dead paladin (Aron's other man) and **the part of the third** (the Queen's) — as the rift-and-ritual pressure left the cave. **Nobody knows where.** Caleth: *"I would like to think they have gone home."* (Will: the table assumes the Material Plane; no one knows.)
+
+### Two kalavakus *(Vazglar, Ch 34)*
+Purple, horned (skull, backs of the arms), clawed, tailed; **they fold short distances in a fight.** Named by Aravashnial. Ignored Caleth's Abyssal greeting. **Both DEAD** — Thane and Nageru. ⚠ **They died; nothing goes home from the Abyss.**
+
+### In Alushinyrra *(Ch 34)*
+- **The tavern's succubus server** — plain dark gown, apron, wings pinned close. Told them where they were (*"You're in Alushinyrra, love"*); took Mendevian gold (***"Gold is gold"***). Caleth had Thane tip her well.
+- **A second succubus server** — told Nageru the way to Nocticula: *"Oh, honey… You'll have to get in line."* Named **Vellexia** and the **Rapture of Rupture** and gave directions (the high city). Listed the market's magic shops when Caleth asked for a healer — **healing here is bought, not given.**
+- **The pickpocket** — a slim dark-haired incubus in a close-cut coat; cut Marr's purse; squared up to Nageru and laughed it off; reached for a weapon; **broken nose and stunned** (Nageru's pulled punches); Thane took the purse back. **Left alive in the street.**
+- **The succubus in green** — tall, red-haired, green silk, a glass in her hand by a fountain; **watched the scuffle and went for Aravashnial's back**; Korroc stepped in. ***"Torag? How unusual… You must be newcomers… I hope you enjoy your stay."*** Korroc: her smile was *"far too sweet."* ⚠ **Who she is and what she wanted: not established.**
+- **The cambion merchant** — older, stout, red-skinned, gray-horned, spectacles on a chain, inkstained finger; a narrow shop of dark wood and green glass with **a painted eye** on the sign and a bell on the door (prose detail). Took the arms for a mine accident (*"The pits are a scandal"*). **Sold the bone-and-flesh scroll for 2,300 gold marks**, weighed every coin; *"I am open every day."*
+- **The dwarven innkeeper** — broad, gray-braided, gold tooth; *"I can spot a newcomer a mile off."* **Charged nearly twice what Kenabres's best would** (Will; no reason given). Read **Korroc Stonevein** in her register: *"Good name."* Their suite is on the third floor.
+
+### Vellexia *(named Ch 34; not met)*
+Runs **the Rapture of Rupture**, up in the high city of Alushinyrra. **She judges who is worthy to see Nocticula.** *(AP spelling; the notes wrote "Rapture of Rapture.")*
+
 ### Nocticula *(named Ch 31; never met)*
+**⚠ Ch 34: she keeps her court on ALUSHINYRRA** (Aravashnial), not Vazglar. **A ruined shrine to her stands on Vazglar** (see `lore/worldwound.md`). An audience goes through **Vellexia**.
 **Demon lord, ruler of the Midnight Isles** in the Abyss, *"the Queen of Shadows"* in the journal. **Has not given permission** for the crystal mining on her realm and **has not agreed** to join Baphomet's cult in the war. The Templars (Minagho, Hepzamirah) are trying again. The Queen wants her kept out — or an agreement.

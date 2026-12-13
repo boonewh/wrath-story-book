@@ -1,9 +1,18 @@
 ---
 name: aravashnial-taken
-description: ⚠⚠ Ch 30 OVERTURNS Chs 24-30 - the Aravashnial who "walked home" and lived in Drezen for two months was an IMPOSTER, and it is GONE without a trace. The REAL elf was in a cell in the Ivory Sanctum the whole time and was rescued in Ch 30, starved, collared, with five Nahyndrian crystals in him. Vang force-fed him an elixir and tried to put something else inside him AND IT FAILED. What the impostor was, how it passed every check, and where it went are ALL OPEN.
+description: ✔ Ch 34 - Korroc's life link is finally on the real Aravashnial, in the Abyss; and the Riftwarden Council's three meant to take him once the four went through the rift. ⚠⚠ Ch 30 OVERTURNS Chs 24-30 - the Aravashnial who "walked home" and lived in Drezen for two months was an IMPOSTER, and it is GONE without a trace. The REAL elf was in a cell in the Ivory Sanctum the whole time and was rescued in Ch 30, starved, collared, with five Nahyndrian crystals in him. Vang force-fed him an elixir and tried to put something else inside him AND IT FAILED. What the impostor was, how it passed every check, and where it went are ALL OPEN.
 metadata:
   type: project
 ---
+
+> # ✔✔ SESSION 34 (Ch 34) — THE LINK IS LAID. AND THE COUNCIL MEANT TO TAKE HIM.
+>
+> - **✔✔ KORROC LAID THE LIFE LINK ON THE REAL ARAVASHNIAL**, first thing in the Abyss-side cave, and on **Paladin Marr**; **both strengthened to half.** Shown from Caleth's side: Marr without a thought, then **three or four breaths of stillness before the elf**, hand stopped an inch off, ***"With your leave,"*** the word said like *"a thing you are not sure you are still allowed to say."* ***"Is that wise?" / "Don't argue."*** ⚠ **Korroc's interior is still unwritten** — what it cost him is for a Korroc POV. ⚠ **What Aravashnial understood of the delay is not established.**
+> - **Caleth knows the old link was on the impostor** (Will) and realized he did not know whether Korroc had reached for the real man since. Filed; unsaid.
+> - **⚠⚠ PALADIN MARR (Aron's man): the Council's three in Drezen ruled Irabeth's orders invalid and planned to take Aravashnial once the four were through the rift.** Aron set Marr and the dead paladin on him to prevent it. He also **argued publicly with Ostrane** before the ritual about who should read it. *"None of this is going to look good for him. When we go back."* **Caleth, Korroc, Nageru know; Thane and Aravashnial do not** (they were out walking). See [[riftwarden-council-in-drezen]].
+> - **He said Nocticula's prayer in old Abyssal** to open the shrine's portal — *"You would be surprised what you learn when you are researching demons."* **Believable (Will).** Caleth filed a coin-sized unease; do not build on it without the table.
+> - **His Riftwarden flick** sent a folding kalavakus back where it started. **Alushinyrra delights him.** He asks before touching anyone (*"May I?"*).
+> - **⚠ A way home exists — Caleth's cross-worlds scroll, which he can read** — and the party chose the mission.
 
 > # ⚠⚠⚠ SESSION 33 (Ch 33) — HE IS IN THE ABYSS, AND THE LINK IS STILL NOT LAID
 >

@@ -1,9 +1,14 @@
 ---
 name: caleth-hands-crushed
-description: Ch 33 - the closing rift crushed both of Caleth's arms (fingers to above the wrists); Korroc set the bones by hand and splinted them. Both arms useless, he cannot cast. Table rule - healing magic heals bone as it finds it, it cannot set it.
+description: Ch 33 - the closing rift crushed both of Caleth's arms; Korroc set the bones by hand. ✔ HEALED in Ch 34 by a bought bone-and-flesh scroll Nageru read. Table rules - healing cannot set bone; the life link shares damage, not conditions; Caleth's folds and force dome are verbal-only, so he was never fully helpless.
 metadata:
   type: project
 ---
+
+> # ✔ SESSION 34 (Ch 34): HEALED.
+> - In **Alushinyrra** a cambion merchant sold them **a scroll that regrows bone and flesh** (table: regeneration; never named in prose) for **2,300 gold marks** — Caleth's gold, Thane counting. **Korroc could not cast it; Nageru read it.** The bones drew straight, painlessly; *"Good as new."* Aravashnial felt them, with leave: *"Good."*
+> - **⚠ HE WAS NEVER WHOLLY HELPLESS (Will, for Richard):** **his folds (short hop, dimension door) and his dome of force are verbal-only.** With crushed arms he could still escape or ward. **When a kalavakus folded beside him he had the word ready; Aravashnial's flick beat him to it.** Everything else he casts needs hands.
+> - **How to apply now:** the arms are whole; nothing lingers (Will). Keep the two table rules below.
 
 **Fact (Will, Session 33):** when the Midnight Fane rift closed, the natural rock came back where the rift had been **with Caleth's hands inside it**, then threw him out. **Both arms crushed**, fingers to above the wrists. **Both arms are useless and he cannot cast.**
 

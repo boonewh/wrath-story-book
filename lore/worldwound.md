@@ -427,3 +427,28 @@ Room descriptions at the table were read from the published adventure; the chapt
 - **The dome:** a vast crystal-hung cavern; **a twenty-foot mound of crystal** in the middle; **eight web-filled alcoves** at different heights — **three bebiliths** (dead).
 - **The lake cave:** the floor drops into **a lake of boiling purple** where crystals form and sink back; it curves away left out of sight. **Its fumes are not Abyssal** and harm mortals (they drew strength out of Caleth). Crossed with held breath along the near edge.
 - **Beyond:** a branch; **a side cave with a bubbling acid pool**; tunnels that dead-end; and **one passage right and up, with moving air — to the surface, to Vazglar**, one of the Midnight Isles (Arueshalae). **Nageru held the back passage** off the arrival cave during the ritual; the vrocks came that way. ⚠ **What else is down there is not established.**
+
+### Vazglar — the surface (Ch 34)
+- **The passage up** from the Abyss-side caves warms and thickens: wet earth, flowers, faint metal, **a rotten-fruit sweetness**; every instinct says the air is *wrong* though nothing can be found wrong with it.
+- **It opens at the foot of an enormous sheer black pinnacle**, running with water, rising out of sight. Before it, **a hot, dripping jungle**: towering trees, vines, **pale open flowers**, loud with calls; one far cry sounds like **a woman weeping**.
+- **An enormous moon** — several times the size of the home moon; clear pale light, no warmth. **Other black spires** stand out of the canopy to the horizon *"like broken teeth,"* **winged shapes circling their peaks.** **No known stars.**
+- **The jungle responds** — branches against the breeze, leaves folding at Nageru's passing, silence moving from place to place. **Tracks distort and shift** (Thane). **A cut trail regrows within minutes.** **Magic sits differently**: some workings closer than ever, others behind a resistance (Caleth). **The evil has no source** — it is everywhere (Korroc).
+- **A narrow, nearly overgrown trail** leads from the pinnacle to the ruins. **Two kalavakus** attacked on it (dead).
+
+### The shrine of Nocticula on Vazglar (Ch 34)
+- **A partly collapsed temple of gray stone** in the jungle: **the east and north walls fallen** to vine-grown rubble; **the south and west standing nearly a hundred feet high, with part of a dome.** A single **bloodstained altar stone.** **Six statues of Nocticula** in alcoves. Aravashnial: *"A shrine to Nocticula."* Why it is ruined: *"I have no idea."*
+- **Four statues bear Abyssal engravings and four runes on the wings; they are the key to a portal:**
+  - **Arms, wings and tail wrapped tight** — *"In the darkness, our lady is unseen yet not unknown."* → **covered with a blanket.**
+  - **A coy smile** — *"To know our lady's kiss is to know the truest form of bliss."* → **kissed (Nageru).**
+  - **Aiming a hand crossbow, cold** — *"To know death at our Lady's will is to become one with her world."* → **blood (Thane's palm).**
+  - **A human heart held high in exaltation** — *"Our lady in triumph as the seed of a new Midnight Isle is harvested."* → **Nocticula's prayer in old Abyssal (Aravashnial).**
+  - **The other two** are generic statues of her (Will).
+- **The portal opens in the floor under the dome and leads to Alushinyrra.** ⚠ *(GM's room keys B1–B4 never appear in prose.)*
+
+### Alushinyrra — Nocticula's city (Ch 34)
+- **Nocticula keeps her court here** (Aravashnial). One of the Midnight Isles; ⚠ **how it lies relative to Vazglar is not established** (reached by portal).
+- **The plaza:** vast, paved in **polished red-purple stone** that mirrors the moon. Around it **towers hundreds of feet tall joined by high arches and bridges**, **domes of stone and metal**, carved balconies, **black marble columns**, **lanterns of violet, crimson and gold.** The city runs to a purple haze on every horizon. **A harbor**, with more city across the water. *"Disturbingly beautiful."*
+- **The people:** succubi in fine clothes, demons haggling at stalls, tieflings, cambions with attendants, **humans, elves, dwarves**, and stranger things; **winged demons fly between towers; folding is as common as walking.** Music, roasting meat, bread, perfume, incense — and blood. **Nobody is at war.** *"What demons do when they are not at war with your world."*
+- **The market central** (near the plaza): **a tavern** (low-beamed, mixed company; Thane's read found evil and chaos but also **ordinary people and at least one good man**); **magic shops, not healers** — healing is bought; **the cambion's shop** (painted eye on the sign, prose).
+- **The inn** (three streets from the shop, prose): gray stone, window boxes of black-and-violet hand-shaped flowers (prose), a **dwarven innkeeper**; **a third-floor suite**; **nearly twice Kenabres's prices.** **Night barely darkens** — the moon's light only thins (Aravashnial).
+- **The Rapture of Rupture** — **Vellexia's** house, up in **the high city**; she judges who may see Nocticula.

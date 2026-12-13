@@ -889,3 +889,26 @@ Caleth's own, read on his knees after the lake's fumes.
 
 ### Splints
 Two iron rods from the wrecked machine, bound to Caleth's arms with strips of Korroc's arming coat.
+
+## Session 34 (Ch 34)
+
+### The cross-worlds scroll — Caleth's way home *(table: plane shift)*
+**Caleth carries it in the bag of holding** (Will). **Aravashnial can read it; Korroc could cast the working himself by spending the wardstone's power.** It is **not precise**: it lands the travelers **five to five hundred miles from the target**, after which someone must fold the rest of the way. Caleth told everyone in the Abyss-side cave that it exists — ***"I want everyone to know it is there"*** — **and the party chose the mission. Unused.** Where he got it: not established. No game name in prose.
+
+### The bone-and-flesh scroll — spent *(table: regeneration)*
+Bought from a cambion merchant in Alushinyrra's market for **2,300 gold marks** (Caleth's gold; Thane counted it; the merchant weighed every coin). **Beyond Korroc's gift**; **Nageru read it.** **Caleth's bones knit straight, painlessly — "Good as new."** No game name in prose.
+
+### Caleth's splints — off
+Removed by Korroc before the reading.
+
+### Radiance
+**Nageru carried it slung across Caleth's back** while his arms were crushed. **⚠ It did not change shape in Nageru's hand** — *"Like it knew"* (Will's hand edit to Ch 34; Caleth filed it). ⚠ What that means is not established. Caleth can hold it again.
+
+### Fiendsplitter
+**Korroc picked it up** off the Abyss-side cave floor. It talked all session: content hacking Vazglar's vines (*"wicked enough to count"*), aggrieved at not swinging at the kalavakus, frantic in Alushinyrra's crowds.
+
+### The two portable holes
+**Still both Thane's.** ✔ **The owed grumble is paid** (Ch 34, counting Caleth's gold). A blanket came out of one for the shrine statue.
+
+### Gold
+Caleth's purse paid the scroll; **the inn costs nearly twice Kenabres's best** (Will). **Mendevian gold passes in Alushinyrra** (*"Gold is gold"*). The local coin is spoken of as **gold marks**.

@@ -1,6 +1,6 @@
 ---
 name: midnight-fane-and-the-abyss-mission
-description: Session 31 / Book 4 opener - Queen Galfrey's mission. Close the Midnight Fane rift with copper plates from the Lexicon of Paradox, powered by the four themselves; someone must hold a plate on the Abyss side with no way back; destroy the crystal pipeline and keep Nocticula out of the war. The party is inside the Fane; a woman with Yaniel's face is there.
+description: ⚠ S34 - the party is in Alushinyrra, Nocticula's city; Vellexia at the Rapture of Rupture is the way to her; they chose the mission over a plane-shift home. Session 31 / Book 4 opener - Queen Galfrey's mission. Close the Midnight Fane rift with copper plates from the Lexicon of Paradox, powered by the four themselves; someone must hold a plate on the Abyss side with no way back; destroy the crystal pipeline and keep Nocticula out of the war. The party is inside the Fane; a woman with Yaniel's face is there.
 metadata:
   type: project
 ---
@@ -51,7 +51,17 @@ metadata:
 - **⚠⚠ THE RIFT IS CLOSED — BADLY.** Reversal, black vortex, lightning both sides, a death-shriek of thousands, every crystal exploding — and **natural rock where it had been, with Caleth's hands inside it.** See [[caleth-hands-crushed]].
 - **⚠⚠ WHERE THEY ARE:** a plain dark cave on the **Abyss side**, the whisper gone: **the four; Aravashnial** (pulled through, alive, under a machine plate until Thane freed him); **one living paladin, one dead, part of a third** (cut apart by the closing); **Fiendsplitter on the floor.** **Korroc has not laid the link on Aravashnial.** *"Welcome to the Abyss."*
 
+## Session 34 (Ch 34) — Vazglar, the shrine, Alushinyrra
+- **The way home exists:** **Caleth's cross-worlds scroll** (Aravashnial can read it; Korroc could cast it by spending wardstone power; lands 5–500 miles off target, then a fold). **They chose the mission.**
+- **The dead paladins vanished** as the cave's pressure faded. **Korroc laid the link on Aravashnial and Marr.**
+- **Vazglar:** jungle, a vast moon, black spires; shifting tracks; **two kalavakus** (dead). **Nocticula is NOT on Vazglar — her court is on ALUSHINYRRA.**
+- **A ruined shrine of Nocticula** with a **four-statue portal key** (blanket, kiss, blood, prayer) **→ Alushinyrra.** See `lore/worldwound.md`.
+- **Alushinyrra:** a vast, beautiful city at peace; **Vellexia at the Rapture of Rupture judges who may see Nocticula.** Healing is bought: **a 2,300-gold-mark scroll, read by Nageru, healed Caleth.** **A succubus in green** marked them as newcomers. **An expensive inn**; Korroc signed his real name.
+- **⚠⚠ The Council's plot** (Marr): see [[riftwarden-council-in-drezen]].
+- **Where they are:** a third-floor suite in an Alushinyrra inn; Thane and Aravashnial out walking; the next step is **the Rapture of Rupture.**
+
 ## ⚠ OPEN — do not resolve without the table
+**New from Session 34:** **who the succubus in green is** · **what Vellexia will ask** · **why the inn is so dear** · **where the dead paladins went** · **how the Council meant to take Aravashnial, and whether the three were at the Fane** · **what Aravashnial understood of Korroc's delay** · **how Alushinyrra lies to Vazglar** · **why the Vazglar shrine is ruined**.
 **New from Session 33:** **what was in the dark of Nageru's passage** · **who or what sent the nalfeshnee** · **the fate of Ostrane, the Queen and the Material-side paladins after the closing** · **where the copper plates went** · **where Arueshalae goes now** · **the slide's destination** · **what the crystal dust was for** · **how the party gets home** · **how long Caleth's arms take**.
 ~~Who the woman is~~ *(✔ a lamia, Ch 32)* · **how Yaniel got from the Abyss into the Fane, and who cursed her** · **who the mistress is** and how she knew they were coming · ~~who goes through the rift~~ *(✔ the four, Ch 33)*, and how they come back · **Nocticula** · **the golem** · ~~whether Aravashnial stays with the Queen's camp~~ *(✔ he is in the Abyss, Ch 33)*.
 

@@ -98,7 +98,18 @@ His blood manifests in:
 - Charge: **Divine Smite empowerment for one fight** — for a duration, his unarmed strikes count as good-aligned, magic, and overcome demonic resistances.
 - Used in Chapter 3 against the dretches, and again in Chapter 7 to unmake more of them.
 
-## Current State (End of Session 33)
+## Current State (End of Session 34)
+
+### ⚠⚠ SESSION 34 — HE READ IT (Ch 34, Caleth POV)
+- **✔ HE HEALED CALETH'S HANDS** — **read the bone-and-flesh scroll Korroc could not** (he can make a scroll do what is past his own gift; table: use magic device). Read it twice first, finger above the line; talked it through with Korroc; *"I believe that I can use this."* His voice took on the depth Caleth heard at the fane of Irori. **Korroc clapped him on the back.**
+- **Carried Radiance for Caleth** — slung it across Caleth's back. **⚠ The glaive did not change shape in his hand** (Will's hand edit: *"Like it knew"*; Caleth filed it). Took the jungle vines before they reached Caleth's arms; lifted him by the arm, never near the hands.
+- **The jungle responds to him (GM's per-character beat):** branches move against the breeze; leaves fold as he passes and reopen; the whole jungle goes silent and starts again elsewhere. ***"It knows we are here. It is — attending."***
+- **Took the first kalavakus's fold** — horns and a claw from behind; turned and **five strikes**; killed it with two more.
+- **⚠ KISSED THE SECOND STATUE** at Caleth's urging — on the cheek, *"as he might have kissed the brow of a sick child."* ***"I do not think this is how my teachers imagined I would serve."*** / ***"Say nothing."***
+- **Asked a succubus server how to get an audience with Nocticula** — *"Oh, honey… You'll have to get in line"*: **Vellexia** at **the Rapture of Rupture** judges who is worthy. She patted his arm; he neither moved toward nor away. **He memorized the directions** (the high city).
+- **Stopped the pickpocket**: ***"Is that really worth dying over today?"*** — then **two pulled punches** (nose broken; stunned).
+- *"An inn. Rooms. We must prepare."* **⚠ He did NOT sign the register — Korroc did** (Will).
+- **Heard Marr's report** with Caleth and Korroc.
 
 ### ⚠⚠ SESSION 33 — HE HELD THE DOOR (Ch 33, Korroc POV) — ⚠ ANDREW WAS ABSENT
 - ⚠ **Andrew missed Session 33** (a company Christmas party). **Nageru's part in Ch 33 was written in for continuity with Will's approval**, without changing any table outcome. Treat it as canon.
@@ -318,6 +329,7 @@ Lyra's instructions, in her order: **find the fane. If it was destroyed, learn i
 - **Staunton Vhane is dead** (Ch 16), killed by Caleth after Nageru's holy fists and Thane's daggers broke him.
 
 ## Established Moments
+- **Chapter 34 (Caleth POV):** *Gold Is Gold.* Slung Radiance on Caleth's back. Felt the jungle attend to him. Took a demon's horns and answered with seven blows. **Kissed a stone demon on the cheek: *"Say nothing."*** Asked a succubus the way to Nocticula and was called *honey*. Stood in a pickpocket's road and pulled two punches. **Read the scroll Korroc could not, and Caleth's bones came straight.**
 - **Chapter 33 (Korroc POV):** *The Line of Dwarves.* (Player absent; written in.) Stood alone among dead giants and a fourth turned round and went home. Killed a bebilith by himself. **Held the back passage through the whole ritual** and let two birds past to keep the rest out. Held Caleth while Korroc set his arms: *"Breathe, my friend."*
 - **Chapter 32 (Caleth POV):** *No Longer Mine.* Dropped the hill giant in five blows. **Held the door with Arueshalae** and covered her with his shoulder. Tore an incubus off Caleth's glaive. Found his step would not come near the rift. **Carried Yaniel to the Queen** before the argument could go round again.
 - **Chapter 29 (Caleth POV):** *The Center of the Fire.* Banished a thanadaemon and a shadow demon. Dropped templars. **Left two demons to roll across the hall for Caleth, and put Jerribeth back in the Abyss with six smiting blows: *"You will not get away again!"*** Dodged Vang's chains. Banished three kalavakus, the last with Arueshalae under it.
