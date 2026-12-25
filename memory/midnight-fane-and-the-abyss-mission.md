@@ -1,6 +1,6 @@
 ---
 name: midnight-fane-and-the-abyss-mission
-description: ⚠ S34 - the party is in Alushinyrra, Nocticula's city; Vellexia at the Rapture of Rupture is the way to her; they chose the mission over a plane-shift home. Session 31 / Book 4 opener - Queen Galfrey's mission. Close the Midnight Fane rift with copper plates from the Lexicon of Paradox, powered by the four themselves; someone must hold a plate on the Abyss side with no way back; destroy the crystal pipeline and keep Nocticula out of the war. The party is inside the Fane; a woman with Yaniel's face is there.
+description: ⚠ S35 - they have challenged Gelderfang at Battlebliss, three nights off, as the Knights of the Fifth Crusade, to earn Nocticula's invitation. S34 - the party is in Alushinyrra, Nocticula's city; Vellexia at the Rapture of Rupture is one way to her; they chose the mission over a plane-shift home. Session 31 / Book 4 opener - Queen Galfrey's mission. Close the Midnight Fane rift with copper plates from the Lexicon of Paradox, powered by the four themselves; someone must hold a plate on the Abyss side with no way back; destroy the crystal pipeline and keep Nocticula out of the war. The party is inside the Fane; a woman with Yaniel's face is there.
 metadata:
   type: project
 ---
@@ -60,7 +60,15 @@ metadata:
 - **⚠⚠ The Council's plot** (Marr): see [[riftwarden-council-in-drezen]].
 - **Where they are:** a third-floor suite in an Alushinyrra inn; Thane and Aravashnial out walking; the next step is **the Rapture of Rupture.**
 
+## Session 35 (Ch 35) — the collectors, Battlebliss, the Fleshmarkets
+- **⚠ CORRECTED: it is NOCTICULA who is invitation only**, and she must be impressed first. **Two places to do it: the Rapture of Rupture and Battlebliss.** (Richard, 2026-12-24.)
+- **Nine cambion collectors** tried to buy, then take, Nageru: six dead, three fled, sender unknown (*"somebody over in the Fleshmarkets"*).
+- **⚠⚠ THE CHALLENGE:** the four fight **Gelderfang** (four-armed incubus champion) **three nights later.** Arranged by Nageru with **Irmangaleth**. **Caleth gave the name Knights of the Fifth Crusade.** Marr and Aravashnial stay out.
+- **The Fleshmarkets:** a slave auction; **Aravashnial broke it up with a storm of monkeys, out of contempt**; Nageru tripped a guard. They had gone only to look, because **the road up to the Rapture runs through there.**
+- **Where they are:** in the crowd leaving the Fleshmarkets, heading for the inn. **The next session picks up in that moment.**
+
 ## ⚠ OPEN — do not resolve without the table
+**New from Session 35:** **the arena fight** · **who sent the collectors** · **whether anyone saw who cast the monkeys** · **the two runaway slaves** · **what book Aravashnial bought** · **why Caleth gave their real name** · **when Thane and Aravashnial learn of the Council's plan**.
 **New from Session 34:** **who the succubus in green is** · **what Vellexia will ask** · **why the inn is so dear** · **where the dead paladins went** · **how the Council meant to take Aravashnial, and whether the three were at the Fane** · **what Aravashnial understood of Korroc's delay** · **how Alushinyrra lies to Vazglar** · **why the Vazglar shrine is ruined**.
 **New from Session 33:** **what was in the dark of Nageru's passage** · **who or what sent the nalfeshnee** · **the fate of Ostrane, the Queen and the Material-side paladins after the closing** · **where the copper plates went** · **where Arueshalae goes now** · **the slide's destination** · **what the crystal dust was for** · **how the party gets home** · **how long Caleth's arms take**.
 ~~Who the woman is~~ *(✔ a lamia, Ch 32)* · **how Yaniel got from the Abyss into the Fane, and who cursed her** · **who the mistress is** and how she knew they were coming · ~~who goes through the rift~~ *(✔ the four, Ch 33)*, and how they come back · **Nocticula** · **the golem** · ~~whether Aravashnial stays with the Queen's camp~~ *(✔ he is in the Abyss, Ch 33)*.

@@ -1516,6 +1516,29 @@ The Queen's two wizards, **brothers**, identical robes and beards; Korroc can't 
 - **The Queen's paladins:** **one survived on the Abyss side** (young, arm hanging, helped free Aravashnial); **one dead**; **a third cut apart by the closing — part of him came through.** Korroc said rites. Others' fates on the Material side are not established. *(All unnamed.)*
 - **⚠ Demons died here too** — nothing went home. See `memory/demons-banished-a-hundred-years.md`.
 
+## New in Session 35
+
+### Aravashnial — Session 35 (Ch 35)
+**Went walking with Thane, bought a book in an Alushinyrra bookshop and read it all night.** ⚠ **Its title and subject are not established**; nobody asked. Let Korroc renew the half-share on him. Blinded a collector with a flash. Declined the arena with dignity: ***"I have seen what the lot of you do… I am quite certain you can do it without me."*** Teased Caleth over a fake wand. **⚠⚠ AT THE SLAVE AUCTION HE LOOSED A STORM OF MONKEYS ON THE SQUARE — out of plain contempt** (Will). Nageru saw his face: *"cold and dry."* *(Table: mad monkeys; never named in prose.)* Came away composed and *"very slightly pleased with himself."* **He still does not know about the Council's plan** (Ch 34).
+
+### Paladin Marr — Session 35 (Ch 35)
+**His sword arm is mended** (Korroc: torn muscle, bone whole). It was his idea to watch Gelderfang: *"Why don't we go and watch?"* **Fought well against the collectors.** Out of the arena fight: ***"Like I wanted to be in that."***
+
+### The cambion collectors *(Ch 35)*
+**Nine**, well dressed, weapons hidden. A gray-haired one with rings did the talking to Korroc; a young one in black and gold approached Nageru. They wanted to buy or take **Nageru**. **Six dead, three fled** (a caster, one bitten by Fiendsplitter, one tangled in his own net). They carried nothing with a name; a passerby in a sailor's coat said they *"work for somebody over in the Fleshmarkets."* ⚠ **Who sent them is not established.**
+
+### Gelderfang *(Ch 35; AP spelling)*
+**Champion of Battlebliss.** An incubus, **eight feet tall and four-armed**; the lower left arm ends at the wrist with a weapon fitted over the stump. A showman: killed five opponents in about twenty minutes, **played with them**, vanishes from place to place, uses magic, ignores his wounds. **Held up a dwarf's head** (prose detail). Never noticed the party. **He is to fight the four, three nights after the challenge.**
+
+### Irmangaleth *(Ch 35; AP spelling and look)*
+**Gelderfang's manager; takes the challenges at Battlebliss.** A cambion, hugely fat, **tattooed all over in black and red**, soft high voice, small red book. Sized Nageru up: *"You would be an attraction."* Wrote them down as **the Knights of the Fifth Crusade** and gave Nageru a ticket: ***"Don't die in the first five minutes. They never forgive that."***
+
+### Others in Alushinyrra *(Ch 35)*
+- **The dwarven innkeeper** — talked to Thane about invitations, Battlebliss and Gelderfang.
+- **The wand vendor** — nondescript; sold a glamour over a stick; *"I'll sell to a real user."*
+- **The slaves on the block** — a woman of about thirty who could keep accounts, a half-elf youth, a tiefling girl, a scarred half-orc bought for a fighting pit. **A thin half-elf, wrists tied, jumped off the block in the chaos and got away into the crowd.**
+- **The girl with the broken chain** — another runaway, an iron cuff on one ankle. **Nageru tripped the guard behind her.** ⚠ Whether either runaway gets clear is open; the notes say next session.
+
 ## New in Session 34
 
 ### Paladin Marr *(surname from the table; no first name given)*
@@ -1536,6 +1559,7 @@ Purple, horned (skull, backs of the arms), clawed, tailed; **they fold short dis
 - **The dwarven innkeeper** — broad, gray-braided, gold tooth; *"I can spot a newcomer a mile off."* **Charged nearly twice what Kenabres's best would** (Will; no reason given). Read **Korroc Stonevein** in her register: *"Good name."* Their suite is on the third floor.
 
 ### Vellexia *(named Ch 34; not met)*
+**⚠ Ch 35 (Richard's correction): the invitation-only one is NOCTICULA.** You must impress her to be invited; **the Rapture of Rupture and Battlebliss are the two places to do it.**
 Runs **the Rapture of Rupture**, up in the high city of Alushinyrra. **She judges who is worthy to see Nocticula.** *(AP spelling; the notes wrote "Rapture of Rapture.")*
 
 ### Nocticula *(named Ch 31; never met)*

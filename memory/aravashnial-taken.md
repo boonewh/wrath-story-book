@@ -5,6 +5,8 @@ metadata:
   type: project
 ---
 
+> **⚠ SESSION 35 (Ch 35):** he bought a book in Alushinyrra (**title unknown**) and read all night. **Korroc renewed the half-share on him, last and a breath longer than the others**; *"something crossed his face."* **At a slave auction he loosed a storm of monkeys out of plain contempt** (Will). Only Caleth knew what was coming; Nageru found it beautiful. **He STILL does not know about the Council's plan, and neither does Thane.**
+
 > # ✔✔ SESSION 34 (Ch 34) — THE LINK IS LAID. AND THE COUNCIL MEANT TO TAKE HIM.
 >
 > - **✔✔ KORROC LAID THE LIFE LINK ON THE REAL ARAVASHNIAL**, first thing in the Abyss-side cave, and on **Paladin Marr**; **both strengthened to half.** Shown from Caleth's side: Marr without a thought, then **three or four breaths of stillness before the elf**, hand stopped an inch off, ***"With your leave,"*** the word said like *"a thing you are not sure you are still allowed to say."* ***"Is that wise?" / "Don't argue."*** ⚠ **Korroc's interior is still unwritten** — what it cost him is for a Korroc POV. ⚠ **What Aravashnial understood of the delay is not established.**

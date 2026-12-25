@@ -125,7 +125,16 @@ He has not told the others any of this.
 - Charge: **Unspent.** He is holding it for something.
 - The scale is warm. It is always warm. It speaks to him faintly — *get them out, get them out.*
 
-## Current State (End of Session 34)
+## Current State (End of Session 35)
+
+### ⚠⚠ SESSION 35 — HE NAMED THEM OUT LOUD (Ch 35, Nageru POV — interior offstage)
+- **Handled the collectors with a smile**: *"You said a small fortune?"* … ***"So carnal."*** Asked whether **Nocticula** was a client; she was not (*"a difficult patron to reach"*); turned his back: *"You may go."*
+- **Fought with his mended hands**: Radiance at full reach; **shook off a life-draining touch**; strengthened a working with **a rod at his belt** (black and silver) and sent lightning in as **fire**; turned blades on the haft and answered them. **The first collector backed onto Radiance's point.** ***"Our bounty."***
+- **⚠⚠ GAVE THE ARENA THEIR NAME: *"KNIGHTS OF THE FIFTH CRUSADE."*** Nageru saw that it was **chosen, not let slip.** ⚠ **Why is not established**; neither has spoken of it.
+- *"That is a weakness"* — on Gelderfang playing with his opponents.
+- **Spotted a fake wand** (a glamour over a stick). To the vendor: ***"Don't. I know wands."*** Aravashnial, who had been teasing him, drew him away by the arm.
+- ***"It's not illegal here"*** — at the auction, said so that he would have heard it said.
+- **⚠ THE ONLY ONE WHO KNEW WHAT ARAVASHNIAL WAS CASTING**, and too late to stop it. Took his uncle hard by the arm: ***"Time to get back to the inn."***
 
 ### ⚠⚠⚠ SESSION 34 — GOLD IS GOLD (Ch 34, POV — *The Lady Unseen*)
 - **✔ HIS HANDS ARE HEALED.** In Alushinyrra a **cambion merchant** (*"Bricks. A great many bricks"* — he took it for a mine accident) sold them **a scroll that regrows bone and flesh** (table: regeneration; never named in prose) for **2,300 gold marks — Caleth's gold, counted out by Thane** because Caleth could not open his own purse. **Korroc could not cast it** (beyond his gift); **Nageru read it.** The bones drew straight under the skin, painlessly. ***"Good as new."*** His first working afterward was a ball of light — and it came **"a little too eagerly."**
@@ -381,6 +390,7 @@ He has not told the others any of this.
 - Klarah remains with the company at camp; her care remains the group's quiet anchor.
 
 ## Established Moments
+- **Chapter 35 (Nageru POV):** *What He Would Fetch.* Smiled at a slaver and turned his back on him. *"Our bounty."* **Said *Knights of the Fifth Crusade* into the ear of a demon city's arena master.** Knew wands. Recognized his uncle's working one word too late.
 - **Chapter 34 (POV):** *Gold Is Gold / The Lady Unseen.* Lay in the dark with three words of magic left and a glaive he could not hold. **Told everyone there was a scroll that would take them home, and then: *"And we still have a mission."*** Watched Korroc lay the link on his uncle and could not read the price. Greeted a demon courteously in Abyssal. Held a fold on his tongue and let his uncle be faster. Read a shrine's four riddles, talked Nageru into a kiss, and heard Aravashnial pray to Nocticula. Walked first into Alushinyrra and found it beautiful. Ordered dinner from a succubus. Ate with splints and spilled. **Laid his arms on a demon's counter: *"Bricks. A great many bricks."*** Got his hands back from Nageru's reading and made a light. Heard the Council meant to take his uncle, and cursed in three languages. ***"I would hate to have to go on crusade against the Riftwardens."***
 - **Chapter 33 (Korroc POV):** *The Line of Dwarves.* Warded his friends against his own fire. Broke a silence and a self-mending machine with Radiance's light. Took a force-shield ring off a wall. Breathed the purple lake and read his own restoration. Asked for Yaniel before the Queen. **Read the plate on the Abyss side and dragged a panicking Riftwarden back into step**, through a demon's claws, lightning and the pull of the rift — *"We've got this. We're good!"* **The rift closed on his hands.** Lay in the dark and did not make a sound while Korroc set the bones.
 - **Chapter 32 (POV):** *No Longer Mine / The Shape It Remembers.* Bluffed Yaniel's double in Vang's name and asked her what Baphomet paid. *"Iomedae has appeared to us."* Hasted all five; named **Minagho**; cold to fire at thirty feet; set his glaive and let an incubus fly onto it; found that dismissal fails by the rift, and that **demons die here**. Told Arueshalae no about the cambion. **Yaniel gave him Radiance** — *"It is yours"* — and it came back to him finished.

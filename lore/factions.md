@@ -396,6 +396,12 @@ The major organizations, tribes, and powers relevant to the campaign so far.
 131. **⚠ The succubus in green** — watched the four in the street, went for Aravashnial, and marked Korroc's Torag: *"You must be newcomers… I hope you enjoy your stay."* Korroc: too sweet. Who she is: open.
 132. **⚠ Aravashnial knows Nocticula's prayer** (from research, by his account — believable; Will). Caleth filed a small unease.
 133. **⚠ The dead paladins vanished from the Abyss-side cave** when the ritual's pressure faded. Where: unknown.
+134. **⚠⚠ Ch 35: THE CHALLENGE.** The four fight **Gelderfang**, champion of **Battlebliss**, **three nights after the challenge.** Nageru holds the ticket. Entered by Caleth as **the Knights of the Fifth Crusade**, in Nocticula's own city, in front of its rich. ⚠ Who takes notice of the name is open.
+135. **⚠ THE WAY TO NOCTICULA, CORRECTED (Richard, Ch 35):** it is **Nocticula** who sees people by invitation only, and she must be impressed first. **The Rapture of Rupture and Battlebliss are the two places to do it.**
+136. **⚠ SOMEBODY IN THE FLESHMARKETS WANTED NAGERU** — nine cambion collectors, six dead, three fled. **Who sent them is not established.**
+137. **⚠ ARAVASHNIAL WRECKED A SLAVE AUCTION** by magic, and **Nageru tripped a guard.** Whether anyone saw who did it, and what the city does about it, is open. Slaving is legal in Alushinyrra.
+138. **⚠ The runaways** — a thin half-elf who jumped from the block, and a girl with a broken ankle chain. Fates open.
+139. **⚠ Thane and Aravashnial STILL have not been told about the Council's plan** (item 128) as of the end of Ch 35.
 
 **New from Session 20:**
 22. **⚠ JERRIBETH.** A name engraved on the back of a Baphomet symbol taken off a dead clanliege, and a description — *"a beautiful elf woman"* — from a frightened barbarian. She recruited **Marhevok Grunhuld-Wintersun**, gave him a scrying token he thought was an honor, promised him command in her armies, and left him raiding the crusade's supply road for a year without ever sending for him. **Caleth threw the token in a pool rather than carry an open window on his back.** ⚠ *The party believes she is an elf. Keep them believing it — see `characters/npcs.md`.* **This is the clearest new enemy lead out of Book 2's aftermath.**

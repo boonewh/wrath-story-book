@@ -29,7 +29,7 @@
 - Slow to speak; means every word
 - Capable of dry humor in a deadpan register
 - Never raises his voice
-- **⚠ HE HAS LEARNED DWARVEN — recently** (Will, 2026-11-22: in game terms about the last level, i.e. around Level 12 / Session 29). He now understands it, cursing included. It is **new**: his accent is still terrible (Ch 30), and the cousins may not yet realize how much he follows. First shown on the page in Ch 31 (he understood Korroc's curse over Vang's journal). *(Superseded: "Does NOT speak Dwarven" (confirmed 2026-09-13) — true until then; a year beside Korroc and Thane taught him to recognize it and read tone first.)*
+- **⚠⚠ HE UNDERSTANDS AND SPEAKS ANY SPOKEN LANGUAGE — a monk's gift, NOT study** (Richard and Will, 2026-12-24; Ch 35). *"One listens, for enough years, and then one day the words are no longer in the way… It is anything that is spoken."* **Limits:** spoken only, not written; **not the words of a spell**, which are not said *to* anyone. **When:** it opened gradually — **Dwarven first (Ch 31)**; in Ch 31 he still could not follow Abyssal at the Deskari statue; whole by Ch 35. The exact moment is not established. No game name in prose. **Do not write that he studied Dwarven or that he misses speech in any tongue.** *(Superseded, kept for the record:)* **HE HAS LEARNED DWARVEN — recently** (Will, 2026-11-22: in game terms about the last level, i.e. around Level 12 / Session 29). He now understands it, cursing included. It is **new**: his accent is still terrible (Ch 30), and the cousins may not yet realize how much he follows. First shown on the page in Ch 31 (he understood Korroc's curse over Vang's journal). *(Superseded: "Does NOT speak Dwarven" (confirmed 2026-09-13) — true until then; a year beside Korroc and Thane taught him to recognize it and read tone first.)*
 
 ## Interior Voice for POV Chapters
 When Nageru is POV (rare by design — should land hard when it does), the prose should think in **still-water, breath, and ancestral memory**. He sees the world through the discipline of his order — **Irori's discipline.** He notices stillness, breath, the small motions that betray a creature's intent before it strikes. He carries the memory of his celestial ancestors as a *weight* — not voices, but the sense that **Archon blood** is paying attention. Lawful, watchful, patient.
@@ -98,7 +98,17 @@ His blood manifests in:
 - Charge: **Divine Smite empowerment for one fight** — for a duration, his unarmed strikes count as good-aligned, magic, and overcome demonic resistances.
 - Used in Chapter 3 against the dretches, and again in Chapter 7 to unmake more of them.
 
-## Current State (End of Session 34)
+## Current State (End of Session 35)
+
+### ⚠⚠⚠ SESSION 35 — WHAT HE WOULD FETCH (Ch 35, POV — *Battlebliss*)
+- **⚠⚠ THE CITY PRICES HIM.** Nobody in Alushinyrra has seen an aasimar. *"You're popular." / "I am a novelty."* Cambion collectors: ***"Your tall friend could fetch you a small fortune."*** The word ***fetch*** went into him beside the doppelganger that wore his face (Ch 31): *a face worth wearing, a face worth buying.* **Interior; he said none of it.**
+- **Spotted the collectors first** (three; nine in the end). One laid a hand on his arm and he **hit it once, pulled**: *"He wanted his hand off."* Threw a sticky net back over its thrower and grinned. Took a blade in the ribs, half of it Korroc's. Helped finish two. Afterward **put his hands on Korroc's wound**: *"I can do that myself." / "I know."*
+- **⚠⚠ HE UNDERSTANDS ANYTHING THAT IS SPOKEN, AND THE PARTY NOW KNOWS IT.** *"I did not learn it. It is the discipline."* See *Voice* above.
+- **⚠ HE KNEW KORROC'S SECRET:** the dwarf renews the half-share on everyone **every morning at first light.** Nageru, awake to meditate, had watched it and never spoken of it. See *Korroc*.
+- **⚠⚠ HE CHALLENGED GELDERFANG.** Went to the arena master alone and bowed: ***"My fists."*** **Three nights from then.** **He carries the ticket, folded inside his wraps against his skin.** When Caleth named them *Knights of the Fifth Crusade* his eyes widened: the danger, the boldness, **and that Caleth had chosen it.** Said nothing.
+- **⚠⚠ THE AUCTION.** He stood still, and it was *"the hardest thing he had ever done in his life."* His reasoning as a Lawbringer: *order is owed to the innocent*; this wore the law's face and was **"a very well-kept chaos."** Under the stillness, **the burning caravan he saw at eight years old.**
+- **He found Aravashnial's working beautiful** *(Andrew loves the spell)*: precise, nobody killed, *"and not a single thing in that square was working any more."* ***Brother. Who are you?*** — thought, not said.
+- **⚠ HE TRIPPED A GUARD** so a runaway slave girl could get clear: ***"It was not chaos… It was a foot, placed."*** Caleth and Thane saw. **Her fate is open.**
 
 ### ⚠⚠ SESSION 34 — HE READ IT (Ch 34, Caleth POV)
 - **✔ HE HEALED CALETH'S HANDS** — **read the bone-and-flesh scroll Korroc could not** (he can make a scroll do what is past his own gift; table: use magic device). Read it twice first, finger above the line; talked it through with Korroc; *"I believe that I can use this."* His voice took on the depth Caleth heard at the fane of Irori. **Korroc clapped him on the back.**
@@ -264,7 +274,7 @@ His blood manifests in:
 - **Against the temple's leader** (the tattooed woman) he gathered his ki, drew on his mythic reserve, and **put her down with a five-blow flurry.** Her contingency spell took her before anyone could confirm she was dead.
 - **Thane's offer of hands was never called in, and the hands came anyway.** He noticed.
 - **✔ HIS POV DROUGHT IS OVER.** Ch 21 is his fourth POV chapter and the first since Ch 13. **He is still the only PC without a character song, and this is the chapter it was waiting for.**
-- **Speaks Dwarven — recently learned** (see Voice). Earlier chapters, where he knew only the tone, were true at the time.
+- **Understands any spoken language — a monk's gift, not study** (Ch 35; see Voice). Earlier chapters, where he knew only the tone, were true at the time.
 
 ### Session 20 record (kept for reference)
 #### ⚠ SESSION 20: HE WAS ABSENT — AND THE FANE WAS *NOT* WHY
@@ -329,6 +339,7 @@ Lyra's instructions, in her order: **find the fane. If it was destroyed, learn i
 - **Staunton Vhane is dead** (Ch 16), killed by Caleth after Nageru's holy fists and Thane's daggers broke him.
 
 ## Established Moments
+- **Chapter 35 (POV):** *What He Would Fetch / Battlebliss.* Was priced in the street and hit the hand off his arm. Let Korroc find out he understands every curse. **Bowed to an arena master and held out his empty hands.** Stood still through a slave auction. Found a storm of monkeys beautiful. **Placed a foot.**
 - **Chapter 34 (Caleth POV):** *Gold Is Gold.* Slung Radiance on Caleth's back. Felt the jungle attend to him. Took a demon's horns and answered with seven blows. **Kissed a stone demon on the cheek: *"Say nothing."*** Asked a succubus the way to Nocticula and was called *honey*. Stood in a pickpocket's road and pulled two punches. **Read the scroll Korroc could not, and Caleth's bones came straight.**
 - **Chapter 33 (Korroc POV):** *The Line of Dwarves.* (Player absent; written in.) Stood alone among dead giants and a fourth turned round and went home. Killed a bebilith by himself. **Held the back passage through the whole ritual** and let two birds past to keep the rest out. Held Caleth while Korroc set his arms: *"Breathe, my friend."*
 - **Chapter 32 (Caleth POV):** *No Longer Mine.* Dropped the hill giant in five blows. **Held the door with Arueshalae** and covered her with his shoulder. Tore an incubus off Caleth's glaive. Found his step would not come near the rift. **Carried Yaniel to the Queen** before the argument could go round again.
@@ -370,7 +381,7 @@ Lyra's instructions, in her order: **find the fane. If it was destroyed, learn i
 - **Thane:** Respect for the knife's work. Sees Thane's worth even when Thane doubts it.
 - **Anevia:** Polite formality, slowly warming.
 - **Horgus:** Was the one who reached the merchant when no one else could. There is a quiet patience between them that no one else has built with Horgus.
-- **Aravashnial:** Formal respect for the elder.
+- **Aravashnial:** Formal respect. **Ch 35: wonder** — *"Brother. Who are you?"* — after the working in the slave square.
 
 ## The Stillness
 Nageru's defining trait: he is **the still point.** When the world tilts and the others react, Nageru is the one whose breathing doesn't change. This is not coldness — when he laughs (rare), it's warm. When he saves someone, he does it without performance. He is simply *steady,* in a way that the others (especially Korroc) draw on without naming.

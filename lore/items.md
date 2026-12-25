@@ -890,6 +890,26 @@ Caleth's own, read on his knees after the lake's fumes.
 ### Splints
 Two iron rods from the wrecked machine, bound to Caleth's arms with strips of Korroc's arming coat.
 
+## Session 35 (Ch 35)
+
+### The arena ticket
+A page torn from Irmangaleth's red book: the gate and the hour of the challenge to Gelderfang. **Nageru carries it inside his wraps.**
+
+### The collectors' gold
+**About 250**, tipped into one purse (Thane). **Caleth: "Our bounty."** Korroc paid thirty marks of it at Battlebliss.
+
+### Caleth's rod
+Slender, black and silver, at his belt; **strengthens a working.** Nageru has seen him use it before. Where he got it: not established.
+
+### Aravashnial's book
+Bought in an Alushinyrra bookshop. ⚠ **Title and subject not established.**
+
+### The fake wand — not bought
+A glamour over a stick, sold as a skin-like-stone wand.
+
+### Fiendsplitter
+**In Korroc's hand against the collectors.** Put a blessing on its own edge; howled when he missed.
+
 ## Session 34 (Ch 34)
 
 ### The cross-worlds scroll — Caleth's way home *(table: plane shift)*

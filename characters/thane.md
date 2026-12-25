@@ -129,7 +129,16 @@ His faith is **divine but not warmly so.** He doesn't pray for forgiveness; he p
 - Charge: **Levitation.**
 - Used in Chapter 3 to ascend the rat-hole, Chapter 10 on the chapel stairs, and **Chapter 21 to float up a hill-sized rock formation** to reach Fiendsplitter, then back down.
 
-## Current State (End of Session 34)
+## Current State (End of Session 35)
+
+### ⚠ SESSION 35 — A POINT AT THE KIDNEY (Ch 35, Nageru POV)
+- **Brought back the innkeeper's news** from his walk with Aravashnial: **Nocticula sees people by invitation only, and you must impress her to get one**; two places to do it, **the Rapture of Rupture and an arena, Battlebliss**; the champion is **Gelderfang**. The road up to the Rapture runs through **the Fleshmarkets**: *"Of course it goes through the Fleshmarkets. Where else would they put it."*
+- **⚠ HE STILL HAS NOT BEEN TOLD ABOUT THE COUNCIL'S PLAN.** When he came in with the elf the other three decided without a word to keep quiet. ⚠ Whether anyone tells him off the page is not established.
+- **Vanished from the crowd before the fight began** (a potion; the blink ring) and put **a knife-point to the gray broker's back**. **Killed the broker and the one who had stabbed Nageru.** Searched six bodies: **no names, no seals, no letters, about 250 gold.**
+- **Laughed out loud** when Korroc learned Nageru understands him.
+- Watched Gelderfang the way he studies a lock. ***"He plays."***
+- **At the auction his arms were folded tight with his hands hidden.** Nodded at *"It's not illegal here."* Said nothing. ⚠ Interior unwritten.
+- **Owed a POV:** none since Ch 28.
 
 ### ⚠⚠ SESSION 34 — EVERYBODY'S POCKETS (Ch 34, Caleth POV)
 - **Pointed Aravashnial at Caleth's hands** in the cave (a jerk of the chin). *"Here we are."*
@@ -366,6 +375,7 @@ His faith is **divine but not warmly so.** He doesn't pray for forgiveness; he p
 - **Next:** Drezen is held. In front of him: a Vhane at an anvil he does not trust, **four Nahyndrian elixirs nobody can find**, an argument with Caleth that never got finished, and a whisper that stopped for no reason he will accept.
 
 ## Established Moments
+- **Chapter 35 (Nageru POV):** *What He Would Fetch.* Groaned about the Fleshmarkets. Was at Nageru's shoulder and then was not. **Ended a sales pitch with a knife-point.** Went through six dead men's coats and found nobody's name. *"Pay the demon, Korroc."*
 - **Chapter 34 (Caleth POV):** *Gold Is Gold.* Watched his own cousin's footprint move. Led them to the ruins. Knifed a kalavakus four times. Bled on a demon's statue and shoved a boy through a portal. Sheathed a frightened paladin's sword for him. Found an honest man in a demon's tavern. Took back a purse in the street. **Counted out a fortune and finally complained about the holes.** Went out walking with the elf.
 - **Chapter 33 (Korroc POV):** *The Line of Dwarves.* Killed a giant nobody heard fall. Took the false door's runes off with a little blade. Got insulted by a machine. **Stood square in front of a nalfeshnee** and killed it. Vanished and killed a vrock. Dug a paladin, half a paladin and Aravashnial out of the rubble in a coat of purple dust. *"Welcome to the Abyss."*
 - **Chapter 32 (Caleth POV):** *No Longer Mine.* Cast Alseta's blessing, vanished, and opened the lamia's throat. **Killed Minagho with a knife in the back.** Finished the cambion. Grumbled over a second portable hole. **Found Yaniel standing in a cupboard, knew her face, and carried her to the bed.**

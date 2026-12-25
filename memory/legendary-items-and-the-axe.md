@@ -5,6 +5,8 @@ metadata:
   type: project
 ---
 
+> **SESSION 35 (Ch 35): Korroc fought the cambion collectors with it.** It bit deep, howled at misses and blessed its own edge.
+
 > **✔ SESSION 34 (Ch 34): KORROC PICKED IT UP** and it **talked in his head all session** (Will: it should be making trouble the whole time) — happy hacking Vazglar's vines, aggrieved that he never swung at the kalavakus (Thane: *"You didn't even swing"*), frantic among Alushinyrra's demons.
 
 > **⚠ SESSION 33 (Ch 33): FIENDSPLITTER IS ON THE ABYSS-SIDE CAVE FLOOR.** Taken back out of Thane's portable hole (quieter for it, sulky, still wanting Arueshalae). In the ritual fight it screamed to charge the nalfeshnee — *"Because I say so"* — and **Korroc's argument with it is what let the demon's colors daze him.** It killed the true vrock (*"FINALLY"*). **He dropped it to hold Caleth with his shield**; it lies in the dust complaining (*"we are not a TONG"*); *"I'll come for you. I've my hands full."*
