@@ -43,3 +43,7 @@ Related: [[the-fathers-survived]], [[whisper-below-drezen]] (the other Ch 18 thi
 ## Ch 36 — the third time, with his own hands
 
 Told by Caleth to shoot Nageru, he shot true. His thought, and nobody else's: both other times he had been *"a long way down inside himself with somebody else's foot on the door… There was no foot on the door tonight. The hands were his."* **Still unspoken.**
+
+## Ch 37 — Korroc looked
+
+A shadowy demon in a tavern reminded **Korroc** of Eustoyriax, and he looked at his cousin. Thane showed nothing and raised an eyebrow. Korroc told Torag, alone: *"There was nothing there at all; and that isn't how a man looks when there's nothing."* ⚠ **He suspects that something is hidden. He does not know what, and has not asked.** The Council secret is unspoken between them as well: three tries, three deflections. Both are the players' to resolve.

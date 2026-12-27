@@ -1,11 +1,13 @@
 ---
 name: midnight-fane-and-the-abyss-mission
-description: ⚠⚠ S36 - they performed for Vellexia at the Rapture of Rupture (in the FLESHMARKETS); she will give Nocticula a good report, but it is NOT an invitation; two nights left before Gelderfang. S35 - they have challenged Gelderfang at Battlebliss, three nights off, as the Knights of the Fifth Crusade, to earn Nocticula's invitation. S34 - the party is in Alushinyrra, Nocticula's city; Vellexia at the Rapture of Rupture is one way to her; they chose the mission over a plane-shift home. Session 31 / Book 4 opener - Queen Galfrey's mission. Close the Midnight Fane rift with copper plates from the Lexicon of Paradox, powered by the four themselves; someone must hold a plate on the Abyss side with no way back; destroy the crystal pipeline and keep Nocticula out of the war. The party is inside the Fane; a woman with Yaniel's face is there.
+description: ⚠⚠ S37 - at the gates of Battlebliss, one knight in each of four groups; the last standing in EACH group goes on to Gelderfang; a bounty is on the four (see minagho-bounty). S36 - they performed for Vellexia at the Rapture of Rupture (in the FLESHMARKETS); she will give Nocticula a good report, but it is NOT an invitation; two nights left before Gelderfang. S35 - they have challenged Gelderfang at Battlebliss, three nights off, as the Knights of the Fifth Crusade, to earn Nocticula's invitation. S34 - the party is in Alushinyrra, Nocticula's city; Vellexia at the Rapture of Rupture is one way to her; they chose the mission over a plane-shift home. Session 31 / Book 4 opener - Queen Galfrey's mission. Close the Midnight Fane rift with copper plates from the Lexicon of Paradox, powered by the four themselves; someone must hold a plate on the Abyss side with no way back; destroy the crystal pipeline and keep Nocticula out of the war. The party is inside the Fane; a woman with Yaniel's face is there.
 metadata:
   type: project
 ---
 
 **Book 4 (The Midnight Isles) begins here, with Session 31 / Ch 31.**
+
+> **⚠⚠ SESSION 37 (Ch 37):** they shopped, were ambushed over the bounty, lay low, and **reached Battlebliss on the third day.** Four gates, four groups of five; no attacking your own group; **one left standing in each group, and those four go after Gelderfang.** The knights can all be last, need not help their own groups, and Korroc can still heal his friends. **The fight has not started.** Aravashnial and Marr are in the stands with their tokens. Korroc told Torag he is not sure that killing for a crowd is the right road; no answer.
 
 ## The Queen's mission
 - **Queen Galfrey came to Drezen without ceremony**: **General Robard Kessin**, an unnamed **Riftwarden advisor**, the wizard brothers **Merrec and Davor Tolland**, and **a few dozen paladins.** *(Names invented for the prose with Will's leave; the table joked "Darrell and my other brother Darrell" and "General Bob" — the Tollands are the Darrells, and Korroc cannot tell them apart.)*
@@ -34,7 +36,7 @@ metadata:
 
 ## Session 32 (Ch 32) — the alchemy lab and the bedroom
 - **The woman with Yaniel's face was a LAMIA** (illusory plate and sword over a scythe). Her pitch: Baphomet, *"Iomedae is weak"*, the goddess's visit *"probably a dream"*, ***"Vang never followed Baphomet, he dealt with aliens"***, ***"We have made more than four heroes. Dozens."*** **Thane killed her.**
-- **⚠⚠ MINAGHO came in and is DEAD** (Thane, knife in the back). **By the rift, demons DIE and leave bodies** — no hundred-year banishment here; dismissal fails; Nageru's ki step will not come. Dead in the lab: hill giant, lamia, cambion (killed by Thane after Caleth overruled Arueshalae's *"we can ask"*), gibrileth, several incubi. **Some incubi fled deeper in** — the mistress knows.
+- **⚠⚠ MINAGHO came in and was KILLED** *(⚠ Ch 37 reopens this: [[minagho-bounty]])* (Thane, knife in the back). **By the rift, demons DIE and leave bodies** — no hundred-year banishment here; dismissal fails; Nageru's ki step will not come. Dead in the lab: hill giant, lamia, cambion (killed by Thane after Caleth overruled Arueshalae's *"we can ask"*), gibrileth, several incubi. **Some incubi fled deeper in** — the mistress knows.
 - **THE REAL YANIEL** was a cursed husk standing in the A6 bedroom armoire; **Korroc broke the curse**; **she gave Radiance to Caleth** (now at full power: +5 holy avenger, glaive). **Nageru carried her to the Queen's camp** (back in under ten minutes); the Queen has her and will tell her the rest later.
 - **Arueshalae STAYED** with the four (Will overrides the notes' last line). Still only to this side of the rift.
 - **A second portable hole** (Thane: *"I just bought one"*).

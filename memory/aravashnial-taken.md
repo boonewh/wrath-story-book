@@ -5,6 +5,8 @@ metadata:
   type: project
 ---
 
+> **SESSION 37 (Ch 37):** lent Korroc his languages, was shut under a dome and resented it, and **had his elementals drag a disarmed man down through the street.** Korroc saw and said nothing. He is in the stands at Battlebliss.
+
 > **⚠⚠ SESSION 36 (Ch 36): HE KNEW ABOUT THE COUNCIL ALL ALONG.** Aron told him before they left Drezen. *"This is my issue."* He did not say why he went west anyway (**open**). **Before the ritual he hid six linked tokens and a letter of thanks in Caleth's bag** ([[aravashnials-tokens]]). Nobody saw him loose the monkeys. Marr knows now that he is Caleth's uncle.
 
 > **⚠ SESSION 35 (Ch 35):** he bought a book in Alushinyrra (**title unknown**) and read all night. **Korroc renewed the half-share on him, last and a breath longer than the others**; *"something crossed his face."* **At a slave auction he loosed a storm of monkeys out of plain contempt** (Will). Only Caleth knew what was coming; Nageru found it beautiful. **He STILL does not know about the Council's plan, and neither does Thane.**
@@ -24,7 +26,7 @@ metadata:
 > - **⚠⚠ The rift's closing pulled him through to the Abyss side.** Thane and the surviving paladin **lifted a machine plate off him**: alive, breathing, moving, **still holding his staff**. His injuries are not established.
 > - **⚠⚠ KORROC'S LIFE LINK: STILL NOT LAID.** In the hour's rest his sight came back clean on the elf again — *"That was the trouble."* His promise: ***"When I see him again. First thing. Whichever side of the door that is."*** At the close the elf is a dozen paces off, **"a silence"** among the threads; *"Well. This was the side."* — *"When I've hands for it"* — *"He did not know if that was true either."*
 > - **Will (Session 33 questions): Korroc lays it as soon as he can in the Abyss, probably next session.** Write it on the page and make it cost him; do not lay it off-screen.
-> - **The nalfeshnee's colors put the impostor's clean faces in front of Korroc** (the fane fire, the command room, the infirmary) beside the Kenabres cellar. Interior, his alone.
+> - **The nalfeshnee's colors put the impostor's clean faces in front of Korroc** (the fane fire, the command room, the infirmary) beside the cellar below Drezen. Interior, his alone.
 
 
 > # ✔✔ SESSION 31 (Ch 31) — THE IMPOSTOR IS CAUGHT

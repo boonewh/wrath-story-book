@@ -129,7 +129,19 @@ His faith is **divine but not warmly so.** He doesn't pray for forgiveness; he p
 - Charge: **Levitation.**
 - Used in Chapter 3 to ascend the rat-hole, Chapter 10 on the chapel stairs, and **Chapter 21 to float up a hill-sized rock formation** to reach Fiendsplitter, then back down.
 
-## Current State (End of Session 36)
+## Current State (End of Session 37)
+
+### ⚠⚠ SESSION 37 — "BREAD WAS STALE" (Ch 37, Korroc POV — interior offstage)
+- **⚠ THE COUNCIL SECRET IS STILL UNSPOKEN.** He slid past three attempts by Korroc to raise it, pleasantly. Between them: a grin over a falling man, a hand on Korroc's shoulder, a dropped eyelid over the arena rule, and a short nod at the end. ⚠ **What he feels is not established. It is Josh's call.**
+- **⚠ Minagho's name on the bounty:** *"I put a knife in her back up to the guard. I felt it go through and come to the end."* Then he put it away and joked: *"Forty thousand… We should turn ourselves in."*
+- **Shown nothing when the visitor's shadow recalled Eustoyriax.** Korroc looked at him; he raised an eyebrow.
+- **The ambush:** called *"Roof"* a breath too late; vanished; killed the man on Caleth; shot twice and cut; **caught between two swordsmen, he moved like water and five of six cuts missed.** *"Sure we are. Vang had his own list."*
+- **⚠ BOUGHT A SPECTRAL SHROUD:** a bleached burial cloth; the wearer sees the invisible and the half-there. ***"I've had enough of being the last one at the table to know who's come in."*** **Not used yet.**
+- **Saw through the arena rule first**: *"Can we attack our own group?"*
+- **✔ AT THE CLOSE: at his own gate in Battlebliss**, with four strangers. He went off whistling.
+
+### From his character sheet (Dec 2026, Level 13)
+- **Discern lies** (his lie-detection), a passwall once a day, a chime of opening, luminous lockpicks, **Fortune's Arrow**, the ring of blinking, the legendary punch dagger, a bane baldric, gloves of reconnaissance.
 
 ### ⚠⚠⚠ SESSION 36 — A TRUE SHOT (Ch 36, POV — *The Rapture of Rupture*) — his first POV since Ch 28
 - **⚠⚠ HE SHOT AT NAGERU, WITH A CLEAR HEAD, AND HE SHOT TO KILL.** Caleth volunteered him in front of Vellexia with no warning. He thought of missing on purpose and would not: she would know. *"It had to be a true shot."* Under it, his alone: his hands had gone for people he loves twice (Chs 18, 28), both times *"with somebody else's foot on the door."* **"There was no foot on the door tonight. The hands were his… He had thought that that would be better."** Nageru nodded to him first, and caught it a finger's width from his chest. Afterward: *"It was a good shot." / "It was a true one." / "I would have been insulted by the other kind."* **He keeps that arrow on the outside of the quiver.** ⚠ **The possession is still unspoken.**
@@ -386,6 +398,7 @@ His faith is **divine but not warmly so.** He doesn't pray for forgiveness; he p
 - **Next:** Drezen is held. In front of him: a Vhane at an anvil he does not trust, **four Nahyndrian elixirs nobody can find**, an argument with Caleth that never got finished, and a whisper that stopped for no reason he will accept.
 
 ## Established Moments
+- **Chapter 37 (Korroc POV):** *Ten Thousand a Head.* Rubbed a dead woman's signature and got ink on his thumb. **Did not want to talk about breakfast.** Bought a shroud. Went off to an arena with his hands in his pockets.
 - **Chapter 36 (POV):** *A True Shot / The Rapture of Rupture.* Followed headless doves. Did not draw on a fly. **Put a true arrow at the middle of Nageru's chest.** Heard a key turn. Opened a demon from hip to hip. Hung a silver disk round his neck and found out what his cousin carries. Was the last to hear about the Council, and ate a piece of bread. Muttered about Caleth.
 - **Chapter 35 (Nageru POV):** *What He Would Fetch.* Groaned about the Fleshmarkets. Was at Nageru's shoulder and then was not. **Ended a sales pitch with a knife-point.** Went through six dead men's coats and found nobody's name. *"Pay the demon, Korroc."*
 - **Chapter 34 (Caleth POV):** *Gold Is Gold.* Watched his own cousin's footprint move. Led them to the ruins. Knifed a kalavakus four times. Bled on a demon's statue and shoved a boy through a portal. Sheathed a frightened paladin's sword for him. Found an honest man in a demon's tavern. Took back a purse in the street. **Counted out a fortune and finally complained about the holes.** Went out walking with the elf.

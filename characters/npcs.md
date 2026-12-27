@@ -779,7 +779,9 @@ It took an hour and a half. **Nobody else on that rock knew the room existed** �
 ---
 
 ### Minagho
-**⚠⚠⚠ Ch 32: MINAGHO IS DEAD — NOT BANISHED.** A **lilitu** (AP); she came into the Midnight Fane's alchemy lab mid-fight. **Caleth knew her face from the wardstone vision (Ch 8) and named her aloud first.** She caught Thane (tail, claw, claw; stopped his roll dead) and **Thane killed her with a knife in the back.** **By the rift, demons do not go home — they die** (see `memory/demons-banished-a-hundred-years.md`). Her body lies on the lab floor with her tail across Thane's boots.
+**⚠⚠⚠ Ch 37: HER NAME IS SIGNED, IN FRESH INK, ON A BOUNTY** — ten thousand gold a head on the four knights, dead or alive. **The party does not know whether she lived.** ⚠ **GM ONLY: she did survive.** See `memory/minagho-bounty.md` before writing her. *The Ch 32 record below is what the party saw.*
+
+**⚠ Ch 32: KILLED, AS FAR AS ANYONE COULD SEE — NOT BANISHED.** A **lilitu** (AP); she came into the Midnight Fane's alchemy lab mid-fight. **Caleth knew her face from the wardstone vision (Ch 8) and named her aloud first.** She caught Thane (tail, claw, claw; stopped his roll dead) and **Thane killed her with a knife in the back.** **By the rift, demons do not go home — they die** (see `memory/demons-banished-a-hundred-years.md`). Her body lies on the lab floor with her tail across Thane's boots.
 **Status:** ✔ **DEAD (Ch 32), killed by Thane in the Midnight Fane.** *(Formerly: living, holding the broken city of Raliscradin.)*
 
 **Role:** A demon of rank, not a foot-soldier. Wrote the letter recovered beneath the Tower of Estrod (Ch 5), gloating over Kenabres's coming death and recalling her "**Red Morning Massacre.**" Serves Lord Baphomet; coordinates the Kenabres operation and elevated Faxon to command the local Templars.
@@ -1506,7 +1508,7 @@ The Queen's two wizards, **brothers**, identical robes and beards; Korroc can't 
 - **A cambion** — red-skinned, horned — making elixirs at an alchemy table (A5). **✔ DEAD (Ch 32).** Flew and went invisible (Caleth saw him); cold bombs, a cold cone (turned to fire by Caleth's aura); burst the vat with a magic missile. Dropped by Caleth's missiles, hammered unconscious by Korroc, and **killed by Thane** after Caleth overruled Arueshalae's plea to question him. ⚠ Whether he is Minagho's *"insane scientist"* is Caleth's unsettled guess.
 - **A gibrileth** — floating, tumorous, winged, legless, many-armed and many-eyed, huge toothed mouth — guarding A5. Named by Caleth. **✔ DEAD (Ch 32)** — rips off tumors and throws them as acid bombs; a gristle whip; **Nageru beat it down.**
 - **The woman with Yaniel's face** — **✔ a LAMIA, DEAD (Ch 32), killed by Thane.** See *Yaniel*.
-- **Minagho** — **✔ DEAD (Ch 32)**, killed by Thane. See *Minagho*.
+- **Minagho** — killed by Thane (Ch 32), **⚠ and a bounty in her name since (Ch 37)**. See *Minagho*.
 
 ### At the Midnight Fane *(Ch 33)*
 - **Three more hill giants** in the silenced machine-room: **two DEAD** (Thane, invisible; Thane again from behind) and **the one that came for the door killed by Caleth's Radiance** over Korroc's head. **A fourth came out of the rift, saw Nageru, and went back through** to the left.
@@ -1516,6 +1518,29 @@ The Queen's two wizards, **brothers**, identical robes and beards; Korroc can't 
 - **Something in the dark of the back passage** held off by Nageru — ⚠ **unnamed, unseen, fate not established.**
 - **The Queen's paladins:** **one survived on the Abyss side** (young, arm hanging, helped free Aravashnial); **one dead**; **a third cut apart by the closing — part of him came through.** Korroc said rites. Others' fates on the Material side are not established. *(All unnamed.)*
 - **⚠ Demons died here too** — nothing went home. See `memory/demons-banished-a-hundred-years.md`.
+
+## New in Session 37
+
+### The visitor in the tavern *(Ch 37; unnamed)*
+A **female demon of no kind the party knows**. Tall, thin, dark and part-transparent; edged wings; hard claws; too many shadows, one looking the wrong way. Low, amused voice. *(GM's image: a cross between an invidiak and an ankou. ⚠ Neither word appears in prose.)* **Folded in and out past Korroc's hold.** Only Caleth and Aravashnial saw her coming. **Brought the bounty and offered to help them find who posted it, for all four of Terendelev's scales.** Refused. *"In this city everything and everyone is available."* **Gave them twenty-four hours; the time ran out and she did not come.** ⚠ Who she is, who told her about the scales and what she wants them for: OPEN.
+
+### The man who followed them *(Ch 37; unnamed)*
+Human, ordinary, hard to describe. Only Nageru saw him. ⚠ Whether he was one of the attackers is open.
+
+### The eight bounty hunters *(Ch 37)*
+**All human, skilled and well equipped; all dead.** Three crossbowmen on the roofs, five with blades in the street; **poisoned bolts**. Each carried the printed bounty. One was dragged under the paving by Aravashnial's elementals. Korroc said the rites for all eight.
+
+### Irmangaleth — Session 37
+Yellow silk, candied plums, a chair carried in for him. *"So punctual. And so much more expensive than when I saw you last!"* **He knows about the bounty.** Explained the rules (see `lore/worldwound.md`).
+
+### Korroc's arena group *(Ch 37; all unnamed; invented for the prose with Will's leave)*
+**A rawboned human woman**, gray in her hair, a hatchet in each hand. **A tiefling lad**, jacket too big, wrists raw from irons (arrested into it), edging in behind Korroc's shield. **A huge bald slate-skinned man**, praying. **A lean horned demon**, slimed, which sneered at Fiendsplitter. ⚠ The other three knights' groups are not described.
+
+### Aravashnial — Session 37 (Ch 37)
+Shared his understanding of languages with Korroc, twice. *"Stay here?"* — furious at being put under a dome. Folded himself and Marr to a rooftop; darts of light; **three earth elementals, which pulled a man who had dropped his sword down through the street.** ⚠ Korroc did not like it and said nothing; the elf saw that. Bought a great many books, and **an equipment kit for Marr.** In the stands with his token.
+
+### Paladin Marr — Session 37 (Ch 37)
+Three shirts and a comb (Caleth paid); breastplate mended by a demon armorer. **Shoved a sniper off a roof.** Now wears **a belt of strength and an amulet that turns blows** off the dead, and has his own repair kit. Minded Fiendsplitter for eight hours (*"The boy HUMS"*). In the stands.
 
 ## New in Session 36
 

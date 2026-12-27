@@ -13,6 +13,8 @@ metadata:
 
 **On the page (Ch 35):** he lays it at first light while the others sleep: two fingers, eyes closed, ***"Half of yours is mine"*** in old Dwarven. Only Nageru knew. Alushinyrra has no dawn, so he was late, and did it in the open on all five, **Aravashnial last and a breath longer**.
 
+**Ch 37:** it carries **the wound, not the poison.** He takes it into the arena, where his own group may be the ones cutting his friends. He thought of dropping it, and did not.
+
 **⚠ The history is fixed by published chapters. Do not say "every morning since Kenabres":**
 - **Ch 12** — first time ever, on Nageru, at the bridge.
 - **Ch 16** — on Thane; *"exactly once before."*

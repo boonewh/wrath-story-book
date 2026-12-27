@@ -125,7 +125,21 @@ He has not told the others any of this.
 - Charge: **Unspent.** He is holding it for something.
 - The scale is warm. It is always warm. It speaks to him faintly — *get them out, get them out.*
 
-## Current State (End of Session 36)
+## Current State (End of Session 37)
+
+### ⚠ SESSION 37 — "OH, *FALL DOWN*" (Ch 37, Korroc POV — interior offstage)
+- **Saw the visitor before she appeared** (as did Aravashnial). *"You are not stupid enough to try to collect this yourself. Are you?"* **Refused her the scales flatly**: *"Those are not available."* / *"No."*
+- **Read the bounty aloud** and keeps the scroll in his bag. On Minagho he offered every possibility and chose none: *"I think that the ink is fresh."*
+- **The ambush:** took the first bolt, poisoned, in the shoulder. A clear dome over Nageru, Marr, Aravashnial and himself (*"You two. Stay here"*), then slid out of it alone and drew the fight. Lightning through three men, twice. False images. Radiance through a fleeing sniper; a wand to another man's forehead.
+- *"We're not used to having our names on a list."*
+- **Bought:** a ring (table: transcendent spells) and a stronger amulet of natural armor. Paid for Marr's shirts. Found the strength belt and the amulet for Marr.
+- **Warded all four against fire before the gates**, stretched until his lips went white; turned his own skin to stone.
+- **✔ AT THE CLOSE: at his own gate in Battlebliss**, with four strangers.
+
+### From his character sheet (Dec 2026, Level 13)
+- **His scale: table, Resistance. ⚠ STILL UNUSED** (Will, 2026-12-27).
+- He **sees invisible things, sees in the dark and understands all speech** permanently. A force dome goes up by itself in an emergency (table: contingency).
+- Carries scrolls of **resurrection**, **limited wish** and **plane shift**, a carpet of flying, an instant fortress, two decanters of endless water, several word flasks of mythic fireball, and a **horn of goodness/evil** (⚠ possibly the Ch 24 horn; not confirmed).
 
 ### ⚠⚠ SESSION 36 — "IT CAME TO ME" (Ch 36, Thane POV — interior offstage)
 - **⚠ HE IS A LITTLE OFF, AND THANE HAS NOTICED.** Will: **a story thread, not a conspiracy, and not another impostor** — it is how Richard is playing him. The evidence: he shouted in a performer's face (*"I am* talking *to you"*); warned nobody of anything; stayed suspicious, above all of his uncle. **Why is not established.** See `memory/caleth-acting-off.md`.
@@ -399,6 +413,7 @@ He has not told the others any of this.
 - Klarah remains with the company at camp; her care remains the group's quiet anchor.
 
 ## Established Moments
+- **Chapter 37 (Korroc POV):** *Ten Thousand a Head.* Told a demon *no* in one word. Put two people under glass and went out to be shot at. **Read his own name off a price list.**
 - **Chapter 36 (Thane POV):** *A True Shot.* Got in a juggler's face. Invented three careers for Nageru. **Walled two cages with one wall.** Taunted a succubus and turned her own cold on her. Shook stone off his new hands. Unmade two broken things. **Named the Knights again, for Nocticula.** Found a gift in his bag and asked who had helped to wrap it.
 - **Chapter 35 (Nageru POV):** *What He Would Fetch.* Smiled at a slaver and turned his back on him. *"Our bounty."* **Said *Knights of the Fifth Crusade* into the ear of a demon city's arena master.** Knew wands. Recognized his uncle's working one word too late.
 - **Chapter 34 (POV):** *Gold Is Gold / The Lady Unseen.* Lay in the dark with three words of magic left and a glaive he could not hold. **Told everyone there was a scroll that would take them home, and then: *"And we still have a mission."*** Watched Korroc lay the link on his uncle and could not read the price. Greeted a demon courteously in Abyssal. Held a fold on his tongue and let his uncle be faster. Read a shrine's four riddles, talked Nageru into a kiss, and heard Aravashnial pray to Nocticula. Walked first into Alushinyrra and found it beautiful. Ordered dinner from a succubus. Ate with splints and spilled. **Laid his arms on a demon's counter: *"Bricks. A great many bricks."*** Got his hands back from Nageru's reading and made a light. Heard the Council meant to take his uncle, and cursed in three languages. ***"I would hate to have to go on crusade against the Riftwardens."***

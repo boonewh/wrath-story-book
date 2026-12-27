@@ -17,11 +17,13 @@ Items of importance to the campaign — magical, plot-relevant, or symbolic. Upd
 
 **Assigned abilities:**
 - **Korroc's scale:** Feather Fall / Levitate. Used in Ch 1 (descent from the ledge), Ch 10 (up the chapel cliff), Ch 11 (down into the Vescavor warren).
-- **Caleth's scale:** Unspent. He is deliberately holding it for something specific. Terendelev's recognition of him suggests a unique purpose.
+- **Caleth's scale:** *(Table: Resistance. ✔ Still unused as of Session 37 — Will.)* Unspent. He is deliberately holding it for something specific. Terendelev's recognition of him suggests a unique purpose.
 - **Thane's scale:** Levitation. Used in Ch 3 (up the rat-hole) and Ch 10 (up the broken chapel stairs).
 - **Nageru's scale:** Divine smite empowerment for one fight. Fists count as good-aligned and magical, overcoming demonic resistances. Used against the dretches in Ch 3 and again in Ch 7.
 
 **Symbolic significance:** The scales are Terendelev's blessing on the party. While they carry them, she is *with* them. They are the campaign's first holy relic.
+
+**⚠ Ch 37: a demon in Alushinyrra asked for all four**, as the price of finding who posted the bounty. Caleth refused. What she wants them for is open.
 
 ---
 
@@ -638,7 +640,7 @@ Taken off **Aravashnial's** throat by **Thane**. **Black metal, close-fitting, a
 Buried about **three feet down in a kitchen-garden mound** at the edge of Sesker's Gully, where the specter's light sank. A small **oak strongbox, iron-bound**, warm to the touch; Caleth could not read the magic on it. Thane checked it (no trap) and picked it.
 - **⚠ When the lid came up, a gold light wrapped Thane, "looked at him all the way down," found nothing it was looking for, and let go.** Nothing happened to him that anyone could see. Caleth: *"To you,"* — unfinished. **Unexplained. Do not resolve.**
 - Inside, bundles in oiled cloth, *"the kind of thing a family puts by against the day the family needs it, and never gets to use"*:
-  - **A ring — Korroc's.** Powers **not established.**
+  - **A ring — Korroc's.** Powers **not established in prose.** *(Table: probably his ring of protected life — Will, 2026-12-27: "I believe so.")*
   - **A horn — Caleth's.** Hunting or war horn bound in old metal; he looked at the bands, raised his eyebrows, and did not blow it. Powers **not established.**
   - **Arrows — Thane's and Caleth's**, a bundle, fletched and bright-headed. *"I have had a bow. I may have one again."*
   - **Boots — Thane's.** See below.
@@ -932,6 +934,18 @@ Removed by Korroc before the reading.
 
 ### Gold
 Caleth's purse paid the scroll; **the inn costs nearly twice Kenabres's best** (Will). **Mendevian gold passes in Alushinyrra** (*"Gold is gold"*). The local coin is spoken of as **gold marks**.
+
+## Session 37 (Ch 37)
+
+⚠ **No game names or powers in prose** except what is quoted here.
+
+- **Thane — the spectral shroud.** A thin, bleached burial cloth for the torso and face; you can see through it. **The wearer sees invisible and ethereal things.** Bought in a shop with no sign. Not used yet.
+- **Nageru — an unfettered shirt** (cannot be held on to), **a bountiful bottle**, and **three potions** (mage armor, haste, heroism).
+- **Caleth — a ring of transcendent spells** and **a stronger amulet of natural armor** (traded up).
+- **Marr — a belt of strength and an amulet of natural armor**, off the bounty hunters; **an equipment kit** from Aravashnial; three shirts.
+- **Aravashnial — books.** Titles unknown.
+- **Korroc — nothing.** He burned **one stick of the incense of meditation** he had carried since before Drezen (his sheet, from before this session, listed three).
+- **The bounty scroll** is in Caleth's bag; Thane gathered seven more.
 
 ## Session 36 (Ch 36)
 

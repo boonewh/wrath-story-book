@@ -98,7 +98,18 @@ His blood manifests in:
 - Charge: **Divine Smite empowerment for one fight** — for a duration, his unarmed strikes count as good-aligned, magic, and overcome demonic resistances.
 - Used in Chapter 3 against the dretches, and again in Chapter 7 to unmake more of them.
 
-## Current State (End of Session 36)
+## Current State (End of Session 37)
+
+### ⚠ SESSION 37 — THE MAN WHO WAS NOT THERE (Ch 37, Korroc POV — interior offstage)
+- **Noticed a plain human following them**, four times, and lost him whenever he looked. ⚠ **Could not say whether he was among the dead attackers.** Open.
+- On Minagho: *"We should visit her. Here. Before she comes to visit us."* Asked Korroc to nail the visitor down next time. On the scales: *"They were given in love, by someone who was dying."*
+- **The ambush:** knifed with a kukri; stepped through the dome; **caught two bolts and threw them back** (one hit); emptied two rooftops, the last man with a kick. **Laughed out loud** at Thane's joke about Vang's list.
+- **Bought:** a shirt that cannot be held on to (table: unfettered shirt), a squat bottle (bountiful bottle) and three potions (mage armor, haste, heroism).
+- **✔ AT THE CLOSE: at his own gate in Battlebliss**, with four strangers. Gave the ticket back to Irmangaleth.
+
+### From his character sheet (Dec 2026, Level 13)
+- **Winged boots** (his flight), gloves of arrow snaring (**his arrow-catching**), the legendary amulet of mighty fists, **Hands of the Quiet Vigil**, and a flask of Caleth's fireball, still unthrown.
+- **Tongue of the Sun and Moon** is the monk's gift behind his understanding of all speech.
 
 ### ⚠⚠ SESSION 36 — A UNIQUE SPECIMEN (Ch 36, Thane POV — interior offstage)
 - **He got them in.** Turned away at the tent, he asked gently whether they would not like to see *"the ones who will beat Gelderfang in three nights."* *"With my fists. Only those."*
@@ -175,7 +186,7 @@ His blood manifests in:
 - **⚠⚠ THE GORGE CONVERSATION — THE MOST IMPORTANT THING HE DID.** Alone with Korroc for ten minutes outside the Sanctum, he said *"You are thinking very loudly"* and then let Korroc come to it. On the fane fire, where the two of them had caught each other noticing something wrong: *"We were right." / "Yes." / "And we said nothing." / **"We had nothing to say."*** Then the full account — that if he had spoken he would have said *there is something in his manner*, and Caleth would have said *he has been a prisoner for two months*, and **Caleth would have been right.** And: ***"We did everything there is to do, brother. There was nothing to find."***
   - ⚠ **Korroc received that as the opposite of a comfort**, because the comfort would have been *we were careless*, and careless is fixable.
   - Then the thing that did help, offered without any pretense that it would: *"When I was a boy I was taught that the hand is not the eye. That a man who has spent his life training one of them will trust it past its reach, because it has never failed him, and the failing will come as a betrayal rather than a limit. **It is a limit, Korroc. It was always a limit. You simply had not found the edge of it before.**" / "That's meant to help, is it." / **"No. It is meant to be true. Helping is different and I am not good at it."*** Korroc laughed, which surprised him.
-  - **⚠ Korroc got as far as *"And it's the second time"* and stopped, and Nageru did not ask.** ⚠ **He still does not know about the cellar in Kenabres.**
+  - **⚠ Korroc got as far as *"And it's the second time"* and stopped, and Nageru did not ask.** ⚠ **He still does not know about the cellar below Drezen.**
 - **⚠ HE DEFENDED ARUESHALAE TO THANE, FAST.** Thane asked whether she could handle the crystals; Nageru's head came round at once: ***"She is no longer an evil demon. Do not assume."*** Korroc shut it down before it went further. ⚠ **He is the one who treats her as a settled question.**
 - **Combat:** took a weakening ray full in the chest and shrugged it off with half an inch of shoulder; rolled out of a lightning bolt with nothing worse than a smoking hem; **missed four times running** against a creature that was reading his weight — and then **simply stopped, in the middle of a fight, moved his back foot four inches, and killed it with one blow** into the crack Caleth's acid had opened. He **located the hidden third creature by listening**, pointed and threw a javelin at it in the same movement, and that javelin is what let Korroc put a flame strike on something nobody could see.
 - **He swore in Dwarven.** One short word he got from Korroc and uses about twice a year. **His accent is terrible.**
@@ -349,6 +360,7 @@ Lyra's instructions, in her order: **find the fane. If it was destroyed, learn i
 - **Staunton Vhane is dead** (Ch 16), killed by Caleth after Nageru's holy fists and Thane's daggers broke him.
 
 ## Established Moments
+- **Chapter 37 (Korroc POV):** *Ten Thousand a Head.* Saw a man nobody else could find. Returned two bolts to their owners. **Laughed.**
 - **Chapter 36 (Thane POV):** *A True Shot.* Caught an arrow meant to kill him and laid it down for its owner. Stood on one hand and asked a demon if she dreamed. **Walked up the air in boots with no boots in them.** Said no to her twice.
 - **Chapter 35 (POV):** *What He Would Fetch / Battlebliss.* Was priced in the street and hit the hand off his arm. Let Korroc find out he understands every curse. **Bowed to an arena master and held out his empty hands.** Stood still through a slave auction. Found a storm of monkeys beautiful. **Placed a foot.**
 - **Chapter 34 (Caleth POV):** *Gold Is Gold.* Slung Radiance on Caleth's back. Felt the jungle attend to him. Took a demon's horns and answered with seven blows. **Kissed a stone demon on the cheek: *"Say nothing."*** Asked a succubus the way to Nocticula and was called *honey*. Stood in a pickpocket's road and pulled two punches. **Read the scroll Korroc could not, and Caleth's bones came straight.**

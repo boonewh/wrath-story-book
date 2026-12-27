@@ -378,7 +378,7 @@ The major organizations, tribes, and powers relevant to the campaign so far.
 113. **⚠ A WOMAN WITH YANIEL'S FACE, IN IOMEDAE'S ARMOR, AT THE MIDNIGHT FANE.** Open.
 114. **⚠ THE MISTRESS OF THE MIDNIGHT FANE** (unnamed) **expected them.** How she knew: open.
 115. **✔ Ch 32: THE WOMAN WITH YANIEL'S FACE WAS A LAMIA** (illusory armor; a scythe); **Thane killed her.** **THE REAL YANIEL IS ALIVE** — a cursed husk in the bedroom armoire, freed by Korroc, carried to the Queen by Nageru. Closes item 113.
-116. **⚠⚠⚠ MINAGHO IS DEAD (Ch 32)** — killed by Thane in the alchemy lab. **Not banished.** The Templars' longest-running hand on the crusade (Nurah, Staunton's chance at the Sword, the Estrod letter, the elixir recipe) is gone. ⚠ What becomes of **Raliscradin**, her *"serpentine scum and her insane scientist"*, and the recipe: open. Caleth suspects (unsettled) the lamia and the cambion were the scum and the scientist.
+116. **⚠⚠⚠ REOPENED IN Ch 37 (item 146).** **MINAGHO WAS KILLED (Ch 32)** — killed by Thane in the alchemy lab. **Not banished.** The Templars' longest-running hand on the crusade (Nurah, Staunton's chance at the Sword, the Estrod letter, the elixir recipe) is gone. ⚠ What becomes of **Raliscradin**, her *"serpentine scum and her insane scientist"*, and the recipe: open. Caleth suspects (unsettled) the lamia and the cambion were the scum and the scientist.
 117. **⚠⚠ BY THE RIFT, DEMONS DIE.** In the Midnight Fane no demon went home: the incubi, the gibrileth, the cambion and Minagho all **died and left bodies.** Caleth's dismissal failed there too (*"There is a portal here. We're too close to the Abyss"*), and Nageru's ki step would not work. See `memory/demons-banished-a-hundred-years.md`.
 118. **⚠ "We have made more than four heroes. Dozens."** — the lamia, Ch 32. Paired with Vang's *"four living examples"* and the perfected elixir. Whether it is true: open.
 119. **⚠ "Vang never followed Baphomet. He dealt with aliens."** — the lamia. Fits the Dark Tapestry crab-things (Ch 30).
@@ -408,6 +408,11 @@ The major organizations, tribes, and powers relevant to the campaign so far.
 143. **⚠ Vellexia wants Nageru** — *"a unique specimen… Join me"* — and offered him her manor, long term. Refused.
 144. **✔ Nobody saw who loosed the monkeys** (item 137), and nobody came to ask: the city has no watch.
 145. **Two nights are left before Gelderfang** as of the end of Ch 36 (sixteen-hour days).
+146. **⚠⚠⚠ THERE IS A BOUNTY ON THE FOUR KNIGHTS (Ch 37)**: ten thousand gold each, dead or alive, by name, printed and widely held, **signed Minagho in fresh ink.** Not on Marr or Aravashnial. The party does not know whether she lived, was brought back, or is being impersonated.
+147. **⚠ A nameless demon wants all four of Terendelev's scales**, and offered to find the bounty's poster in exchange. Refused. Her deadline passed in silence.
+148. **Eight human bounty hunters died in the street.** The whole city knows the four by sight and by price now. Irmangaleth is delighted.
+149. **⚠ A plain human man was following them.** Unidentified.
+150. **⚠⚠ THE ARENA FIGHT BEGINS** at the end of Ch 37, with the four at four separate gates (rules in `lore/worldwound.md`).
 
 **New from Session 20:**
 22. **⚠ JERRIBETH.** A name engraved on the back of a Baphomet symbol taken off a dead clanliege, and a description — *"a beautiful elf woman"* — from a frightened barbarian. She recruited **Marhevok Grunhuld-Wintersun**, gave him a scrying token he thought was an honor, promised him command in her armies, and left him raiding the crusade's supply road for a year without ever sending for him. **Caleth threw the token in a pool rather than carry an open window on his back.** ⚠ *The party believes she is an elf. Keep them believing it — see `characters/npcs.md`.* **This is the clearest new enemy lead out of Book 2's aftermath.**
