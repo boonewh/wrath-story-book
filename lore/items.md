@@ -932,3 +932,26 @@ Removed by Korroc before the reading.
 
 ### Gold
 Caleth's purse paid the scroll; **the inn costs nearly twice Kenabres's best** (Will). **Mendevian gold passes in Alushinyrra** (*"Gold is gold"*). The local coin is spoken of as **gold marks**.
+
+## Session 36 (Ch 36)
+
+### Aravashnial's six tokens
+Silver disks the size of a small coin, a cloudy blue-gray stone in the middle, a hole near the edge for a cord (**they work without being worn**). Made by Aravashnial **with Sosiel's help** before the ritual, and hidden with a letter in a small gray drawstring pouch in Caleth's bag. **Hold one and think of a bearer:**
+- it tells you their **general direction, distance and physical condition**;
+- it lets you **speak to them**, even at great distance. *(The letter calls these "Status" and "Sending"; those two words are allowed in the letter only.)*
+
+**Who has them: Caleth, Korroc, Nageru, Thane, Marr, Aravashnial.** Thane wears his round his neck on a bootlace. ⚠ **It reads the body, not the mind.** ⚠ Whether they reach between planes is not established.
+
+**The letter** is given in full in Ch 36 and is the GM's exact text.
+
+### Nageru's boots
+**They let him fly.** Bought a while back, first used in Ch 36. ⚠ **As written, pending the group's OK:** two laced cuffs of pale leather above the ankle, **no soles**; he is still barefoot.
+
+### Thane's arrow
+The one he shot at Nageru. Undamaged; he keeps it **on the outside of the quiver.** An ordinary arrow.
+
+### Marr's gear
+**His bag was lost on the Material side**, by a wall at the ritual. Breastplate torn (Korroc has tapped it out); armor and sword to be cleaned and repaired and a new kit bought in Session 37.
+
+### No loot
+Nothing was taken from the Rapture of Rupture. **The cross-worlds scroll is still in Caleth's bag, unused.**

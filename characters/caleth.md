@@ -125,7 +125,16 @@ He has not told the others any of this.
 - Charge: **Unspent.** He is holding it for something.
 - The scale is warm. It is always warm. It speaks to him faintly — *get them out, get them out.*
 
-## Current State (End of Session 35)
+## Current State (End of Session 36)
+
+### ⚠⚠ SESSION 36 — "IT CAME TO ME" (Ch 36, Thane POV — interior offstage)
+- **⚠ HE IS A LITTLE OFF, AND THANE HAS NOTICED.** Will: **a story thread, not a conspiracy, and not another impostor** — it is how Richard is playing him. The evidence: he shouted in a performer's face (*"I am* talking *to you"*); warned nobody of anything; stayed suspicious, above all of his uncle. **Why is not established.** See `memory/caleth-acting-off.md`.
+- **Sold Nageru to Vellexia's house as three different things**: *"cannot be touched by magic,"* then *"a great orator… in any language,"* then a man who can be shot at. Told nobody first: ***"It came to me."*** Volunteered Thane's bow, then Korroc's divine fire. *"He is not for sale."*
+- **Counted out the city's day: sixteen hours**, one graying to the next.
+- **Fight:** **one wall of stone across both cage doors**; back laid open by a kalavakus (half of it Korroc's); a fireball turned to cold that spared Korroc, Aravashnial and Marr by **a rod**, not Thane and Nageru; *"A pathetic little* ice spell*… Let me show you how it is done"* and **two cones of true cold** at Vellexia (a rod each time; the second out of the Pauper's Thighbone and the wardstone's power). **Threw off a working that was turning him to stone**, hands first. **Destroyed both lillends with two rays**, and never thought of saving them: he could sense there was no one left. *"All that was left was what she had taught them to do."*
+- **⚠⚠ GAVE THEIR REAL NAME AGAIN — "KNIGHTS OF THE FIFTH CRUSADE" — for Nocticula's own books.** Why is still not established.
+- **Found Aravashnial's gray pouch** among his components: six tokens and a letter. Read it twice, handed it to Thane without a word, and went to the window. **Gave them out as he saw fit**, one to Marr; kept one; the last he slid across to the elf himself.
+- **To his uncle:** *"Why are you going through my pack and putting things inside it?"* … ***"Next time, just talk to me."*** On the Council: *"these Riftwardens are becoming problematic"*; told **"You are going to do nothing. Not now"**; ***"We'll talk about this when we get home."*** Then asked who helped make the tokens. *"We have no reason to doubt Sosiel."*
 
 ### ⚠⚠ SESSION 35 — HE NAMED THEM OUT LOUD (Ch 35, Nageru POV — interior offstage)
 - **Handled the collectors with a smile**: *"You said a small fortune?"* … ***"So carnal."*** Asked whether **Nocticula** was a client; she was not (*"a difficult patron to reach"*); turned his back: *"You may go."*
@@ -390,6 +399,7 @@ He has not told the others any of this.
 - Klarah remains with the company at camp; her care remains the group's quiet anchor.
 
 ## Established Moments
+- **Chapter 36 (Thane POV):** *A True Shot.* Got in a juggler's face. Invented three careers for Nageru. **Walled two cages with one wall.** Taunted a succubus and turned her own cold on her. Shook stone off his new hands. Unmade two broken things. **Named the Knights again, for Nocticula.** Found a gift in his bag and asked who had helped to wrap it.
 - **Chapter 35 (Nageru POV):** *What He Would Fetch.* Smiled at a slaver and turned his back on him. *"Our bounty."* **Said *Knights of the Fifth Crusade* into the ear of a demon city's arena master.** Knew wands. Recognized his uncle's working one word too late.
 - **Chapter 34 (POV):** *Gold Is Gold / The Lady Unseen.* Lay in the dark with three words of magic left and a glaive he could not hold. **Told everyone there was a scroll that would take them home, and then: *"And we still have a mission."*** Watched Korroc lay the link on his uncle and could not read the price. Greeted a demon courteously in Abyssal. Held a fold on his tongue and let his uncle be faster. Read a shrine's four riddles, talked Nageru into a kiss, and heard Aravashnial pray to Nocticula. Walked first into Alushinyrra and found it beautiful. Ordered dinner from a succubus. Ate with splints and spilled. **Laid his arms on a demon's counter: *"Bricks. A great many bricks."*** Got his hands back from Nageru's reading and made a light. Heard the Council meant to take his uncle, and cursed in three languages. ***"I would hate to have to go on crusade against the Riftwardens."***
 - **Chapter 33 (Korroc POV):** *The Line of Dwarves.* Warded his friends against his own fire. Broke a silence and a self-mending machine with Radiance's light. Took a force-shield ring off a wall. Breathed the purple lake and read his own restoration. Asked for Yaniel before the Queen. **Read the plate on the Abyss side and dragged a panicking Riftwarden back into step**, through a demon's claws, lightning and the pull of the rift — *"We've got this. We're good!"* **The rift closed on his hands.** Lay in the dark and did not make a sound while Korroc set the bones.

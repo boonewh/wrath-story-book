@@ -98,7 +98,17 @@ His blood manifests in:
 - Charge: **Divine Smite empowerment for one fight** — for a duration, his unarmed strikes count as good-aligned, magic, and overcome demonic resistances.
 - Used in Chapter 3 against the dretches, and again in Chapter 7 to unmake more of them.
 
-## Current State (End of Session 35)
+## Current State (End of Session 36)
+
+### ⚠⚠ SESSION 36 — A UNIQUE SPECIMEN (Ch 36, Thane POV — interior offstage)
+- **He got them in.** Turned away at the tent, he asked gently whether they would not like to see *"the ones who will beat Gelderfang in three nights."* *"With my fists. Only those."*
+- **Was presented as untouchable by magic, then as an orator, then as a target**, and carried all three. **Nodded to Thane before the arrow, and caught it.** Stepped out of Korroc's divine fire.
+- **⚠ TOLD VELLEXIA THE FIRST LINE OF ARUESHALAE'S STORY** — the succubus who dreamed so clearly that Desna gave her back her memories — standing on one hand. **No name given.** Vellexia stopped being bored. ⚠ Whether he meant something by it, and what she made of it, are not established.
+- **⚠ VELLEXIA WANTS HIM.** Whispered: ***"You are a unique specimen. I could help you reach new heights. Join me."*** Stroked his ear; he was across the room. Afterward she offered him her manor, *"long term."* ***"No. We still have our day with Gelderfang."*** (Thane heard the whisper.)
+- **⚠ HE CAN FLY.** Boots bought a while back and first used here (table). **⚠ As written, pending the group's OK:** two cuffs of pale leather laced above the ankle **with no soles**, so he is still barefoot. **Hit Vellexia five times** under her own dome and cracked the throne.
+- Killed two babau. **Shook off the convulsions** in a lillend's touch, and moved its hand away gently.
+- **Has a token.** Was not surprised by Marr's story at breakfast, and Thane saw it; nothing said.
+- **Remembered the directions**: *"The girl at the tavern said to follow the doves. I took it for the name of a street."*
 
 ### ⚠⚠⚠ SESSION 35 — WHAT HE WOULD FETCH (Ch 35, POV — *Battlebliss*)
 - **⚠⚠ THE CITY PRICES HIM.** Nobody in Alushinyrra has seen an aasimar. *"You're popular." / "I am a novelty."* Cambion collectors: ***"Your tall friend could fetch you a small fortune."*** The word ***fetch*** went into him beside the doppelganger that wore his face (Ch 31): *a face worth wearing, a face worth buying.* **Interior; he said none of it.**
@@ -116,7 +126,7 @@ His blood manifests in:
 - **The jungle responds to him (GM's per-character beat):** branches move against the breeze; leaves fold as he passes and reopen; the whole jungle goes silent and starts again elsewhere. ***"It knows we are here. It is — attending."***
 - **Took the first kalavakus's fold** — horns and a claw from behind; turned and **five strikes**; killed it with two more.
 - **⚠ KISSED THE SECOND STATUE** at Caleth's urging — on the cheek, *"as he might have kissed the brow of a sick child."* ***"I do not think this is how my teachers imagined I would serve."*** / ***"Say nothing."***
-- **Asked a succubus server how to get an audience with Nocticula** — *"Oh, honey… You'll have to get in line"*: **Vellexia** at **the Rapture of Rupture** judges who is worthy. She patted his arm; he neither moved toward nor away. **He memorized the directions** (the high city).
+- **Asked a succubus server how to get an audience with Nocticula** — *"Oh, honey… You'll have to get in line"*: **Vellexia** at **the Rapture of Rupture** judges who is worthy. She patted his arm; he neither moved toward nor away. **He memorized the directions** (the Fleshmarkets: *"follow the doves"*).
 - **Stopped the pickpocket**: ***"Is that really worth dying over today?"*** — then **two pulled punches** (nose broken; stunned).
 - *"An inn. Rooms. We must prepare."* **⚠ He did NOT sign the register — Korroc did** (Will).
 - **Heard Marr's report** with Caleth and Korroc.
@@ -339,6 +349,7 @@ Lyra's instructions, in her order: **find the fane. If it was destroyed, learn i
 - **Staunton Vhane is dead** (Ch 16), killed by Caleth after Nageru's holy fists and Thane's daggers broke him.
 
 ## Established Moments
+- **Chapter 36 (Thane POV):** *A True Shot.* Caught an arrow meant to kill him and laid it down for its owner. Stood on one hand and asked a demon if she dreamed. **Walked up the air in boots with no boots in them.** Said no to her twice.
 - **Chapter 35 (POV):** *What He Would Fetch / Battlebliss.* Was priced in the street and hit the hand off his arm. Let Korroc find out he understands every curse. **Bowed to an arena master and held out his empty hands.** Stood still through a slave auction. Found a storm of monkeys beautiful. **Placed a foot.**
 - **Chapter 34 (Caleth POV):** *Gold Is Gold.* Slung Radiance on Caleth's back. Felt the jungle attend to him. Took a demon's horns and answered with seven blows. **Kissed a stone demon on the cheek: *"Say nothing."*** Asked a succubus the way to Nocticula and was called *honey*. Stood in a pickpocket's road and pulled two punches. **Read the scroll Korroc could not, and Caleth's bones came straight.**
 - **Chapter 33 (Korroc POV):** *The Line of Dwarves.* (Player absent; written in.) Stood alone among dead giants and a fourth turned round and went home. Killed a bebilith by himself. **Held the back passage through the whole ritual** and let two birds past to keep the rest out. Held Caleth while Korroc set his arms: *"Breathe, my friend."*

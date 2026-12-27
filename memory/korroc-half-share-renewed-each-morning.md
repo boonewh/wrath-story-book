@@ -20,6 +20,8 @@ metadata:
 - **Ch 26** — all three at once for the first time: *"Felt like the day for it."*
 - **After the Ivory Sanctum** — every morning, without being asked (Claude's choice in Ch 35, to fit the above).
 
+**⚠ In Alushinyrra a full day is only sixteen hours (Ch 36)**, so thirteen hours nearly covers it: *"a shorter stretch between mornings. That suits me."* He does it openly now.
+
 **How to apply:** he need not renew it on the page every chapter, but a long day, a missed morning or a place without a dawn can make it lapse. Never name either mechanic in prose.
 
 Related: [[korroc-stonelord]], [[aravashnial-taken]], [[caleth-hands-crushed]].

@@ -265,6 +265,7 @@ Found by Korroc's lifesense in **the third cell on the left** of the Ivory Sanct
 ---
 
 ### Aron Kir
+**⚠ Ch 36: he TOLD ARAVASHNIAL about the Council's plan before they left Drezen** (*"He confronted me with it"*). Marr did not know that he had.
 **⚠ Ch 34 (by Marr's report): he SENT TWO OF HIS OWN PALADINS WEST WITH THE QUEEN'S COMPANY** — Marr and the man who died in the Abyss-side cave — **with orders to stay with Aravashnial and never let him out of their sight**, because he had learned that **the Council's three had ruled Irabeth's orders invalid and meant to take the elf once the four were through the rift.** ⚠ **Aron himself did not go to the Fane** (Ch 31 lists the company). *(The GM supplied this after the fact; Chs 31 and 33 call all the paladins the Queen's — read "the Queen's company" as including Aron's two.)*
 **⚠⚠ Ch 30: HE RODE FOUR HOURS BESIDE THE IMPOSTER AND BROUGHT IT HOME.** There was an attack on the citadel; Aron went back from the bell fortress that morning, **and "Aravashnial" rode with him** — four hours side by side, *"He talked about the bell."* He was in the command room when the party came in, mid-report on the drakes, and was walked out of his own sentence. He went up to the empty study with them and took it the way Aron takes things, slowly and all the way down: *"He was —"* then *"I rode next to him for four hours,"* then **a word Korroc had not known he had in him.** He went straight to Irabeth, **put the citadel on alert and had everyone start looking** — and took Caleth's warning with him: *"It wore his face well enough to fool me. It has been in the command room. It has heard every word we have said since the spring. Tell them to be careful what they're looking for."* ⚠ **Nothing was found.** Do not write him as blaming himself out loud; he has not.
 **Ch 25:** On the tower top in the dawn attack; an incubus was on him (Thane finished it) and **a drake grabbed him and started to lift off** — Caleth caught him and folded them both clear. **Minor hurt.**
@@ -1471,7 +1472,7 @@ A fly demon: a tall man's shape in **an elegant, beautifully cut red coat** with
 ## New in Interlude 3 (Ch 30.5)
 
 ### The Riftwarden Council's representatives *(three, unnamed)*
-**⚠⚠ Ch 34 (Marr's report, secondhand): THE THREE DECIDED THAT IRABETH'S ORDERS WERE INVALID** — that they need not obey the Commander about one of their own — **and planned to take Aravashnial once the four had gone through the rift.** Aron learned of it and set two paladins on the elf. ⚠ **How, where and by whose hands it was to be done is not established** (Will: *"decided by the three"*); whether they were at the Fane is not established. **Caleth, Korroc and Nageru know; Thane and Aravashnial do not yet.**
+**⚠⚠ Ch 34 (Marr's report, secondhand): THE THREE DECIDED THAT IRABETH'S ORDERS WERE INVALID** — that they need not obey the Commander about one of their own — **and planned to take Aravashnial once the four had gone through the rift.** Aron learned of it and set two paladins on the elf. ⚠ **How, where and by whose hands it was to be done is not established** (Will: *"decided by the three"*); whether they were at the Fane is not established. **✔ Ch 36: everyone in the Abyss knows — Aravashnial knew all along (Aron told him before they left Drezen).**
 A **tall, gray-haired human man** in dark blue, narrow face, trimmed beard, used to being obeyed (the speaker); **an elven woman** whose face gives nothing away; **a younger human woman**, about thirty, with a leather folio. No insignia. They sat in on Aravashnial's debriefing and demanded he be removed to *"Council supervision"* for interrogation; **Irabeth refused.** They now oversee the Riftwarden safehouses in Drezen; **one may stay as advisor.** One of them (a man) tried to take Aravashnial's records and stormed out: *"That man is absolutely insufferable."* ⚠ **They do not know who Caleth is.** See `memory/riftwarden-council-in-drezen.md`.
 
 ### The neh-thalggu *(named Interlude 3)*
@@ -1516,6 +1517,29 @@ The Queen's two wizards, **brothers**, identical robes and beards; Korroc can't 
 - **The Queen's paladins:** **one survived on the Abyss side** (young, arm hanging, helped free Aravashnial); **one dead**; **a third cut apart by the closing — part of him came through.** Korroc said rites. Others' fates on the Material side are not established. *(All unnamed.)*
 - **⚠ Demons died here too** — nothing went home. See `memory/demons-banished-a-hundred-years.md`.
 
+## New in Session 36
+
+### Vellexia — MET *(Ch 36)*
+**A succubus; mistress of the Rapture of Rupture** (in **the Fleshmarkets**). Small, shining, a great deal of gold, *"as if she had been bored for as long"* as anyone. Sits on **a floating throne of ivory and obsidian** (its back is cracked now). ***"Everything in Alushinyrra is for sale."*** Fights with cold, darts of force and a word that turns flesh to stone, and enjoys being hurt: ***"So entertaining!"*** **One more blow would have killed her** (Will). **She dismissed her last kalavakus, put *Knights of the Fifth Crusade* in the books for Nocticula — *"Oh. Crusaders.* Here*."* — and promised a very good report. ⚠ NOT an invitation:** *"It's a* report*, sweet. Win your fight."* Wants Nageru. Vanished.
+
+### Ooroon *(Ch 36; spelling from the notes — nothing published found)*
+**A coloxus**, Vellexia's doorman and usher: a fly's head, fine clothes, gauze wings, a beautiful voice with a burr under it. Bows very low. Alive.
+
+### The two lillends *(Ch 36)*
+**Vellexia's "choir"**: women to the waist, great banded serpents below, ruined wings, caged and tortured into devotion. They sang in tune. One wailed; one laid a false jungle over Korroc and Caleth. Their touch brings convulsions. **DESTROYED by Caleth's two rays.** He sensed broken souls and no one left to save.
+
+### Others at the Rapture *(Ch 36)*
+- **The appointments clerk** — a succubus with a pen; speaks to Vellexia mind to mind. *"What." "No. Next!"* **The door succubus.**
+- **The man with the juggling clubs** — face half painted white; Caleth shouted in his face; Korroc gave him back his club.
+- **Two kalavakus** (one dead by Thane, one dismissed), **two babau** (dead, Nageru); two more babau were turned back by Aravashnial before they finished arriving.
+- **Someone turned the key** on the far side of the hall's doors. ⚠ Who is not established.
+
+### Aravashnial — Session 36 (Ch 36)
+**Named what was missing from the city: a watch.** *"She is a lord of chaos… Perhaps we should start playing by her rules."* **Nobody saw him cast the monkeys.** Gave Korroc and Marr understanding of speech. **Flicked away a summons** — *"Enough of that"* — and otherwise watched, ready. **⚠⚠ THE TOKENS:** before the ritual, believing he would be staying behind, he hid **six linked tokens and a letter** in Caleth's bag; **Sosiel helped make them.** *"I was afraid that I would not get a chance to give them to you."* **⚠⚠ HE KNEW ABOUT THE COUNCIL ALL ALONG:** Aron told him before they left Drezen. ***"This is my issue."*** ⚠ **He did not say why he went west anyway.** Picked up the last token when Caleth slid it to him.
+
+### Paladin Marr — Session 36 (Ch 36)
+**Fought at Korroc's side** and wounded the kalavakus. *"What just* happened *here?"* **His own bag was lost at the ritual**; the others mean to buy him gear and have his armor and sword repaired (**the shopping is saved for Session 37**). Told the Council's plan at breakfast, to Aravashnial and Thane together. **✔ Now knows Aravashnial is Caleth's uncle** (Will: no longer a secret from him). Has a token.
+
 ## New in Session 35
 
 ### Aravashnial — Session 35 (Ch 35)
@@ -1552,15 +1576,15 @@ Purple, horned (skull, backs of the arms), clawed, tailed; **they fold short dis
 
 ### In Alushinyrra *(Ch 34)*
 - **The tavern's succubus server** — plain dark gown, apron, wings pinned close. Told them where they were (*"You're in Alushinyrra, love"*); took Mendevian gold (***"Gold is gold"***). Caleth had Thane tip her well.
-- **A second succubus server** — told Nageru the way to Nocticula: *"Oh, honey… You'll have to get in line."* Named **Vellexia** and the **Rapture of Rupture** and gave directions (the high city). Listed the market's magic shops when Caleth asked for a healer — **healing here is bought, not given.**
+- **A second succubus server** — told Nageru the way to Nocticula: *"Oh, honey… You'll have to get in line."* Named **Vellexia** and the **Rapture of Rupture** and gave directions (**the Fleshmarkets**: *"follow the doves"*; corrected 2026-12-26). Listed the market's magic shops when Caleth asked for a healer — **healing here is bought, not given.**
 - **The pickpocket** — a slim dark-haired incubus in a close-cut coat; cut Marr's purse; squared up to Nageru and laughed it off; reached for a weapon; **broken nose and stunned** (Nageru's pulled punches); Thane took the purse back. **Left alive in the street.**
 - **The succubus in green** — tall, red-haired, green silk, a glass in her hand by a fountain; **watched the scuffle and went for Aravashnial's back**; Korroc stepped in. ***"Torag? How unusual… You must be newcomers… I hope you enjoy your stay."*** Korroc: her smile was *"far too sweet."* ⚠ **Who she is and what she wanted: not established.**
 - **The cambion merchant** — older, stout, red-skinned, gray-horned, spectacles on a chain, inkstained finger; a narrow shop of dark wood and green glass with **a painted eye** on the sign and a bell on the door (prose detail). Took the arms for a mine accident (*"The pits are a scandal"*). **Sold the bone-and-flesh scroll for 2,300 gold marks**, weighed every coin; *"I am open every day."*
 - **The dwarven innkeeper** — broad, gray-braided, gold tooth; *"I can spot a newcomer a mile off."* **Charged nearly twice what Kenabres's best would** (Will; no reason given). Read **Korroc Stonevein** in her register: *"Good name."* Their suite is on the third floor.
 
-### Vellexia *(named Ch 34; not met)*
+### Vellexia *(named Ch 34; ✔ met Ch 36 — see "New in Session 36")*
 **⚠ Ch 35 (Richard's correction): the invitation-only one is NOCTICULA.** You must impress her to be invited; **the Rapture of Rupture and Battlebliss are the two places to do it.**
-Runs **the Rapture of Rupture**, up in the high city of Alushinyrra. **She judges who is worthy to see Nocticula.** *(AP spelling; the notes wrote "Rapture of Rapture.")*
+Runs **the Rapture of Rupture**, in **the Fleshmarkets** of Alushinyrra. **She judges who is worthy to see Nocticula.** *(AP spelling; the notes wrote "Rapture of Rapture.")*
 
 ### Nocticula *(named Ch 31; never met)*
 **⚠ Ch 34: she keeps her court on ALUSHINYRRA** (Aravashnial), not Vazglar. **A ruined shrine to her stands on Vazglar** (see `lore/worldwound.md`). An audience goes through **Vellexia**.

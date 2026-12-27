@@ -5,6 +5,8 @@ metadata:
   type: project
 ---
 
+> **⚠⚠ SESSION 36 (Ch 36): HE KNEW ABOUT THE COUNCIL ALL ALONG.** Aron told him before they left Drezen. *"This is my issue."* He did not say why he went west anyway (**open**). **Before the ritual he hid six linked tokens and a letter of thanks in Caleth's bag** ([[aravashnials-tokens]]). Nobody saw him loose the monkeys. Marr knows now that he is Caleth's uncle.
+
 > **⚠ SESSION 35 (Ch 35):** he bought a book in Alushinyrra (**title unknown**) and read all night. **Korroc renewed the half-share on him, last and a breath longer than the others**; *"something crossed his face."* **At a slave auction he loosed a storm of monkeys out of plain contempt** (Will). Only Caleth knew what was coming; Nageru found it beautiful. **He STILL does not know about the Council's plan, and neither does Thane.**
 
 > # ✔✔ SESSION 34 (Ch 34) — THE LINK IS LAID. AND THE COUNCIL MEANT TO TAKE HIM.

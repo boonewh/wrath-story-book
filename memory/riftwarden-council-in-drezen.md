@@ -11,7 +11,7 @@ metadata:
 > - **Aravashnial's public argument with Ostrane** before the ritual (who should read it) will look bad *"when we go back."*
 > - **Who knows:** Caleth, Korroc, Nageru. **Not Thane, not Aravashnial** (out walking). Caleth: ***"I would hate to have to go on crusade against the Riftwardens."*** Korroc: *"Aye."*
 > - They still do not know who Caleth is — and now it matters more.
-> - **⚠ Ch 35: Thane and Aravashnial are STILL untold.** The others kept quiet when the two walked in together.
+> - ~~Ch 35: Thane and Aravashnial are still untold.~~ **✔ Ch 36: EVERYONE IN THE ABYSS KNOWS.** Marr told it at breakfast in front of Aravashnial and Thane. **Thane had not known the others were keeping it from him; he said nothing and hid what he felt (open; his player's call).** **Aravashnial had known all along: Aron told him before they left Drezen.** *"You are going to do nothing. Not now… This is my issue."* Caleth: *"We'll talk about this when we get home."*
 
 **New canon from Interlude 3 (Ch 30.5).**
 

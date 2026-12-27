@@ -74,7 +74,18 @@ Do not replace the forge — **layer the stone underneath.**
 - Uses so far: Chapter 1 (descended gently from the ledge), Chapter 10 (levitated up the chapel cliff), Chapter 11 (drifted down into the Vescavor warren — "a very Korroc way to win" an argument).
 - *Rules Clarification (GM): the scales can be used three times per day.*
 
-## Current State (End of Session 35)
+## Current State (End of Session 36)
+
+### ⚠⚠ SESSION 36 — STILL HIM (Ch 36, Thane POV — shown from outside)
+- **⚠ THE GOLDEN-WHITE FIRE FORM CAME OUT AGAIN** — the first time on the page since Ch 26. Living flame in his own shape; it closes his wounds by itself.
+- **Took a kalavakus on the shield**, then a gore that should have killed him and **stopped an inch in, on stone**. Took Vellexia's ice storm (it hit all six), whose cold hurts him worse than other men, **and then half of everybody else's, all five** (they come down the link as hurt, not as cold). Held the shield over Marr. Healed himself twice.
+- **⚠ HE HOLDS DEMONS WHERE THEY ARE.** A babau tried to fold behind Caleth and could not: for some distance around him, *"that was where you were."* *(Table: the anchoring aura of his Mendevian Crusade oath. Never named in prose.)*
+- **Called divine fire down on Nageru at Caleth's word** — squinted, shrugged, and did it. Nageru stepped out of its way.
+- **Stood shoulder to shoulder with Thane** when the coloxus came to the door.
+- **Can understand everything spoken** for a couple of hours by Aravashnial's working (table: 150 minutes) — *"That one is calling my mother a—"* **It has worn off.**
+- **Gave the frightened performer back his club.** *"What was that?" / "I don't know"* — about Caleth.
+- **⚠ Knows that Thane was left out about the Council.** At breakfast, while Marr told it, he was looking at Thane and had gone red to the ears. **He has not said anything about it, and neither has Thane.**
+- **Has a token.** Through it Thane felt what he carries. *"I'm* fine*."* **Renews the half-share openly now.** Tapped the tear out of Marr's breastplate with the Sanctum master's tools.
 
 ### ⚠⚠ SESSION 35 — HALF OF YOURS IS MINE (Ch 35, Nageru POV — shown from outside)
 - **⚠⚠ HE RENEWS THE HALF-SHARE EVERY MORNING, AND HAD TOLD NOBODY.** At first light, while the others slept: two fingers on each sleeper, eyes closed, a few low words in old Dwarven: ***"Half of yours is mine."*** Only Nageru knew. **There is no dawn in Alushinyrra, so he was late**: *"Then it's worn thin. Should've done it already."* He did it **in the open, on all five** — Thane, Caleth, Nageru, Marr, **Aravashnial last** (*"With your leave"*), **a breath longer over the elf**; Nageru and Caleth saw. See *Combat Style* for the rules.
@@ -303,6 +314,7 @@ Do not replace the forge — **layer the stone underneath.**
 - **Next:** Drezen is held and Book 2's objective is complete. Open in front of him: **Joran Vhane at the anvil**, whatever the Queen decides when she comes, four missing elixirs, and **Aponavicius's army to the south**, whose general has a statue in the basement of the fortress he now lives in.
 
 ## Established Moments
+- **Chapter 36 (Thane POV):** *A True Shot.* Heard, at last, what the crowd was saying about his mother. **Caught fire, and it was still him.** Stopped a horn with the stone in his ribs and carried five other people's share of an ice storm. Would not let a demon leave the room. Went red to the ears at breakfast.
 - **Chapter 35 (Nageru POV):** *What He Would Fetch.* Asked what hour it was. **Went round five people with two fingers and one old plain sentence.** Swore for some time and was understood. Paid the demon. Looked at a dwarf's head in an incubus's hand and said they would have to fight him.
 - **Chapter 34 (Caleth POV):** *Gold Is Gold.* Linked a stranger without a thought; **stood a long moment before the elf and then laid the thread on him — *"With your leave"* … *"Don't argue."*** Picked up a sulking axe and let it enjoy the vines. Found no heart to the Abyss to break. Reached deep for stone in jungle mud. ***"Not worth it, lass."*** Chose the right scroll off a demon's counter and could not read it. Signed his own name in a demon city's register. ***"Aye."***
 - **Chapter 33 (POV):** *The Line of Dwarves / What the Stone Would Not Let Go.* Stood in a doorway as bait and enjoyed killing giants. Held his breath against a cloud of crystal. Walked away from a slide without a word. Found the Abyss's stone dead and stood on something further down. *"That's for the straps."* Promised himself the elf's thread and did not lay it. **Argued with his axe and lost himself in a room of clean faces**, shield still up. Guessed the right bird. **Held Caleth out of the rift with his shield across the boy's belly.** Set two crushed arms by hand in the dark, and said rites over half a man.

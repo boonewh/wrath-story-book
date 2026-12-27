@@ -129,16 +129,27 @@ His faith is **divine but not warmly so.** He doesn't pray for forgiveness; he p
 - Charge: **Levitation.**
 - Used in Chapter 3 to ascend the rat-hole, Chapter 10 on the chapel stairs, and **Chapter 21 to float up a hill-sized rock formation** to reach Fiendsplitter, then back down.
 
-## Current State (End of Session 35)
+## Current State (End of Session 36)
+
+### ⚠⚠⚠ SESSION 36 — A TRUE SHOT (Ch 36, POV — *The Rapture of Rupture*) — his first POV since Ch 28
+- **⚠⚠ HE SHOT AT NAGERU, WITH A CLEAR HEAD, AND HE SHOT TO KILL.** Caleth volunteered him in front of Vellexia with no warning. He thought of missing on purpose and would not: she would know. *"It had to be a true shot."* Under it, his alone: his hands had gone for people he loves twice (Chs 18, 28), both times *"with somebody else's foot on the door."* **"There was no foot on the door tonight. The hands were his… He had thought that that would be better."** Nageru nodded to him first, and caught it a finger's width from his chest. Afterward: *"It was a good shot." / "It was a true one." / "I would have been insulted by the other kind."* **He keeps that arrow on the outside of the quiver.** ⚠ **The possession is still unspoken.**
+- **The coloxus at the door** (Ooroon) had his mother's knife an inch out of the sheath before he knew it; **Korroc came and stood against his shoulder** and said nothing.
+- **Found the first dove sign** by reading a lintel. **Noticed the lock was on the outside** of the Rapture's door; **heard it turn** before the fight.
+- **Fight:** blink ring; **gutted the kalavakus on Caleth** in three stabs; dived clear of Caleth's cold blast (*"You might have* said*!" / "You always dodge!"*); stabbed the one on Korroc; took one claw. **Judged Vellexia to be one blow from dead**, and afterward was glad: *"We needed that meeting with Nocticula."*
+- **Worked out that Caleth had already given their real name to somebody else in this city**, and that nobody had mentioned it.
+- **⚠⚠ HE KNOWS ABOUT THE COUNCIL'S PLAN NOW, AND HAS SAID NOTHING.** He heard it at breakfast, when Caleth had Marr tell it to Aravashnial (*"Tell him what you told us"* — **us**). He saw that Caleth and Nageru were not surprised and that Korroc was looking at him, red to the ears; he remembered walking the city alone with the elf for an hour, not knowing. **He took a piece of bread and shut the lid on it.** ⚠ **OPEN, on purpose (Will, 2026-12-27): his feelings stay hidden; pick it up only if his player wants to.** Nobody has apologized or explained.
+- **Wears Aravashnial's token** on a bootlace under his shirt. Through it he **felt how much Korroc carries** (*"You're a wreck." / "I'm* fine*."*).
+- ***"It's your* uncle*"*** — for the elf, against Caleth's suspicion. Caleth's answer was Nurah (*"the man who wanted to skewer a halfling"*); Thane had led with the pommels (Ch 14) and *"was never going to get any credit for that."*
+- **⚠ HE IS WATCHING CALETH** (the last beat): rude to a stranger, lies out of the air, taunting a demon with his back laid open, naming them twice, and still checking his uncle's gift for the catch. **He is certain it IS Caleth.** He tried the token on him: healthy, whole, nothing the matter. See `memory/caleth-acting-off.md`.
 
 ### ⚠ SESSION 35 — A POINT AT THE KIDNEY (Ch 35, Nageru POV)
-- **Brought back the innkeeper's news** from his walk with Aravashnial: **Nocticula sees people by invitation only, and you must impress her to get one**; two places to do it, **the Rapture of Rupture and an arena, Battlebliss**; the champion is **Gelderfang**. The road up to the Rapture runs through **the Fleshmarkets**: *"Of course it goes through the Fleshmarkets. Where else would they put it."*
-- **⚠ HE STILL HAS NOT BEEN TOLD ABOUT THE COUNCIL'S PLAN.** When he came in with the elf the other three decided without a word to keep quiet. ⚠ Whether anyone tells him off the page is not established.
+- **Brought back the innkeeper's news** from his walk with Aravashnial: **Nocticula sees people by invitation only, and you must impress her to get one**; two places to do it, **the Rapture of Rupture and an arena, Battlebliss**; the champion is **Gelderfang**. The Rapture is in **the Fleshmarkets**: *"Of course it's in the Fleshmarkets. Where else would they put it."* *(Line corrected 2026-12-26.)*
+- **~~HE STILL HAS NOT BEEN TOLD ABOUT THE COUNCIL'S PLAN~~ ✔ told in Ch 36.** When he came in with the elf the other three decided without a word to keep quiet. ⚠ Whether anyone tells him off the page is not established.
 - **Vanished from the crowd before the fight began** (a potion; the blink ring) and put **a knife-point to the gray broker's back**. **Killed the broker and the one who had stabbed Nageru.** Searched six bodies: **no names, no seals, no letters, about 250 gold.**
 - **Laughed out loud** when Korroc learned Nageru understands him.
 - Watched Gelderfang the way he studies a lock. ***"He plays."***
 - **At the auction his arms were folded tight with his hands hidden.** Nodded at *"It's not illegal here."* Said nothing. ⚠ Interior unwritten.
-- **Owed a POV:** none since Ch 28.
+- ~~**Owed a POV:** none since Ch 28.~~ ✔ Ch 36.
 
 ### ⚠⚠ SESSION 34 — EVERYBODY'S POCKETS (Ch 34, Caleth POV)
 - **Pointed Aravashnial at Caleth's hands** in the cave (a jerk of the chin). *"Here we are."*
@@ -375,6 +386,7 @@ His faith is **divine but not warmly so.** He doesn't pray for forgiveness; he p
 - **Next:** Drezen is held. In front of him: a Vhane at an anvil he does not trust, **four Nahyndrian elixirs nobody can find**, an argument with Caleth that never got finished, and a whisper that stopped for no reason he will accept.
 
 ## Established Moments
+- **Chapter 36 (POV):** *A True Shot / The Rapture of Rupture.* Followed headless doves. Did not draw on a fly. **Put a true arrow at the middle of Nageru's chest.** Heard a key turn. Opened a demon from hip to hip. Hung a silver disk round his neck and found out what his cousin carries. Was the last to hear about the Council, and ate a piece of bread. Muttered about Caleth.
 - **Chapter 35 (Nageru POV):** *What He Would Fetch.* Groaned about the Fleshmarkets. Was at Nageru's shoulder and then was not. **Ended a sales pitch with a knife-point.** Went through six dead men's coats and found nobody's name. *"Pay the demon, Korroc."*
 - **Chapter 34 (Caleth POV):** *Gold Is Gold.* Watched his own cousin's footprint move. Led them to the ruins. Knifed a kalavakus four times. Bled on a demon's statue and shoved a boy through a portal. Sheathed a frightened paladin's sword for him. Found an honest man in a demon's tavern. Took back a purse in the street. **Counted out a fortune and finally complained about the holes.** Went out walking with the elf.
 - **Chapter 33 (Korroc POV):** *The Line of Dwarves.* Killed a giant nobody heard fall. Took the false door's runes off with a little blade. Got insulted by a machine. **Stood square in front of a nalfeshnee** and killed it. Vanished and killed a vrock. Dug a paladin, half a paladin and Aravashnial out of the rubble in a coat of purple dust. *"Welcome to the Abyss."*
@@ -430,7 +442,7 @@ His faith is **divine but not warmly so.** He doesn't pray for forgiveness; he p
 - ~~**Proof of who the saboteur is.**~~ **RESOLVED (Ch 14): Nurah.** He caught her himself and she confessed to all of it. The footprint finally got a name.
 - **What Staunton Vhane knew.** The whole Templar chain died with him because Korroc would not let him live. Thane wanted that door and did not get it — and the next-best source is now **Joran Vhane**, whom his cousin has decided to trust.
 - ~~**What happened to Thorek and Borin after they reached the riverbed.**~~ **✔ ANSWERED (Ch 24): both dead, both buried at Sesker's Gully.** Still unknown, and he will carry it: **who the two humans were who brought his father back, where and how his father died, and whether he knew they were looking.** *(Not a quest — the GM closed the thread.)*
-- **What Caleth is not saying.** He heard *"I have been told"* and saw the face at the bedside. He does not know what it is. **Ch 29: he heard *"You killed my father. You killed my mother"* said to Vang** (so he knows who killed Caleth's parents, not who they were), and saw the Spiral grabbed on the landing. **Ch 28 added two more:** the book with Aravashnial's mark **cut with a difference** (the middle moon full), and the weight under Caleth's *"I understand."*
+- **What Caleth is not saying.** *(Ch 36: and now why Caleth is behaving as he is.)* He heard *"I have been told"* and saw the face at the bedside. He does not know what it is. **Ch 29: he heard *"You killed my father. You killed my mother"* said to Vang** (so he knows who killed Caleth's parents, not who they were), and saw the Spiral grabbed on the landing. **Ch 28 added two more:** the book with Aravashnial's mark **cut with a difference** (the middle moon full), and the weight under Caleth's *"I understand."*
 - **How Aravashnial got out.** Four words and asleep.
 - **What the gold light in the specter's chest was looking for.**
 - **How many of the forty got out.** Aravashnial refuses to put a number on it. So should you.

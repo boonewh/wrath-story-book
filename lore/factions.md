@@ -392,7 +392,7 @@ The major organizations, tribes, and powers relevant to the campaign so far.
 127. **⚠ ARUESHALAE IS ON THE MATERIAL SIDE**, apart from the four, with her bounty still on. Where, and with whom: not established.
 128. **⚠⚠ Ch 34: THE RIFTWARDEN COUNCIL'S THREE RULED IRABETH'S ORDERS INVALID AND MEANT TO TAKE ARAVASHNIAL** once the four were through the rift (Paladin Marr, Aron's man, secondhand). Aron set two paladins on the elf to stop it. **He also argued with Ostrane before the ritual over who should read it, in public.** Marr: *"None of this is going to look good for him. When we go back."* **Known to Caleth, Korroc and Nageru; NOT yet to Thane or Aravashnial.** Caleth: ***"I would hate to have to go on crusade against the Riftwardens."*** ⚠ How and by whose hands, and whether the three were at the Fane: not established.
 129. **✔ A WAY HOME EXISTS, AND THE PARTY CHOSE NOT TO USE IT** — Caleth's cross-worlds scroll (Aravashnial can read it; Korroc could cast it at the cost of wardstone power; it lands 5–500 miles off target). **They chose the mission.** See `lore/items.md`.
-130. **⚠ THE WAY TO NOCTICULA: VELLEXIA, at the RAPTURE OF RUPTURE** in Alushinyrra's high city, judges who is worthy. *"You'll have to get in line."*
+130. **⚠ THE WAY TO NOCTICULA: VELLEXIA, at the RAPTURE OF RUPTURE** in Alushinyrra's Fleshmarkets *(corrected 2026-12-26)*, judges who is worthy. *"You'll have to get in line."*
 131. **⚠ The succubus in green** — watched the four in the street, went for Aravashnial, and marked Korroc's Torag: *"You must be newcomers… I hope you enjoy your stay."* Korroc: too sweet. Who she is: open.
 132. **⚠ Aravashnial knows Nocticula's prayer** (from research, by his account — believable; Will). Caleth filed a small unease.
 133. **⚠ The dead paladins vanished from the Abyss-side cave** when the ritual's pressure faded. Where: unknown.
@@ -401,7 +401,13 @@ The major organizations, tribes, and powers relevant to the campaign so far.
 136. **⚠ SOMEBODY IN THE FLESHMARKETS WANTED NAGERU** — nine cambion collectors, six dead, three fled. **Who sent them is not established.**
 137. **⚠ ARAVASHNIAL WRECKED A SLAVE AUCTION** by magic, and **Nageru tripped a guard.** Whether anyone saw who did it, and what the city does about it, is open. Slaving is legal in Alushinyrra.
 138. **⚠ The runaways** — a thin half-elf who jumped from the block, and a girl with a broken ankle chain. Fates open.
-139. **⚠ Thane and Aravashnial STILL have not been told about the Council's plan** (item 128) as of the end of Ch 35.
+139. ~~**Thane and Aravashnial STILL have not been told about the Council's plan** (item 128) as of the end of Ch 35.~~ **✔ Ch 36: see item 142.**
+140. **⚠⚠ Ch 36: VELLEXIA WILL GIVE NOCTICULA A GOOD REPORT.** The party fought in the Rapture of Rupture and entertained her. **It is not an invitation**: *"Win your fight."* She could have been killed with one more blow; Thane was glad she was not.
+141. **⚠⚠ THE NAME IS OUT TWICE.** Caleth had **Knights of the Fifth Crusade** put in Vellexia's books **for Nocticula herself** (*"Oh. Crusaders.* Here*."*), after giving it at Battlebliss.
+142. **✔ EVERYBODY NOW KNOWS ABOUT THE COUNCIL'S PLAN** (item 128). Marr told it at breakfast, and Thane heard it then for the first time and said nothing. **Aravashnial had known all along; Aron told him before they left Drezen.** *"This is my issue."* Caleth: *"We'll talk about this when we get home."* ⚠ Why the elf went west anyway is not established.
+143. **⚠ Vellexia wants Nageru** — *"a unique specimen… Join me"* — and offered him her manor, long term. Refused.
+144. **✔ Nobody saw who loosed the monkeys** (item 137), and nobody came to ask: the city has no watch.
+145. **Two nights are left before Gelderfang** as of the end of Ch 36 (sixteen-hour days).
 
 **New from Session 20:**
 22. **⚠ JERRIBETH.** A name engraved on the back of a Baphomet symbol taken off a dead clanliege, and a description — *"a beautiful elf woman"* — from a frightened barbarian. She recruited **Marhevok Grunhuld-Wintersun**, gave him a scrying token he thought was an honor, promised him command in her armies, and left him raiding the crusade's supply road for a year without ever sending for him. **Caleth threw the token in a pool rather than carry an open window on his back.** ⚠ *The party believes she is an elf. Keep them believing it — see `characters/npcs.md`.* **This is the clearest new enemy lead out of Book 2's aftermath.**
