@@ -524,7 +524,13 @@ The kalavakus stood there with its horn in him and its eyes crossed.
 
 "That's as far as it goes," said Korroc, through his teeth.
 
-But he was bleeding, if you could call it that. The light ran out of him in half a dozen places. He hung the axe on his arm and laid his palm against his own chest, and the gold brightened; and he said a short hard word to Torag and did it again. All that while the fire that he was made of went creeping in over the edges of the holes, on its own account, like coals taking on a new log. By the time that the thing had wrenched its horn free, he looked a good deal more like a forge and less like a hearth in the morning.
+But he was bleeding, if you could call it that. The light ran out of him in half a dozen places. He hung the axe on his arm to get a hand free, and scowled.
+
+"Oh, shut *up,*" he said.
+
+The kalavakus, which had not spoken, looked at him.
+
+"Not you," said Korroc. He gave the axe a shake, and after that he paid it no mind at all. He laid his palm against his own chest, and the gold brightened; and he said a short hard word to Torag and did it again. All that while the fire that he was made of went creeping in over the edges of the holes, on its own account, like coals taking on a new log. By the time that the thing had wrenched its horn free, he looked a good deal more like a forge and less like a hearth in the morning.
 
 The lillends were hammering on the wall now. That was what Aravashnial had called them, conversationally, as he stepped back out of reach of the bars. They beat on Caleth's stone with their fists and their tails, and it shook, and dust came off it. It held.
 
