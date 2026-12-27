@@ -50,13 +50,13 @@ They looked at the door.
 
 "What is he?" said Nageru.
 
-Thane looked at him. "That's what I asked. Incubus. A fighter." He let the chair rock forward onto two legs and back. "And the Rapture of Rupture's up in the high city, same as the girl said. But the road up to it, so you know, goes through the Fleshmarkets."
+Thane looked at him. "That's what I asked. Incubus. A fighter." He let the chair rock forward onto two legs and back. "And the Rapture of Rupture's in the Fleshmarkets, same as the girl said."
 
 There was a little pause.
 
 "The Fleshmarkets," said Caleth.
 
-"The Fleshmarkets. And she said, very helpful, that there were *other things you could do there as well.*" Thane looked at the ceiling. "Of course it goes through the Fleshmarkets. Where else would they put it."
+"The Fleshmarkets. And she said, very helpful, that there were *other things you could do there as well.*" Thane looked at the ceiling. "Of course it's in the Fleshmarkets. Where else would they put it."
 
 Korroc said something in Dwarven, low, to his folded arms.
 
@@ -748,7 +748,7 @@ He did not say anything to Caleth about it. Caleth did not say anything to him. 
 
 They did not go back to the inn. There was still a great deal of the not-day left, and Caleth wanted to see the Fleshmarkets, and nobody, in the end, argued.
 
-"If that is the road to the Rapture," Caleth said, "I want to know what it looks like before we have to take it."
+"If that is where the Rapture is," Caleth said, "I want to know what it looks like before we have to take it."
 
 They walked. They walked a long way, through districts that had no names any of them knew, past markets selling things Nageru could not identify and some he could and wished he could not. They crossed a high bridge between two towers with the black glitter of the harbor far below, and the wind came up off it smelling of salt and something sweet and rotten underneath. They went down a street of lamps and up a street of steps.
 

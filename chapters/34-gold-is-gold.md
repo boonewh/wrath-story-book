@@ -706,7 +706,7 @@ Nageru did not move his arm. Caleth noticed that. He did not move it toward her 
 
 "Where can I find the Rapture of Rupture?"
 
-She told him. It took a while; there was a great deal of *up past the second bridge* and *the street of the lantern-sellers* and *you'll know it, it's the one with the doors*. The high city, Caleth gathered. Up where the towers were tallest. He watched Nageru commit every word to memory with his eyes half closed.
+She told him. It took a while; there was a great deal of *down past the second bridge* and *the street of the lantern-sellers* and *you'll know it, follow the doves*. The Fleshmarkets, Caleth gathered. Somewhere in the thick of them. He watched Nageru commit every word to memory with his eyes half closed.
 
 "Thank you," said the monk, and bowed again.
 
@@ -1146,6 +1146,6 @@ Korroc did not look away from him.
 
 "Aye," he said.
 
-And outside the window the great cold moon hung over Alushinyrra, over its towers and its bridges and its lanterns and its markets, over the Rapture of Rupture somewhere up in the high city, and the doors that only Vellexia could open; and somewhere down in the lantern-lit streets below, an elf who did not know any of this was walking slowly through the city of his enemies, with a dwarf at his elbow, looking up at everything with shining eyes.
+And outside the window the great cold moon hung over Alushinyrra, over its towers and its bridges and its lanterns and its markets, over the Rapture of Rupture somewhere down in the Fleshmarkets, and the doors that only Vellexia could open; and somewhere down in the lantern-lit streets below, an elf who did not know any of this was walking slowly through the city of his enemies, with a dwarf at his elbow, looking up at everything with shining eyes.
 
 *[To be continued.]*
