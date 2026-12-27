@@ -754,7 +754,7 @@ Because the plain truth was that his cousin was right and that it was worse than
 
 — except once.
 
-A chair in a cellar in Kenabres. A man in chains who had not been a man. And his sight had gone out to it and come back clean.
+A chair in a cellar below Drezen. A man in chains who had not been a man. And his sight had gone out to it and come back clean.
 
 He felt it move under him, that old crack, the way a flaw moves in a billet when you put the hammer to it in the wrong place, and he put his boot on it and stood on it and looked across the table at his cousin.
 

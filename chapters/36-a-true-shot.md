@@ -524,7 +524,7 @@ The kalavakus stood there with its horn in him and its eyes crossed.
 
 "That's as far as it goes," said Korroc, through his teeth.
 
-But he was bleeding, if you could call it that. The light ran out of him in half a dozen places. He hung the axe on his arm to get a hand free, and scowled.
+But he was bleeding, if you could call it that. The light ran out of him in half a dozen places. He hung the axe on his belt to get a hand free, and scowled.
 
 "Oh, shut *up,*" he said.
 

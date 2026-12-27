@@ -951,7 +951,7 @@ He knew it had not. Some part of him knew it had not — some small, far, stubbo
 
 And there were faces.
 
-That was the worst of it. There were faces in the dark, all round him, and he knew all of them. He had looked at all of them. He had turned his sight on every one of them, the thing the Father put in him before he could walk, and every one of them had come back *clean*. There was Aravashnial by the fire below the fane, smiling at him, clean. Aravashnial across the table in the command room, clean. Aravashnial in the corner bed in the infirmary, clean. All of them, a hundred of them, clean, clean, clean, smiling. A chair in a cellar in Kenabres, and a man in chains who was not a man, looking up at him with wet frightened eyes. Clean.
+That was the worst of it. There were faces in the dark, all round him, and he knew all of them. He had looked at all of them. He had turned his sight on every one of them, the thing the Father put in him before he could walk, and every one of them had come back *clean*. There was Aravashnial by the fire below the fane, smiling at him, clean. Aravashnial across the table in the command room, clean. Aravashnial in the corner bed in the infirmary, clean. All of them, a hundred of them, clean, clean, clean, smiling. A chair in a cellar below Drezen, and a man in chains who was not a man, looking up at him with wet frightened eyes. Clean.
 
 He looked at Thane and Thane's face was clean.
 
